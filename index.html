@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clientes · Viriathus & Galería Irene</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#F7F7F5; --panel:#FFFFFF; --ink:#1E1D1C; --muted:#6F6D69; --line:#E4E2DE;
+--charcoal:#272625;
+--vir:#8A6A3B; --vir-soft:#F1EBE1;
+--ire:#2F5D62; --ire-soft:#E2ECEC;
+--warn:#B4472E; --ok:#3E7B4F;
+--r:10px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:Inter,system-ui,sans-serif;font-size:14px;color:var(--ink);background:var(--bg);line-height:1.45}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;margin:0;letter-spacing:.01em}
+button,input,select,textarea{font:inherit;color:inherit}
+header{background:var(--charcoal);color:#F4F3F0;padding:18px 28px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+header h1{font-size:26px}
+header .sub{color:#B9B6B0;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.spacer{flex:1}
+.sync{display:flex;gap:8px;align-items:center;font-size:12px;color:#CFCBC4}
+.dot{width:8px;height:8px;border-radius:50%;background:#7A9C7F;display:inline-block}
+.dot.dirty{background:#D9A441}
+nav{display:flex;gap:4px;padding:0 28px;background:var(--panel);border-bottom:1px solid var(--line);flex-wrap:wrap;align-items:center}
+nav button{background:none;border:0;padding:14px 14px;cursor:pointer;color:var(--muted);border-bottom:2px solid transparent;font-weight:500}
+nav button.on{color:var(--ink);border-color:var(--ink)}
+.filter{display:flex;gap:6px;margin-left:auto;padding:8px 0}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:13px}
+.chip.on{background:var(--charcoal);color:#fff;border-color:var(--charcoal)}
+main{padding:24px 28px 60px;max-width:1280px;margin:0 auto}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+.row h2{font-size:24px;margin-right:auto}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:7px 14px;cursor:pointer;font-weight:500}
+.btn:hover{border-color:#BDBAB4}
+.btn.primary{background:var(--charcoal);color:#fff;border-color:var(--charcoal)}
+.btn.ghost{background:transparent;color:#F4F3F0;border-color:#4A4846}
+.btn.danger{color:var(--warn)}
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}.g2{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.card h3{font-size:19px;margin-bottom:10px}
+.kpi .n{font-size:34px;font-family:"Cormorant Garamond",serif;font-weight:600;line-height:1}
+.kpi .l{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-top:6px}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:11px;padding:2px 8px;border-radius:999px;font-weight:600;white-space:nowrap}
+.tag.viriathus{background:var(--vir-soft);color:var(--vir)}
+.tag.irene{background:var(--ire-soft);color:var(--ire)}
+.st{font-size:11px;padding:2px 8px;border-radius:6px;background:#EFEEEB;color:#4A4846;white-space:nowrap}
+.st.Publicado,.st.Hecho,.st.Hecha{background:#E3EFE5;color:var(--ok)}
+.st.Programado,.st.Aprobado,.st.Activo{background:#E5EAF2;color:#3A5687}
+.st.vencido{background:#F6E3DE;color:var(--warn)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;background:#FBFBFA}
+tr:last-child td{border-bottom:0}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:#FAFAF8}
+.empty{color:var(--muted);padding:28px;text-align:center;background:var(--panel);border:1px dashed var(--line);border-radius:var(--r)}
+.agenda li{list-style:none;display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.agenda li:last-child{border:0}
+.agenda{padding:0;margin:0}
+.agenda .d{width:74px;color:var(--muted);font-size:12px;flex-shrink:0;padding-top:2px}
+.bar{height:8px;background:#EEEDEA;border-radius:99px;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%}
+.small{font-size:12px;color:var(--muted)}
+/* Calendar */
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--line);gap:1px}
+.cal .h{background:#FBFBFA;padding:8px;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.cal .c{background:var(--panel);min-height:112px;padding:6px;cursor:pointer;display:flex;flex-direction:column;gap:3px}
+.cal .c:hover{background:#FAFAF8}
+.cal .c.out{background:#F9F9F7;color:#B5B2AC}
+.cal .c.today .num{background:var(--charcoal);color:#fff;border-radius:50%;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center}
+.cal .num{font-size:12px;font-weight:600}
+.ev{font-size:11px;padding:2px 6px;border-radius:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:3px solid}
+.ev.viriathus{background:var(--vir-soft);border-color:var(--vir)}
+.ev.irene{background:var(--ire-soft);border-color:var(--ire)}
+.ev.visit{background:#fff;border-style:dashed;border-width:1px 1px 1px 3px}
+.ev.task{background:#fff;color:var(--warn);border-color:var(--warn)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+/* Kanban */
+.kan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.kan{grid-template-columns:1fr}}
+.col{background:#EFEEEB;border-radius:var(--r);padding:10px;min-height:120px}
+.col h3{font-size:18px;padding:4px 6px 10px}
+.tk{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:8px;cursor:pointer}
+.tk .t{font-weight:500;margin:6px 0 4px}
+/* Modal */
+.ov{position:fixed;inset:0;background:rgba(20,19,18,.45);display:none;align-items:flex-start;justify-content:center;padding:6vh 16px;z-index:10;overflow:auto}
+.ov.show{display:flex}
+.modal{background:var(--panel);border-radius:12px;width:100%;max-width:520px;padding:22px}
+.modal h2{font-size:24px;margin-bottom:14px}
+.f{display:flex;flex-direction:column;gap:4px;margin-bottom:12px}
+.f label{font-size:12px;color:var(--muted);font-weight:500}
+.f input,.f select,.f textarea{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:#fff;width:100%}
+.f textarea{min-height:70px;resize:vertical}
+.checks{display:flex;gap:12px;flex-wrap:wrap}
+.checks label{display:flex;gap:5px;align-items:center;color:var(--ink);font-size:13px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mfoot{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.mfoot .btn.danger{margin-right:auto}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--charcoal);color:#fff;padding:10px 18px;border-radius:8px;font-size:13px;opacity:0;transition:.25s;pointer-events:none;z-index:20}
+.toast.show{opacity:1}
+.note{background:#FBF6EA;border:1px solid #EADDBF;border-radius:8px;padding:10px 12px;font-size:12px;color:#6B5A33;margin-bottom:12px}
+</style>
+</head>
+<body>
+<header>
+<div>
+<div class="sub">Freelance · Mich</div>
+<h1>Viriathus &amp; Galería Irene</h1>
+</div>
+<div class="spacer"></div>
+<div class="sync"><span class="dot" id="syncDot"></span><span id="syncTxt">Guardado en este navegador</span></div>
+<button class="btn ghost" id="btnPush" title="Subir los datos a tu repo">Guardar en GitHub</button>
+<button class="btn ghost" id="btnMore">Ajustes</button>
+</header>
+<nav>
+<button data-tab="resumen" class="on">Resumen</button>
+<button data-tab="calendario">Calendario</button>
+<button data-tab="posts">Posts</button>
+<button data-tab="visitas">Visitas y sesiones</button>
+<button data-tab="pauta">Pauta</button>
+<button data-tab="pendientes">Pendientes</button>
+<div class="filter">
+<button class="chip on" data-f="all">Todos</button>
+<button class="chip" data-f="viriathus">Viriathus</button>
+<button class="chip" data-f="irene">Galería Irene</button>
+</div>
+</nav>
+<main id="view"></main>
+<div class="ov" id="ov"><div class="modal" id="modal"></div></div>
+<div class="toast" id="toast"></div>
+<input type="file" id="fileIn" accept="application/json" hidden>
+<script>
+/* ---------- Config ---------- */
+const CLIENTS = {
+viriathus:{name:'Viriathus', color:'var(--vir)'},
+irene:{name:'Galería Irene', color:'var(--ire)'}
+};
+const NETS = ['Instagram','TikTok','Facebook'];
+const SCHEMAS = {
+posts:{label:'post', fields:[
+{k:'client',l:'Cliente',t:'client'},
+{k:'title',l:'Tema / copy',t:'text',req:1},
+{k:'date',l:'Fecha',t:'date',req:1,half:1},{k:'time',l:'Hora',t:'time',half:1},
+{k:'networks',l:'Redes',t:'multi',opts:NETS},
+{k:'format',l:'Formato',t:'select',opts:['Reel','Carrusel','Post','Story','Video TikTok'],half:1},
+{k:'status',l:'Estado',t:'select',opts:['Idea','En producción','Aprobado','Programado','Publicado'],half:1},
+{k:'link',l:'Link (Drive, Canva o post publicado)',t:'url'},
+{k:'notes',l:'Notas',t:'textarea'}]},
+visits:{label:'visita / sesión', fields:[
+{k:'client',l:'Cliente',t:'client'},
+{k:'type',l:'Tipo',t:'select',opts:['Visita a galería','Sesión de fotos','Grabación','Junta con cliente','Entrega']},
+{k:'date',l:'Fecha',t:'date',req:1,half:1},{k:'time',l:'Hora',t:'time',half:1},
+{k:'place',l:'Lugar',t:'text'},
+{k:'status',l:'Estado',t:'select',opts:['Agendada','Hecha','Cancelada']},
+{k:'notes',l:'Notas / shot list',t:'textarea'}]},
+boosts:{label:'boost', fields:[
+{k:'client',l:'Cliente',t:'client'},
+{k:'post',l:'Post que se pauta',t:'text',req:1},
+{k:'network',l:'Red',t:'select',opts:NETS},
+{k:'start',l:'Inicio',t:'date',req:1,half:1},{k:'end',l:'Fin',t:'date',half:1},
+{k:'amount',l:'Monto (MXN)',t:'number',req:1,half:1},
+{k:'status',l:'Estado',t:'select',opts:['Planeado','Activo','Terminado'],half:1},
+{k:'reach',l:'Alcance',t:'number',half:1},{k:'clicks',l:'Clics / mensajes',t:'number',half:1},
+{k:'notes',l:'Resultados / aprendizajes',t:'textarea'}]},
+tasks:{label:'pendiente', fields:[
+{k:'client',l:'Cliente',t:'client'},
+{k:'title',l:'Pendiente / entregable',t:'text',req:1},
+{k:'due',l:'Fecha límite',t:'date',half:1},
+{k:'priority',l:'Prioridad',t:'select',opts:['Alta','Media','Baja'],half:1},
+{k:'status',l:'Estado',t:'select',opts:['Pendiente','En curso','Hecho']},
+{k:'notes',l:'Notas',t:'textarea'}]}
+};
+const SEED={"version": 1, "updated": "2026-11-30T00:00:00.000Z", "posts": [], "visits": [], "budgets": [{"client": "viriathus", "month": "2026-11", "amount": 2000}, {"client": "viriathus", "month": "2026-12", "amount": 2000}, {"client": "irene", "month": "2026-12", "amount": 0}], "boosts": [], "tasks": [{"id": "t1", "client": "irene", "title": "Brand book Galería Irene", "due": "", "status": "En curso", "priority": "Alta", "notes": "Pagado. Firmado 18 nov 2026."}, {"id": "t2", "client": "irene", "title": "Parrilla de diciembre (IG + TikTok comparten posts, FB aparte)", "due": "", "status": "Pendiente", "priority": "Alta", "notes": "Publicar más o menos cada tercer día."}, {"id": "t3", "client": "irene", "title": "Propuesta add-ons: web (100 piezas), inventario QR, chatbot WhatsApp", "due": "", "status": "Pendiente", "priority": "Media", "notes": ""}, {"id": "t4", "client": "viriathus", "title": "Unificar fotos a fondo #272625", "due": "", "status": "En curso", "priority": "Media", "notes": "Solo cambia el fondo; close-ups y escenas sin tocar."}, {"id": "t5", "client": "viriathus", "title": "Chatbot WhatsApp (precios, stock, historia de piezas)", "due": "", "status": "En curso", "priority": "Media", "notes": ""}, {"id": "t6", "client": "viriathus", "title": "Prototipo inventario digital con QR", "due": "", "status": "Pendiente", "priority": "Baja", "notes": ""}]};
+const LS_DATA='mich-clientes-data', LS_GH='mich-clientes-github', LS_DIRTY='mich-clientes-dirty';
+/* ---------- State ---------- */
+let D = null, tab='resumen', filt='all', calMonth = monthKey(new Date());
+const $ = s=>document.querySelector(s);
+function uid(){return Math.random().toString(36).slice(2,10)}
+function pad(n){return String(n).padStart(2,'0')}
+function ymd(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+function monthKey(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)}
+function today(){return ymd(new Date())}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const DIA=['dom','lun','mar','mié','jue','vie','sáb'];
+function fmtD(s){if(!s)return '—';const [y,m,d]=s.split('-').map(Number);const dt=new Date(y,m-1,d);return DIA[dt.getDay()]+' '+d+' '+MES[m-1].slice(0,3)}
+function money(n){return '$'+Number(n||0).toLocaleString('es-MX')}
+function tag(c){return c&&CLIENTS[c]?`<span class="tag ${c}">${CLIENTS[c].name}</span>`:''}
+function pass(x){return filt==='all'||x.client===filt}
+function blank(){return {version:1,updated:new Date().toISOString(),posts:[],visits:[],budgets:[],boosts:[],tasks:[]}}
+function norm(d){const b=blank();for(const k in b)if(d&&d[k]!==undefined)b[k]=d[k];return b}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2600)}
+function setDirty(v){localStorage.setItem(LS_DIRTY,v?'1':'');$('#syncDot').classList.toggle('dirty',!!v);
+$('#syncTxt').textContent=v?'Cambios sin subir a GitHub':'Guardado y al día'}
+function save(){D.updated=new Date().toISOString();localStorage.setItem(LS_DATA,JSON.stringify(D));setDirty(true);render()}
+/* ---------- GitHub ---------- */
+function gh(){try{return JSON.parse(localStorage.getItem(LS_GH))||{}}catch(e){return {}}}
+function ghUrl(c){return `https://api.github.com/repos/${c.owner}/${c.repo}/contents/${c.path||'data.json'}`}
+function b64e(s){return btoa(unescape(encodeURIComponent(s)))}
+function b64d(s){return decodeURIComponent(escape(atob(s.replace(/\n/g,''))))}
+async function ghGet(c){
+const r=await fetch(ghUrl(c)+'?ref='+encodeURIComponent(c.branch||'main')+'&t='+Date.now(),{headers:{Authorization:'Bearer '+c.token,Accept:'application/vnd.github+json'}});
+if(r.status===404)return {sha:null,data:null};
+if(!r.ok)throw new Error('GitHub respondió '+r.status);
+const j=await r.json();return {sha:j.sha,data:JSON.parse(b64d(j.content))};
+}
+async function pushGH(){
+const c=gh();if(!c.token||!c.owner||!c.repo){openSettings();toast('Primero conecta tu repo en Ajustes');return}
+try{
+$('#syncTxt').textContent='Subiendo…';
+const cur=await ghGet(c);
+const body={message:'Actualiza dashboard '+new Date().toLocaleString('es-MX'),content:b64e(JSON.stringify(D,null,2)),branch:c.branch||'main'};
+if(cur.sha)body.sha=cur.sha;
+const r=await fetch(ghUrl(c),{method:'PUT',headers:{Authorization:'Bearer '+c.token,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify(body)});
+if(!r.ok)throw new Error('GitHub respondió '+r.status);
+setDirty(false);toast('Guardado en GitHub ✓');
+}catch(e){setDirty(true);toast('No se pudo subir: '+e.message)}
+}
+async function pullGH(){
+const c=gh();
+try{
+let data;
+if(c.token&&c.owner&&c.repo){data=(await ghGet(c)).data}
+else{const r=await fetch('data.json?t='+Date.now());if(!r.ok)throw new Error('no encontré data.json');data=await r.json()}
+if(!data)throw new Error('el repo aún no tiene data.json');
+D=norm(data);localStorage.setItem(LS_DATA,JSON.stringify(D));setDirty(false);render();toast('Datos cargados desde GitHub');
+}catch(e){toast('No se pudo cargar: '+e.message)}
+}
+/* ---------- Views ---------- */
+function render(){
+document.querySelectorAll('nav [data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
+document.querySelectorAll('.chip').forEach(b=>b.classList.toggle('on',b.dataset.f===filt));
+$('#view').innerHTML=({resumen:vResumen,calendario:vCal,posts:vPosts,visitas:vVisits,pauta:vPauta,pendientes:vTasks})[tab]();
+}
+function weekRange(){const n=new Date();const s=new Date(n);s.setDate(n.getDate()-((n.getDay()+6)%7));const e=new Date(s);e.setDate(s.getDate()+6);return [ymd(s),ymd(e)]}
+function spent(client,month){return D.boosts.filter(b=>b.client===client&&(b.start||'').slice(0,7)===month&&b.status!=='Planeado').reduce((a,b)=>a+Number(b.amount||0),0)}
+function planned(client,month){return D.boosts.filter(b=>b.client===client&&(b.start||'').slice(0,7)===month).reduce((a,b)=>a+Number(b.amount||0),0)}
+function budget(client,month){const b=D.budgets.find(x=>x.client===client&&x.month===month);return b?Number(b.amount||0):0}
+function vResumen(){
+const [ws,we]=weekRange(), t=today(), mk=monthKey(new Date());
+const posts=D.posts.filter(pass), visits=D.visits.filter(pass), tasks=D.tasks.filter(pass);
+const wk=posts.filter(p=>p.date>=ws&&p.date<=we);
+const nextV=visits.filter(v=>v.date>=t&&v.status!=='Cancelada');
+const open=tasks.filter(x=>x.status!=='Hecho');
+const late=open.filter(x=>x.due&&x.due<t);
+const in7=new Date();in7.setDate(in7.getDate()+7);const e7=ymd(in7);
+const agenda=[
+...posts.filter(p=>p.date>=t&&p.date<=e7).map(p=>({d:p.date,h:p.time,c:p.client,txt:`${p.format||'Post'} · ${p.title}`,s:p.status,k:'posts',id:p.id})),
+...visits.filter(v=>v.date>=t&&v.date<=e7).map(v=>({d:v.date,h:v.time,c:v.client,txt:`${v.type}${v.place?' · '+v.place:''}`,s:v.status,k:'visits',id:v.id})),
+...open.filter(x=>x.due&&x.due<=e7).map(x=>({d:x.due,h:'',c:x.client,txt:'Entrega: '+x.title,s:x.due<t?'vencido':x.status,k:'tasks',id:x.id}))
+].sort((a,b)=>(a.d+(a.h||'')).localeCompare(b.d+(b.h||'')));
+const cl=filt==='all'?Object.keys(CLIENTS):[filt];
+return `
+<div class="row"><h2>Resumen</h2><span class="small">Semana del ${fmtD(ws)} al ${fmtD(we)}</span></div>
+<div class="grid g4" style="margin-bottom:16px">
+<div class="card kpi"><div class="n">${wk.length}</div><div class="l">Posts esta semana</div><div class="small">${wk.filter(p=>p.status==='Publicado').length} publicados · ${wk.filter(p=>p.status==='Programado').length} programados</div></div>
+<div class="card kpi"><div class="n">${nextV.length}</div><div class="l">Visitas próximas</div><div class="small">${nextV[0]?'Siguiente: '+fmtD(nextV.sort((a,b)=>a.date.localeCompare(b.date))[0].date):'Nada agendado'}</div></div>
+<div class="card kpi"><div class="n">${open.length}</div><div class="l">Pendientes abiertos</div><div class="small">${open.filter(x=>x.priority==='Alta').length} de prioridad alta</div></div>
+<div class="card kpi"><div class="n" style="color:${late.length?'var(--warn)':'inherit'}">${late.length}</div><div class="l">Vencidos</div><div class="small">${late.length?esc(late[0].title):'Todo en tiempo'}</div></div>
+</div>
+<div class="grid g2">
+<div class="card"><h3>Próximos 7 días</h3>${agenda.length?`<ul class="agenda">${agenda.map(a=>`<li data-edit="${a.k}:${a.id}"><span class="d">${fmtD(a.d)}${a.h?'<br>'+a.h:''}</span><span style="flex:1">${esc(a.txt)}<br>${tag(a.c)} <span class="st ${esc(a.s)}">${esc(a.s||'')}</span></span></li>`).join('')}</ul>`:'<p class="small">No hay nada en los próximos 7 días. Agrega posts o visitas desde el calendario.</p>'}</div>
+<div class="card"><h3>Pauta de ${MES[new Date().getMonth()]}</h3>
+${cl.map(c=>{const b=budget(c,mk),s=spent(c,mk),p=planned(c,mk);const pct=b?Math.min(100,s/b*100):0;return `
+<div style="margin-bottom:14px">${tag(c)}
+<div class="bar"><i style="width:${pct}%;background:${CLIENTS[c].color}"></i></div>
+<div class="small">${money(s)} ejercido${p>s?` · ${money(p-s)} planeado`:''} de ${b?money(b):'— (define presupuesto en Pauta)'}</div></div>`}).join('')}
+<h3 style="margin-top:8px">Por estado</h3>
+${['Idea','En producción','Aprobado','Programado','Publicado'].map(s=>`<span class="st ${s}" style="margin:0 6px 6px 0;display:inline-block">${s}: ${posts.filter(p=>p.status===s).length}</span>`).join('')}
+</div>
+</div>`;
+}
+function vCal(){
+const [y,m]=calMonth.split('-').map(Number);
+const first=new Date(y,m-1,1);const start=new Date(first);start.setDate(1-((first.getDay()+6)%7));
+const t=today();let cells='';
+for(let i=0;i<42;i++){
+const d=new Date(start);d.setDate(start.getDate()+i);const k=ymd(d);
+if(i===35&&d.getMonth()!==m-1)break;
+const evs=[
+...D.posts.filter(p=>pass(p)&&p.date===k).sort((a,b)=>(a.time||'').localeCompare(b.time||'')).map(p=>`<div class="ev ${p.client}" data-edit="posts:${p.id}" title="${esc(p.title)}">${p.time?p.time+' ':''}${esc(p.title)}</div>`),
+...D.visits.filter(v=>pass(v)&&v.date===k).map(v=>`<div class="ev visit ${v.client}" data-edit="visits:${v.id}">◇ ${esc(v.type)}</div>`),
+...D.tasks.filter(x=>pass(x)&&x.due===k&&x.status!=='Hecho').map(x=>`<div class="ev task" data-edit="tasks:${x.id}">⚑ ${esc(x.title)}</div>`)
+];
+cells+=`<div class="c ${d.getMonth()!==m-1?'out':''} ${k===t?'today':''}" data-day="${k}"><span class="num">${d.getDate()}</span>${evs.join('')}</div>`;
+}
+return `
+<div class="row"><h2>${MES[m-1][0].toUpperCase()+MES[m-1].slice(1)} ${y}</h2>
+<button class="btn" data-cal="-1">←</button><button class="btn" data-cal="0">Hoy</button><button class="btn" data-cal="1">→</button>
+<button class="btn primary" data-new="posts">+ Post</button><button class="btn" data-new="visits">+ Visita</button></div>
+<div class="legend" style="margin-bottom:10px"><span>${tag('viriathus')}</span><span>${tag('irene')}</span><span>◇ visita / sesión</span><span style="color:var(--warn)">⚑ entrega</span><span>Toca un día para agregar.</span></div>
+<div class="cal">${['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].map(h=>`<div class="h">${h}</div>`).join('')}${cells}</div>`;
+}
+function table(rows,cols,k,emptyMsg){
+if(!rows.length)return `<div class="empty">${emptyMsg}</div>`;
+return `<table><thead><tr>${cols.map(c=>`<th>${c[0]}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr data-edit="${k}:${r.id}">${cols.map(c=>`<td>${c[1](r)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+}
+function stCell(s,extra=''){return s?`<span class="st ${esc(s)} ${extra}">${esc(s)}</span>`:''}
+function vPosts(){
+const rows=D.posts.filter(pass).sort((a,b)=>(b.date+(b.time||'')).localeCompare(a.date+(a.time||'')));
+return `<div class="row"><h2>Posts</h2><button class="btn primary" data-new="posts">+ Post</button></div>
+${table(rows,[['Fecha',r=>fmtD(r.date)+(r.time?'<br><span class="small">'+r.time+'</span>':'')],['Cliente',r=>tag(r.client)],['Tema',r=>esc(r.title)+(r.link?` <a href="${esc(r.link)}" target="_blank" onclick="event.stopPropagation()">↗</a>`:'')],['Formato',r=>esc(r.format)],['Redes',r=>esc((r.networks||[]).join(', '))],['Estado',r=>stCell(r.status)]],'posts','Aún no hay posts. Agrega el primero o planéalo desde el calendario.')}`;
+}
+function vVisits(){
+const t=today();const rows=D.visits.filter(pass).sort((a,b)=>(b.date+(b.time||'')).localeCompare(a.date+(a.time||'')));
+return `<div class="row"><h2>Visitas y sesiones</h2><button class="btn" data-weekly>Repetir visita semanal…</button><button class="btn primary" data-new="visits">+ Visita</button></div>
+${table(rows,[['Fecha',r=>fmtD(r.date)+(r.time?'<br><span class="small">'+r.time+'</span>':'')],['Cliente',r=>tag(r.client)],['Tipo',r=>esc(r.type)],['Lugar',r=>esc(r.place)],['Notas',r=>`<span class="small">${esc((r.notes||'').slice(0,80))}</span>`],['Estado',r=>stCell(r.status,r.status==='Agendada'&&r.date<t?'vencido':'')]],'visits','Sin visitas registradas. Usa “Repetir visita semanal” para agendar las visitas a la galería de todo el mes.')}`;
+}
+function vPauta(){
+const mk=calMonth;const [y,m]=mk.split('-').map(Number);
+const cl=filt==='all'?Object.keys(CLIENTS):[filt];
+const rows=D.boosts.filter(pass).sort((a,b)=>(b.start||'').localeCompare(a.start||''));
+return `<div class="row"><h2>Pauta</h2>
+<button class="btn" data-cal="-1">←</button><span class="small" style="min-width:110px;text-align:center">${MES[m-1]} ${y}</span><button class="btn" data-cal="1">→</button>
+<button class="btn primary" data-new="boosts">+ Boost</button></div>
+<div class="grid g2" style="margin-bottom:16px">${cl.map(c=>{const b=budget(c,mk),s=spent(c,mk),p=planned(c,mk);const pct=b?Math.min(100,s/b*100):0;return `
+<div class="card">${tag(c)}
+<div class="f" style="margin-top:12px"><label>Presupuesto de ${MES[m-1]} (MXN)</label><input type="number" min="0" step="50" value="${b||''}" data-budget="${c}" placeholder="0"></div>
+<div class="bar"><i style="width:${pct}%;background:${CLIENTS[c].color}"></i></div>
+<div class="small">${money(s)} ejercido · ${money(p)} total planeado · ${b?money(Math.max(0,b-p))+' libre':'sin presupuesto'}</div>
+${c==='irene'?'<div class="small" style="margin-top:6px">La inversión en pauta la paga el cliente aparte.</div>':''}
+</div>`}).join('')}</div>
+${table(rows,[['Inicio',r=>fmtD(r.start)+(r.end?'<br><span class="small">al '+fmtD(r.end)+'</span>':'')],['Cliente',r=>tag(r.client)],['Post',r=>esc(r.post)],['Red',r=>esc(r.network)],['Monto',r=>money(r.amount)],['Resultados',r=>`<span class="small">${r.reach?Number(r.reach).toLocaleString('es-MX')+' alcance':''}${r.clicks?' · '+r.clicks+' clics/msj':''}</span>`],['Estado',r=>stCell(r.status)]],'boosts','Sin boosts registrados.')}`;
+}
+function vTasks(){
+const t=today();const cols=['Pendiente','En curso','Hecho'];const pr={Alta:0,Media:1,Baja:2};
+return `<div class="row"><h2>Pendientes y entregables</h2><button class="btn primary" data-new="tasks">+ Pendiente</button></div>
+<div class="kan">${cols.map(s=>{const it=D.tasks.filter(x=>pass(x)&&(x.status||'Pendiente')===s).sort((a,b)=>(pr[a.priority]??1)-(pr[b.priority]??1)||(a.due||'9').localeCompare(b.due||'9'));return `
+<div class="col"><h3>${s} <span class="small">${it.length}</span></h3>
+${it.map(x=>`<div class="tk" data-edit="tasks:${x.id}">${tag(x.client)} <span class="st">${esc(x.priority||'')}</span>
+<div class="t">${esc(x.title)}</div>
+<div class="small">${x.due?`<span class="${x.due<t&&s!=='Hecho'?'st vencido':''}">Entrega ${fmtD(x.due)}</span>`:'Sin fecha'}</div></div>`).join('')||'<div class="small" style="padding:6px">—</div>'}</div>`}).join('')}</div>`;
+}
+/* ---------- Forms ---------- */
+function openForm(k,id,preset={}){
+const S=SCHEMAS[k];const item=id?D[k].find(x=>x.id===id):{client:filt!=='all'?filt:'viriathus',...preset};
+if(!item)return;
+const field=f=>{const v=item[f.k]??'';let inp;
+if(f.t==='client')inp=`<select name="${f.k}">${Object.entries(CLIENTS).map(([c,o])=>`<option value="${c}" ${v===c?'selected':''}>${o.name}</option>`).join('')}</select>`;
+else if(f.t==='select')inp=`<select name="${f.k}">${f.opts.map(o=>`<option ${v===o?'selected':''}>${o}</option>`).join('')}</select>`;
+else if(f.t==='multi')inp=`<div class="checks">${f.opts.map(o=>`<label><input type="checkbox" name="${f.k}" value="${o}" ${(v||[]).includes(o)?'checked':''}>${o}</label>`).join('')}</div>`;
+else if(f.t==='textarea')inp=`<textarea name="${f.k}">${esc(v)}</textarea>`;
+else inp=`<input type="${f.t}" name="${f.k}" value="${esc(v)}" ${f.req?'required':''}>`;
+return `<div class="f"><label>${f.l}</label>${inp}</div>`};
+let html='',buf=[];
+S.fields.forEach(f=>{if(f.half){buf.push(field(f));if(buf.length===2){html+=`<div class="two">${buf.join('')}</div>`;buf=[]}}else{if(buf.length){html+=`<div class="two">${buf.join('')}</div>`;buf=[]}html+=field(f)}});
+if(buf.length)html+=`<div class="two">${buf.join('')}</div>`;
+$('#modal').innerHTML=`<h2>${id?'Editar':'Nuevo'} ${S.label}</h2><form id="frm">${html}
+<div class="mfoot">${id?'<button type="button" class="btn danger" id="del">Borrar</button>':''}
+${id&&k==='posts'?'<button type="button" class="btn" id="dup">Duplicar</button>':''}
+<button type="button" class="btn" id="cancel">Cancelar</button><button class="btn primary">Guardar</button></div></form>`;
+$('#ov').classList.add('show');
+$('#cancel').onclick=closeM;
+if(id){$('#del').onclick=()=>{if(confirmDel()){D[k]=D[k].filter(x=>x.id!==id);closeM();save()}};}
+if($('#dup'))$('#dup').onclick=()=>{const c={...item,id:uid(),status:'Idea'};D[k].push(c);save();openForm(k,c.id)};
+$('#frm').onsubmit=e=>{e.preventDefault();const fd=new FormData(e.target);const o={...item};
+S.fields.forEach(f=>{o[f.k]=f.t==='multi'?fd.getAll(f.k):(f.t==='number'?(fd.get(f.k)===''?'':Number(fd.get(f.k))):fd.get(f.k))});
+if(id){D[k]=D[k].map(x=>x.id===id?o:x)}else{o.id=uid();D[k].push(o)}
+closeM();save();toast('Guardado');};
+}
+let delArm=0;function confirmDel(){const b=$('#del');if(Date.now()-delArm<3000)return true;delArm=Date.now();b.textContent='¿Seguro? Toca otra vez';return false}
+function closeM(){$('#ov').classList.remove('show')}
+function openDayChooser(day){
+$('#modal').innerHTML=`<h2>${fmtD(day)}</h2><p class="small">¿Qué quieres agregar?</p>
+<div class="mfoot" style="justify-content:flex-start;flex-wrap:wrap">
+<button class="btn primary" data-pick="posts">Post</button><button class="btn" data-pick="visits">Visita / sesión</button>
+<button class="btn" data-pick="tasks">Entrega</button><button class="btn" data-pick="boosts">Boost</button>
+<button class="btn" id="cancel" style="margin-left:auto">Cancelar</button></div>`;
+$('#ov').classList.add('show');$('#cancel').onclick=closeM;
+document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{const k=b.dataset.pick;const key={posts:'date',visits:'date',tasks:'due',boosts:'start'}[k];openForm(k,null,{[key]:day})});
+}
+function openWeekly(){
+const [y,m]=calMonth.split('-').map(Number);
+$('#modal').innerHTML=`<h2>Visita semanal</h2><p class="small">Agenda una visita cada semana del mes que estás viendo (${MES[m-1]} ${y}).</p>
+<form id="frm"><div class="two">
+<div class="f"><label>Cliente</label><select name="client">${Object.entries(CLIENTS).map(([c,o])=>`<option value="${c}" ${c==='irene'?'selected':''}>${o.name}</option>`).join('')}</select></div>
+<div class="f"><label>Día</label><select name="dow">${['lunes','martes','miércoles','jueves','viernes','sábado','domingo'].map((d,i)=>`<option value="${(i+1)%7}">${d}</option>`).join('')}</select></div></div>
+<div class="two"><div class="f"><label>Hora</label><input type="time" name="time" value="11:00"></div>
+<div class="f"><label>Tipo</label><select name="type"><option>Visita a galería</option><option>Sesión de fotos</option><option>Grabación</option></select></div></div>
+<div class="f"><label>Lugar</label><input name="place" value="Galería Irene · Molinos del Campo 46"></div>
+<div class="mfoot"><button type="button" class="btn" id="cancel">Cancelar</button><button class="btn primary">Agendar</button></div></form>`;
+$('#ov').classList.add('show');$('#cancel').onclick=closeM;
+$('#frm').onsubmit=e=>{e.preventDefault();const fd=new FormData(e.target);const dow=Number(fd.get('dow'));let n=0;
+for(let d=new Date(y,m-1,1);d.getMonth()===m-1;d.setDate(d.getDate()+1)){if(d.getDay()===dow){const k=ymd(d);
+if(!D.visits.some(v=>v.date===k&&v.client===fd.get('client')&&v.type===fd.get('type'))){D.visits.push({id:uid(),client:fd.get('client'),type:fd.get('type'),date:k,time:fd.get('time'),place:fd.get('place'),status:'Agendada',notes:''});n++}}}
+closeM();save();toast(n+' visitas agendadas');};
+}
+function openSettings(){
+const c=gh();
+$('#modal').innerHTML=`<h2>Ajustes</h2>
+<div class="note">Para guardar en GitHub necesitas un <b>token fine-grained</b> con permiso <i>Contents: Read and write</i> solo para este repo. Se guarda únicamente en este navegador.</div>
+<form id="frm">
+<div class="two"><div class="f"><label>Usuario u organización</label><input name="owner" value="${esc(c.owner||'')}" placeholder="tu-usuario"></div>
+<div class="f"><label>Repo</label><input name="repo" value="${esc(c.repo||'')}" placeholder="dashboard-clientes"></div></div>
+<div class="two"><div class="f"><label>Rama</label><input name="branch" value="${esc(c.branch||'main')}"></div>
+<div class="f"><label>Archivo de datos</label><input name="path" value="${esc(c.path||'data.json')}"></div></div>
+<div class="f"><label>Token</label><input name="token" type="password" value="${esc(c.token||'')}" placeholder="github_pat_…"></div>
+<div class="mfoot" style="justify-content:flex-start;flex-wrap:wrap">
+<button type="button" class="btn" id="pull">Cargar desde GitHub</button>
+<button type="button" class="btn" id="exp">Descargar respaldo .json</button>
+<button type="button" class="btn" id="imp">Importar .json</button></div>
+<div class="mfoot"><button type="button" class="btn" id="cancel">Cerrar</button><button class="btn primary">Guardar ajustes</button></div>
+</form>`;
+$('#ov').classList.add('show');$('#cancel').onclick=closeM;
+const read=()=>Object.fromEntries(new FormData($('#frm')));
+$('#frm').onsubmit=e=>{e.preventDefault();localStorage.setItem(LS_GH,JSON.stringify(read()));closeM();toast('Ajustes guardados')};
+$('#pull').onclick=()=>{localStorage.setItem(LS_GH,JSON.stringify(read()));if(localStorage.getItem(LS_DIRTY)&&!confirm('Tienes cambios sin subir. ¿Reemplazarlos con lo que está en GitHub?'))return;closeM();pullGH()};
+$('#exp').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,2)],{type:'application/json'}));a.download='data-'+today()+'.json';a.click()};
+$('#imp').onclick=()=>$('#fileIn').click();
+}
+$('#fileIn').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{D=norm(JSON.parse(await f.text()));save();closeM();toast('Datos importados')}catch(err){toast('Archivo no válido')}e.target.value=''};
+/* ---------- Events ---------- */
+document.addEventListener('click',e=>{
+const t=e.target.closest('[data-tab],[data-f],[data-edit],[data-new],[data-cal],[data-day],[data-weekly]');if(!t)return;
+if(t.dataset.tab){tab=t.dataset.tab;render()}
+else if(t.dataset.f){filt=t.dataset.f;render()}
+else if(t.dataset.edit){e.stopPropagation();const [k,id]=t.dataset.edit.split(':');openForm(k,id)}
+else if(t.dataset.new){openForm(t.dataset.new,null,tab==='calendario'?{}:{})}
+else if(t.dataset.cal!==undefined){const v=Number(t.dataset.cal);if(v===0)calMonth=monthKey(new Date());else{const [y,m]=calMonth.split('-').map(Number);calMonth=monthKey(new Date(y,m-1+v,1))}render()}
+else if(t.dataset.day){openDayChooser(t.dataset.day)}
+else if(t.hasAttribute('data-weekly')){openWeekly()}
+});
+document.addEventListener('change',e=>{const c=e.target.dataset&&e.target.dataset.budget;if(!c)return;
+const v=Number(e.target.value||0);const b=D.budgets.find(x=>x.client===c&&x.month===calMonth);
+if(b)b.amount=v;else D.budgets.push({client:c,month:calMonth,amount:v});save();});
+$('#ov').addEventListener('click',e=>{if(e.target.id==='ov')closeM()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
+$('#btnPush').onclick=pushGH;$('#btnMore').onclick=openSettings;
+/* ---------- Boot ---------- */
+(async()=>{
+const local=localStorage.getItem(LS_DATA);
+if(local){D=norm(JSON.parse(local));setDirty(!!localStorage.getItem(LS_DIRTY))}
+else{try{const r=await fetch('data.json?t='+Date.now());if(!r.ok)throw 0;D=norm(await r.json())}catch(e){D=norm(JSON.parse(JSON.stringify(SEED)))}setDirty(false)}
+render();
+})();
+</script>
+</body>
+</html>

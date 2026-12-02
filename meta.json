@@ -1489,6 +1489,49 @@
      "comments": 0
     }
    ]
+  },
+  "budget": {
+   "label": "Diciembre 2026",
+   "meta": 1000,
+   "tiktok": 500,
+   "tiktokSpent": 0,
+   "tiktokNote": "Sin pauta todavía: el video de la vacante sigue en revisión."
+  },
+  "pixel": {
+   "name": "Píxel Viriathus Anuncios",
+   "rangeLabel": "Últimos 28 días · 4 nov – 1 dic 2026",
+   "funnel": [
+    [
+     "Vistas de página",
+     2000
+    ],
+    [
+     "Vieron un producto",
+     316
+    ],
+    [
+     "Búsquedas",
+     65
+    ],
+    [
+     "Agregaron al carrito",
+     13
+    ],
+    [
+     "Compras",
+     1
+    ]
+   ],
+   "lastPurchase": "2026-11-28",
+   "shop": {
+    "rangeLabel": "Desde que arrancaron las pautas · 30 nov – 2 dic",
+    "sessions": 177,
+    "sessionsDelta": 90,
+    "carts": 2,
+    "checkouts": 0,
+    "orders": 0
+   },
+   "note": "El píxel funciona y registra visitas, productos vistos y carritos. Ventas por WhatsApp o en el showroom no aparecen aquí: pregunta \"¿cómo nos conociste?\" para atribuirlas."
   }
  },
  "irene": null

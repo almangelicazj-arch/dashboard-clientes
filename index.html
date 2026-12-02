@@ -161,8 +161,9 @@ html:has(body[data-client="viriathus"]){background:#161616}
 body[data-client="viriathus"] h1,body[data-client="viriathus"] h2,body[data-client="viriathus"] h3{font-family:"Times New Roman",Times,serif;font-weight:400}
 body[data-client="viriathus"] header{background:#000;border-bottom:1px solid rgba(200,169,110,.45)}
 body[data-client="viriathus"] header .sub{color:var(--gold-l);letter-spacing:.3em;font-size:10.5px}
-body[data-client="viriathus"] #cName{font-size:27px;letter-spacing:.34em;text-transform:uppercase;line-height:1.1}
-body[data-client="viriathus"] #cName::after{content:"Antigüedades • Interiorismo";display:block;font-size:10px;letter-spacing:.3em;color:var(--cream);margin-top:5px}
+body[data-client="viriathus"] #cName{width:224px;height:85px;margin-top:4px;background:url("https://viriathus.com.mx/cdn/shop/files/Viriathus_Beige.png?width=600") left center/contain no-repeat;font-size:0;color:transparent;overflow:hidden}
+@media(max-width:600px){body[data-client="viriathus"] #cName{width:170px;height:65px}}
+body[data-client="viriathus"] #cName::after{display:none}
 body[data-client="viriathus"] .switch{background:#111;border-color:#3a342d}
 body[data-client="viriathus"] .switch button{font-family:inherit;letter-spacing:.08em}
 body[data-client="viriathus"] .switch button.on[data-f="viriathus"]{background:var(--gold);color:#111}

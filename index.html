@@ -147,6 +147,9 @@ tbody tr:hover{background:#FAFAF8}
 .net{font-size:10px;font-weight:700;padding:2px 6px;border-radius:4px;color:#fff}
 .net.IG{background:#B5456E}.net.FB{background:#3B66B0}
 .top{background:#FBF6EA}
+.adig{margin:-4px 0 14px;text-align:center}
+.adig iframe{display:block;width:100%;max-width:340px;height:610px;margin:0 auto 6px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.adig .lbl{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px;text-align:left}
 .gbar{display:flex;height:8px;border-radius:99px;overflow:hidden;margin:4px 0}
 .gbar i{display:block;height:100%}
 .pz{font-size:10px;font-weight:700;padding:1px 6px;border-radius:4px;background:var(--vir-soft);color:var(--vir)}
@@ -418,7 +421,7 @@ return `<div class="card"><h3>Audiencia · ${nm}</h3><div class="small">Hombres 
 function adCard(a,M){const post=a.post?M.posts.find(p=>p.date===a.post&&p.net==='IG'):null;
 const st=a.status==='Activa'?'Activo':a.status;const g=a.gender||{};
 const m=[['Resultados',a.results?`${a.results}`:'0',a.objective],['Costo x resultado',mx$(a.cpr)],['Gastado',mx$(a.spend),'de '+money(a.budget)],['Vistas',fmtN(a.views)],['Espectadores',fmtN(a.viewers)],['Interacciones',fmtN(a.inter)],['Clics al enlace',fmtN(a.linkClicks),a.ctr!=null?'CTR '+a.ctr+'%':''],['Reproducciones 3 s',fmtN(a.plays3s),a.thruplays!=null?a.thruplays+' ThruPlays':''],['Tiempo prom.',a.avgWatch||'—']];
-return `<div class="card adc"><div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:4px"><h3 style="margin:0;flex:1">${esc(a.name)}</h3>${stCell(st)}</div>
+return `<div class="card adc">${a.ig?`<div class="adig"><div class="lbl">Publicación pautada</div><iframe src="${esc(a.ig)}" title="Publicación pautada: ${esc(a.name)}" loading="lazy" scrolling="no" allowtransparency="true"></iframe><a class="small" href="${esc(a.ig.replace(/embed\/$/,""))}" target="_blank" rel="noopener">Abrir en Instagram ↗</a></div>`:""}<div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:4px"><h3 style="margin:0;flex:1">${esc(a.name)}</h3>${stCell(st)}</div>
 <div class="small" style="margin-bottom:12px">${fmtD(a.start)} – ${fmtD(a.end)} · ${esc(a.platforms)} · Objetivo: ${esc(a.objective)}</div>
 <div class="mk">${m.map(x=>`<div><div class="lb">${x[0]}</div><div class="v">${x[1]}</div>${x[2]?`<div class="small">${esc(x[2])}</div>`:''}</div>`).join('')}</div>
 <div class="small" style="margin:14px 0 4px">Quién lo vio</div>

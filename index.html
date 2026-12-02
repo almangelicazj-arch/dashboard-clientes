@@ -268,6 +268,7 @@ body[data-client="viriathus"] .net.TT{background:#0B0B0B;color:var(--gold-l);bor
 <button data-tab="pendientes">Pendientes</button>
 <button data-tab="meta">Estadísticas Meta</button>
 <button data-tab="tiktok">TikTok</button>
+<button data-tab="ventas">Ventas web</button>
 </nav>
 <main id="view"></main>
 <div class="ov" id="ov"><div class="modal" id="modal"></div></div>
@@ -378,7 +379,7 @@ document.querySelectorAll('nav [data-tab]').forEach(b=>b.classList.toggle('on',b
 document.querySelectorAll('.switch [data-f]').forEach(b=>b.classList.toggle('on',b.dataset.f===filt));
 document.body.dataset.client=filt;themeCols();$('#cName').textContent=CLIENTS[filt].name;document.title=CLIENTS[filt].name+' · Almangélica Zúñiga';
 if(location.hash.slice(1)!==filt)history.replaceState(null,'','#'+filt);try{localStorage.setItem(LS_CLIENT,filt)}catch(e){}
-$('#view').innerHTML=({resumen:vResumen,calendario:vCal,posts:vPosts,visitas:vVisits,pauta:vPauta,pendientes:vTasks,meta:vMeta,tiktok:vTikTok})[tab]();
+$('#view').innerHTML=({resumen:vResumen,calendario:vCal,posts:vPosts,visitas:vVisits,pauta:vPauta,pendientes:vTasks,meta:vMeta,tiktok:vTikTok,ventas:vVentas})[tab]();
 }
 function weekRange(){const n=new Date();const s=new Date(n);s.setDate(n.getDate()-((n.getDay()+6)%7));const e=new Date(s);e.setDate(s.getDate()+6);return [ymd(s),ymd(e)]}
 function metaSpent(client,month){const M=META&&META[client];return M&&M.ads?M.ads.filter(a=>(a.start||'').slice(0,7)===month).reduce((s,a)=>s+(a.spend||0),0):0}
@@ -581,7 +582,7 @@ return `<div class="row" style="margin:0 0 12px"><h3 style="font-size:21px;margi
 <div class="card kpi"><div class="n">${fmtN(adViews)}</div><div class="l">Vistas pagadas</div><div class="small">${spend?mx$(spend/adViews*1000)+' por cada mil vistas':''}</div></div>
 <div class="card kpi"><div class="n">${clicks}</div><div class="l">Clics al sitio web</div><div class="small">${res} resultados en total (${ads.filter(a=>a.results).map(a=>a.results+' '+a.objective).join(', ')||'ninguno'})</div></div>
 </div>
-${budgetCard(M)}${pixelCard(M)}<h3 style="font-size:21px;margin:8px 0 12px">Cada pauta</h3><div class="grid g2" style="margin-bottom:24px">${ads.map(a=>adCard(a,M)).join('')}</div>
+${budgetCard(M)}<div class="note" style="margin-bottom:16px">¿Las pautas se convierten en compra? Revisa la pestaña <b>Ventas web</b>.</div><h3 style="font-size:21px;margin:8px 0 12px">Cada pauta</h3><div class="grid g2" style="margin-bottom:24px">${ads.map(a=>adCard(a,M)).join('')}</div>
 <h3 style="font-size:21px;margin:8px 0 12px">Presupuesto y boosts registrados a mano</h3>`}
 const PCOL={meta:'#C8A96E',tt:'#6FB7B0'};
 function budgetCard(M){const B=M.budget;if(!B)return '';const ads=M.ads||[];const mSp=ads.reduce((s,a)=>s+(a.spend||0),0),mCom=ads.filter(a=>a.status!=='Completada').reduce((s,a)=>s+(a.budget||0),0)+ads.filter(a=>a.status==='Completada').reduce((s,a)=>s+(a.spend||0),0);
@@ -598,6 +599,27 @@ return `<div class="card" style="margin-bottom:24px"><div class="row" style="mar
 <div class="grid g2" style="gap:24px;margin-top:12px"><div><div class="small" style="margin-bottom:8px">EMBUDO DEL SITIO (META) · ${esc(P.rangeLabel).toUpperCase()}</div>${P.funnel.map((f,i)=>`<div style="margin-bottom:10px"><div class="hb"><span style="color:${FUNCOL[i]}">${esc(f[0])}</span><span class="tr"><i style="width:${Math.max(1.5,f[1]/top*100)}%;background:${FUNCOL[i]}"></i></span><span class="small">${fmtN(f[1])}</span></div><div class="small">${FUNTXT[i]||''}${i?` <b style="color:${FUNCOL[i]}">${(f[1]/top*100).toFixed(1).replace('.0','')}% de las visitas.</b>`:''}</div></div>`).join('')}<div class="small" style="margin-top:6px">Última compra registrada por el píxel: ${P.lastPurchase?fmtD(P.lastPurchase):'ninguna'}</div></div>
 <div><div class="small" style="margin-bottom:8px">SHOPIFY · ${esc(S.rangeLabel||'').toUpperCase()}</div><div class="grid g2" style="gap:14px">${st(S.sessions,'Visitas'+(S.sessionsDelta?` · +${S.sessionsDelta}%`:''),FUNCOL[0],'Sesiones en la tienda; el % es contra los 3 días anteriores.')}${st(S.carts,'Al carrito',FUNCOL[3],'Visitas que agregaron una pieza.')}${st(S.checkouts,'Iniciaron pago',FUNCOL[2],'Llegaron a la página de pago.')}${st(S.orders,'Compras',FUNCOL[4],'Pedidos pagados en línea.')}</div>
 <div class="note" style="margin-top:14px">${esc(P.note)}</div></div></div></div>`}
+const SCOL={ig:'#D4869B',fb:'#8FA8C8',pauta:'#C8A96E',gg:'#A9C49B',dir:'#A89E91'};
+function vVentas(){const H=`<div class="mhead"><h2>Ventas web</h2><span class="small">Shopify + píxel de Meta</span></div>`;if(metaState==='cargando')return H+'<div class="empty">Cargando…</div>';const M=META[filt];const V=M&&M.sales;if(!V)return H+`<div class="empty">Todavía no hay datos de ventas de ${CLIENTS[filt].name}.</div>`;
+const kp=(n,l,t,col)=>`<div class="card kpi" style="border-top:3px solid ${col}"><div class="n" style="color:${col}">${n}</div><div class="l">${l}</div><div class="small">${t}</div></div>`;
+const conv=V.sessions?(V.onlineOrders/V.sessions*100):0;const mxs=Math.max(...V.sources.map(x=>x.v));const P=V.paid||{};
+return H+`<p class="small" style="margin:-6px 0 16px">Cuánto se vende en viriathus.com.mx y de dónde llega la gente: redes, pauta o Google. ${esc(V.rangeLabel)} (${esc(V.prevLabel)}). Datos de Shopify, actualizados a diario.</p>
+<div class="grid g4" style="margin-bottom:16px">
+${kp(money(V.total),'Ventas registradas',`${V.onlineOrders+V.manualOrders} pedido${V.onlineOrders+V.manualOrders===1?'':'s'} en Shopify${V.totalDelta?` · ${V.totalDelta}% vs. mes anterior`:''}.`,SCOL.pauta)}
+${kp(V.onlineOrders,'Compras en línea','Pedidos que la gente pagó sola en la web.',SCOL.gg)}
+${kp(fmtN(V.sessions),'Visitas a la tienda',`Sesiones en el sitio${V.sessionsDelta?` · ${V.sessionsDelta}% vs. mes anterior`:''}.`,SCOL.dir)}
+${kp(conv.toFixed(2)+'%','Conversión','De cada 100 visitas, cuántas compran en línea.',SCOL.fb)}</div>
+<div class="grid g2" style="margin-bottom:16px">
+<div class="card"><h3>¿De dónde llegan las visitas?</h3><div class="small" style="margin-bottom:10px">Cada origen tiene su color. Lo de redes incluye orgánico y anuncios vistos en esa red.</div>
+${V.sources.map(x=>`<div style="margin-bottom:12px;padding-left:10px;border-left:3px solid ${SCOL[x.k]}"><div class="hb"><span style="color:${SCOL[x.k]}">${esc(x.l)}</span><span class="tr"><i style="width:${Math.max(1.5,x.v/mxs*100)}%;background:${SCOL[x.k]}"></i></span><span class="small">${fmtN(x.v)}</span></div><div class="small">${esc(x.t)}${x.d!=null?` <b style="color:${SCOL[x.k]}">${x.d>0?'+':''}${x.d}% vs. mes anterior.</b>`:''}</div></div>`).join('')}</div>
+<div class="card"><h3>Ventas por origen</h3><div class="small" style="margin-bottom:10px">Pedidos y dinero que dejó cada origen en el periodo.</div><div class="tw"><table><thead><tr><th>Origen</th><th class="num">Pedidos</th><th class="num">Ventas</th></tr></thead><tbody>
+${V.bySource.map(x=>`<tr><td><span style="display:inline-block;width:10px;height:10px;background:${SCOL[x.k]};margin-right:8px"></span>${esc(x.l)}</td><td class="num">${x.orders}</td><td class="num" style="color:${x.total?SCOL[x.k]:'inherit'}">${money(x.total)}</td></tr>`).join('')}</tbody></table></div>
+<div style="margin-top:16px;padding-left:10px;border-left:3px solid ${SCOL.pauta}"><b style="color:${SCOL.pauta}">Pauta en Meta → tienda</b> <span class="small">· ${esc(P.rangeLabel||'')}</span>
+<div class="grid g2" style="gap:10px;margin-top:8px">${[['Clics en anuncios',P.clicks,'Clics al sitio desde las pautas.'],['Visitas a la tienda',P.sessions,`Todas las sesiones de esos días${P.sessionsDelta?` (+${P.sessionsDelta}%)`:''}.`],['Al carrito',P.carts,'Agregaron una pieza.'],['Compras',P.orders,'Pagaron en línea.']].map(x=>`<div><div class="lb">${x[0]}</div><div class="v" style="color:${SCOL.pauta}">${fmtN(x[1]||0)}</div><div class="small">${x[2]}</div></div>`).join('')}</div></div></div></div>
+${pixelCard(M)}
+<div class="card" style="margin-bottom:16px"><h3>Pedidos del periodo</h3><div class="small" style="margin-bottom:8px">Cada pedido con su canal y su origen.</div>${V.orders.length?`<div class="tw"><table><thead><tr><th>Pedido</th><th>Fecha</th><th>Pieza</th><th>Canal</th><th class="num">Total</th></tr></thead><tbody>${V.orders.map(o=>`<tr><td>${esc(o.n)}</td><td>${fmtD(o.date)}</td><td><div class="ttl" title="${esc(o.item)}">${esc(o.item)}</div><div class="small">${esc(o.origin)}</div></td><td>${esc(o.channel)}</td><td class="num">${money(o.total)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="small">Sin pedidos.</p>'}</div>
+<div class="note">${esc(V.note)}</div>
+<div class="row" style="margin-top:14px;gap:8px"><a class="btn" href="https://admin.shopify.com/store/viriathus-2/analytics" target="_blank" rel="noopener">Abrir Shopify Analytics</a><a class="btn" href="https://business.facebook.com/events_manager2/list?act=2313869762225819&business_id=153421702266911" target="_blank" rel="noopener">Abrir píxel en Meta</a></div>`}
 function ttCard(T){const col='var(--ttc,#111)';const ages=T.aud.ages,amx=Math.max(...ages.map(a=>a[1]));
 return `<div class="card" style="margin-bottom:16px"><div class="plat"><span class="net TT">TT</span><b>TikTok</b><span class="small" style="margin-left:8px">@${esc(T.user)}</span><div class="fol"><div class="n">${esc(T.followers)}</div><div class="small">seguidores</div></div></div>
 <div class="mk mk6">${T.k.map(k=>`<div><div class="lb">${esc(k.l)}</div><div class="v">${fmtN(k.v)}${delta(k.d,k.inv)}</div></div>`).join('')}</div>

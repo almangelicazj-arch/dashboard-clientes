@@ -234,6 +234,12 @@ body[data-client="viriathus"] a{color:var(--gold-l)}
 body[data-client="viriathus"] .ev.fecha{background:rgba(230,203,142,.12);border-color:var(--gold-l);color:var(--gold-l);font-style:italic}
 body[data-client="viriathus"] .lg-fecha{color:var(--gold-l)}
 body[data-client="viriathus"] .agenda .ft{font-weight:400;color:var(--cream);letter-spacing:.03em}
+.net.TT{background:#111;color:#fff}
+.grid>*{min-width:0}
+.mk.mk6{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media(max-width:900px){.mk.mk6{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.mk.mk6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+body[data-client="viriathus"] .net.TT{background:#0B0B0B;color:var(--gold-l);border:1px solid var(--gold)}
 </style>
 </head>
 <body>
@@ -258,7 +264,7 @@ body[data-client="viriathus"] .agenda .ft{font-weight:400;color:var(--cream);let
 <button data-tab="visitas">Visitas y sesiones</button>
 <button data-tab="pauta">Pauta</button>
 <button data-tab="pendientes">Pendientes</button>
-<button data-tab="meta">Estadísticas Meta</button>
+<button data-tab="meta">Estadísticas redes</button>
 </nav>
 <main id="view"></main>
 <div class="ov" id="ov"><div class="modal" id="modal"></div></div>
@@ -574,10 +580,21 @@ return `<div class="row" style="margin:0 0 12px"><h3 style="font-size:21px;margi
 </div>
 <div class="grid g2" style="margin-bottom:24px">${ads.map(a=>adCard(a,M)).join('')}</div>
 <h3 style="font-size:21px;margin:8px 0 12px">Presupuesto y boosts registrados a mano</h3>`}
+function ttCard(T){const col='var(--ttc,#111)';const ages=T.aud.ages,amx=Math.max(...ages.map(a=>a[1]));
+return `<div class="card" style="margin-bottom:16px"><div class="plat"><span class="net TT">TT</span><b>TikTok</b><span class="small" style="margin-left:8px">@${esc(T.user)}</span><div class="fol"><div class="n">${esc(T.followers)}</div><div class="small">seguidores</div></div></div>
+<div class="mk mk6">${T.k.map(k=>`<div><div class="lb">${esc(k.l)}</div><div class="v">${fmtN(k.v)}${delta(k.d,k.inv)}</div></div>`).join('')}</div>
+<div class="small" style="margin-top:10px">${esc(T.split||'')}</div>
+<div class="grid g2" style="gap:24px;margin-top:14px">
+<div><div class="small" style="margin-bottom:4px">DE DÓNDE VIENEN LAS VISTAS</div>${bars(T.traffic,ACC,1)}
+<div class="small" style="margin:14px 0 4px">SEGUIDORES · Hombres ${T.aud.m}% · Mujeres ${T.aud.f}%</div>${bars(ages,ACC,1)}
+<div class="small" style="margin:14px 0 4px">PAÍSES</div>${bars(T.aud.countries,ACC,1)}</div>
+<div><div class="small" style="margin-bottom:6px">VIDEOS DEL PERIODO (vistas totales)</div><div class="tw"><table><thead><tr><th>Fecha</th><th>Tema</th><th class="num">Vistas</th><th class="num">Me gusta</th><th class="num">Coment.</th></tr></thead><tbody>
+${T.posts.slice().sort((a,b)=>b.views-a.views).map((p,i)=>`<tr class="${i<3?'top':''}"><td>${fmtD(p.date.slice(0,10))}</td><td><div class="ttl" title="${esc(p.title)}">${esc(p.title)}</div></td><td class="num">${p.views.toLocaleString('es-MX')}</td><td class="num">${p.likes.toLocaleString('es-MX')}</td><td class="num">${p.comments}</td></tr>`).join('')}
+</tbody></table></div></div></div></div>`}
 function vMeta(){
-if(metaState==='cargando')return `<div class="mhead"><h2>Estadísticas Meta</h2></div><div class="empty">Cargando…</div>`;
+if(metaState==='cargando')return `<div class="mhead"><h2>Estadísticas de redes</h2></div><div class="empty">Cargando…</div>`;
 const M=META[filt];
-if(!M)return `<div class="mhead"><h2>Estadísticas Meta</h2></div><div class="empty">${metaState==='error'?'No se pudo cargar meta.json.':`Todavía no hay estadísticas de ${CLIENTS[filt].name}. Pídele a Claude que las traiga desde Meta Business Suite.`}</div>`;
+if(!M)return `<div class="mhead"><h2>Estadísticas de redes</h2></div><div class="empty">${metaState==='error'?'No se pudo cargar meta.json.':`Todavía no hay estadísticas de ${CLIENTS[filt].name}. Pídele a Claude que las traiga desde Meta Business Suite.`}</div>`;
 const posts=M.posts.filter(p=>mNet==='all'||p.net===mNet).slice().sort((a,b)=>mSort==='date'?b.date.localeCompare(a.date):b[mSort]-a[mSort]);
 const ig=M.posts.filter(p=>p.net==='IG');const avg=(arr,k)=>arr.length?Math.round(arr.reduce((s,p)=>s+p[k],0)/arr.length):0;
 const reels=ig.filter(p=>p.format==='Reel'),car=ig.filter(p=>p.format==='Carrusel');
@@ -585,8 +602,9 @@ const top3=ig.slice().sort((a,b)=>b.views-a.views).slice(0,3).map(p=>p.title);
 const ads=M.ads||[];const spend=ads.reduce((s,a)=>s+(a.spend||0),0),adViews=ads.reduce((s,a)=>s+(a.views||0),0),clicks=ads.reduce((s,a)=>s+(a.linkClicks||0),0),res=ads.reduce((s,a)=>s+(a.results||0),0);
 const boosted=new Set(ads.map(a=>a.post).filter(Boolean));const Y=M.adsYear||{total:ads.length};
 const cols=[['Fecha','date'],['Red'],['Formato'],['Tema'],['Vistas','views'],[mNet==='FB'?'Espectadores':'Alcance','reach'],['Interacciones','inter'],['Me gusta','likes'],['Coment.','comments'],['Compart.','shares'],['Guardados','saves'],['Seguidores','follows']];
-return `<div class="mhead"><h2>Estadísticas Meta</h2><span class="small">${esc(M.rangeLabel)} · actualizado ${fmtD(M.updated)} desde Meta Business Suite</span></div>
+return `<div class="mhead"><h2>Estadísticas de redes</h2><span class="small">${esc(M.rangeLabel)} · actualizado ${fmtD(M.updated)} desde Meta Business Suite</span></div>
 <div class="grid g2" style="margin-bottom:16px">${platCard('ig',M.ig,M)}${platCard('fb',M.fb,M)}</div>
+${M.tt?ttCard(M.tt):''}
 <div class="row" style="margin:8px 0 12px"><h2>Contenido orgánico</h2><span class="small">Las pautas están en la pestaña Pauta.</span></div>
 <div class="grid g4" style="margin-bottom:16px">
 <div class="card kpi"><div class="n">${M.posts.length}</div><div class="l">Publicaciones</div><div class="small">${ig.length} en IG · ${M.posts.length-ig.length} en FB (+ ${(M.ig.stories?.n||0)+(M.fb.stories?.n||0)} historias)</div></div>

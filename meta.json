@@ -1296,6 +1296,168 @@
    "total": 4,
    "completed": 1,
    "active": 3
+  },
+  "tt": {
+   "user": "viriathusantiguedades",
+   "followers": "3.2 mil",
+   "k": [
+    {
+     "l": "Vistas de video",
+     "v": 17100,
+     "d": 219.7,
+     "inv": false
+    },
+    {
+     "l": "Vistas del perfil",
+     "v": 212,
+     "d": 36.8,
+     "inv": false
+    },
+    {
+     "l": "Me gusta",
+     "v": 1200,
+     "d": 250.3,
+     "inv": false
+    },
+    {
+     "l": "Comentarios",
+     "v": 7,
+     "d": 600,
+     "inv": false
+    },
+    {
+     "l": "Compartidos",
+     "v": 54,
+     "d": 74.2,
+     "inv": false
+    },
+    {
+     "l": "Seguidores netos",
+     "v": 97,
+     "d": 16.9,
+     "inv": false
+    }
+   ],
+   "split": "93.1% de las vistas llegan desde \"Para ti\": TikTok te está mostrando a gente que aún no te sigue.",
+   "traffic": [
+    [
+     "Para ti",
+     93.1
+    ],
+    [
+     "Perfil",
+     3.2
+    ],
+    [
+     "Búsqueda",
+     3.1
+    ],
+    [
+     "Siguiendo",
+     0.6
+    ]
+   ],
+   "aud": {
+    "m": 64,
+    "f": 36,
+    "ages": [
+     [
+      "18-24",
+      15.1
+     ],
+     [
+      "25-34",
+      44.9
+     ],
+     [
+      "35-44",
+      23.5
+     ],
+     [
+      "45-54",
+      11
+     ],
+     [
+      "55+",
+      5.5
+     ]
+    ],
+    "countries": [
+     [
+      "México",
+      84.2
+     ],
+     [
+      "Estados Unidos",
+      1.5
+     ]
+    ]
+   },
+   "posts": [
+    {
+     "date": "2026-11-26 19:22",
+     "title": "La Navidad ha llegado a Viriathus",
+     "views": 6949,
+     "likes": 214,
+     "comments": 1
+    },
+    {
+     "date": "2026-11-23 19:00",
+     "title": "9 ideas para incorporar piezas de Viriathus",
+     "views": 479,
+     "likes": 17,
+     "comments": 0
+    },
+    {
+     "date": "2026-11-18 17:05",
+     "title": "La Biblioteca de Viriathus",
+     "views": 603,
+     "likes": 72,
+     "comments": 0
+    },
+    {
+     "date": "2026-11-15 17:33",
+     "title": "Visitar Viriathus es adentrarse…",
+     "views": 770,
+     "likes": 67,
+     "comments": 2
+    },
+    {
+     "date": "2026-11-14 22:05",
+     "title": "El Salón Inglés",
+     "views": 1390,
+     "likes": 134,
+     "comments": 0
+    },
+    {
+     "date": "2026-11-09 18:41",
+     "title": "Hay lugares que no solo se visitan",
+     "views": 853,
+     "likes": 70,
+     "comments": 2
+    },
+    {
+     "date": "2026-11-07 18:01",
+     "title": "Entre páginas que han resistido",
+     "views": 962,
+     "likes": 96,
+     "comments": 2
+    },
+    {
+     "date": "2026-11-07 08:28",
+     "title": "La elegancia de lo antiguo permanece",
+     "views": 779,
+     "likes": 89,
+     "comments": 1
+    },
+    {
+     "date": "2026-11-05 16:33",
+     "title": "La biblioteca de Viriathus",
+     "views": 1989,
+     "likes": 217,
+     "comments": 0
+    }
+   ]
   }
  },
  "irene": null

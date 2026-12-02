@@ -1010,6 +1010,37 @@
   ],
   "ads": [
    {
+    "name": "Únete al equipo Viriathus (vacante)",
+    "ig": "https://www.instagram.com/p/DgbPJT-lN8E/embed/",
+    "post": "2026-12-01 18:11",
+    "platforms": "Facebook, Instagram, Messenger, WhatsApp",
+    "start": "2026-12-02",
+    "end": "2026-12-04",
+    "status": "Activa",
+    "objective": "Recibir más mensajes",
+    "results": 0,
+    "cpr": null,
+    "spend": 0,
+    "budget": 39.5,
+    "views": 0,
+    "viewers": 0,
+    "inter": null,
+    "linkClicks": null,
+    "ctr": null,
+    "videoPlays": null,
+    "thruplays": null,
+    "avgWatch": null,
+    "plays3s": null,
+    "gender": {
+     "f": 0,
+     "m": 0,
+     "nb": 0
+    },
+    "placements": [],
+    "regions": [],
+    "note": "Recién aprobada (2 dic): Meta todavía no muestra resultados. Se pautó la versión publicada en la página de Facebook; la de Instagram no era promocionable. Categoría Empleo · CDMX +17 km · $19.75 al día por 2 días."
+   },
+   {
     "name": "La Navidad ha llegado a Viriathus",
     "ig": "https://www.instagram.com/reel/DgOWH8jsOAc/embed/",
     "post": "2026-11-26 18:03",
@@ -1293,9 +1324,9 @@
   ],
   "adsYear": {
    "label": "2026",
-   "total": 4,
+   "total": 5,
    "completed": 1,
-   "active": 3
+   "active": 4
   },
   "tt": {
    "user": "viriathusantiguedades",

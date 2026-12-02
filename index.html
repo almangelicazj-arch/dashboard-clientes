@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clientes · Mich</title>
+<title>Clientes · Almangélica Zúñiga</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -147,23 +147,98 @@ tbody tr:hover{background:#FAFAF8}
 .net{font-size:10px;font-weight:700;padding:2px 6px;border-radius:4px;color:#fff}
 .net.IG{background:#B5456E}.net.FB{background:#3B66B0}
 .top{background:#FBF6EA}
+.adig{margin:-4px 0 14px;text-align:center}
+.adig iframe{display:block;width:100%;max-width:340px;height:610px;margin:0 auto 6px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.adig .lbl{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px;text-align:left}
 .gbar{display:flex;height:8px;border-radius:99px;overflow:hidden;margin:4px 0}
 .gbar i{display:block;height:100%}
 .pz{font-size:10px;font-weight:700;padding:1px 6px;border-radius:4px;background:var(--vir-soft);color:var(--vir)}
 .adc .mk .v{font-size:18px}
-.adtop{display:flex;gap:16px;margin-bottom:14px}
-.adimg{border:0;padding:0;cursor:zoom-in;flex:0 0 108px;width:108px;aspect-ratio:9/16;border-radius:8px;overflow:hidden;background:#1E1D1C;display:block}
-.adimg img{width:100%;height:100%;object-fit:cover;display:block}
-.adsum{display:flex;gap:18px;flex-wrap:wrap}
-.adsum div{display:flex;flex-direction:column}
-.adsum b{font-size:20px;font-family:"Cormorant Garamond",serif}
 @media(max-width:600px){.mk{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:16px 16px 60px}header,nav{padding-left:16px;padding-right:16px}nav{overflow-x:auto;flex-wrap:nowrap}nav button{white-space:nowrap}.mk .lb{word-break:break-word}}
+/* ===== Tema Viriathus (inspirado en viriathus.com.mx) ===== */
+body[data-client="viriathus"]{--bg:#161616;--panel:#1D1D1D;--ink:#ECE7E0;--muted:#A89E91;--line:#332E29;--charcoal:#0B0B0B;--vir:#C8A96E;--vir-soft:rgba(200,169,110,.14);--gold:#C8A96E;--gold-l:#E6CB8E;--cream:#E8DCC8;--warn:#E08C76;--ok:#A9C49B;--r:2px;--igc:#C8A96E;--fbc:#ECE7E0;--acc:#C8A96E;font-family:"Times New Roman",Times,serif;font-size:15.5px;color-scheme:dark}
+html:has(body[data-client="viriathus"]){background:#161616}
+body[data-client="viriathus"] h1,body[data-client="viriathus"] h2,body[data-client="viriathus"] h3{font-family:"Times New Roman",Times,serif;font-weight:400}
+body[data-client="viriathus"] header{background:#000;border-bottom:1px solid rgba(200,169,110,.45)}
+body[data-client="viriathus"] header .sub{color:var(--gold-l);letter-spacing:.3em;font-size:10.5px}
+body[data-client="viriathus"] #cName{font-size:27px;letter-spacing:.34em;text-transform:uppercase;line-height:1.1}
+body[data-client="viriathus"] #cName::after{content:"Antigüedades • Interiorismo";display:block;font-size:10px;letter-spacing:.3em;color:var(--cream);margin-top:5px}
+body[data-client="viriathus"] .switch{background:#111;border-color:#3a342d}
+body[data-client="viriathus"] .switch button{font-family:inherit;letter-spacing:.08em}
+body[data-client="viriathus"] .switch button.on[data-f="viriathus"]{background:var(--gold);color:#111}
+body[data-client="viriathus"] .sync{color:var(--cream)}
+body[data-client="viriathus"] nav{background:#101010;border-bottom:1px solid var(--line)}
+body[data-client="viriathus"] nav button{color:var(--muted);text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:400}
+body[data-client="viriathus"] nav button.on{color:var(--gold-l);border-color:var(--gold)}
+body[data-client="viriathus"] main h2,body[data-client="viriathus"] .row h2,body[data-client="viriathus"] .mhead h2{text-transform:uppercase;letter-spacing:.06em;font-size:27px;color:var(--ink)}
+body[data-client="viriathus"] .row h2::after,body[data-client="viriathus"] .mhead h2::after{content:"";display:block;width:44px;height:1px;background:var(--gold);margin-top:8px}
+body[data-client="viriathus"] .row .small,body[data-client="viriathus"] .mhead .small{font-style:italic;color:var(--cream);font-size:13.5px}
+body[data-client="viriathus"] h3{color:var(--cream);font-size:21px}
+body[data-client="viriathus"] .card{background:var(--panel);border:1px solid var(--line)}
+body[data-client="viriathus"] .kpi .n,body[data-client="viriathus"] .plat .fol .n,body[data-client="viriathus"] .adsum b{font-family:"Times New Roman",Times,serif;color:var(--ink);font-weight:400}
+body[data-client="viriathus"] .kpi .l,body[data-client="viriathus"] .mk .lb,body[data-client="viriathus"] th,body[data-client="viriathus"] .cal .h,body[data-client="viriathus"] .adig .lbl{color:var(--gold-l);letter-spacing:.2em;font-weight:400;font-size:10.5px}
+body[data-client="viriathus"] .mk div{border-color:var(--line)}
+body[data-client="viriathus"] .mk .v{font-weight:400;font-size:21px}
+body[data-client="viriathus"] .small{color:var(--muted)}
+body[data-client="viriathus"] .plat b{font-family:"Times New Roman",Times,serif;font-weight:400;letter-spacing:.04em}
+body[data-client="viriathus"] .btn{background:transparent;color:var(--ink);border:1px solid rgba(200,169,110,.6);border-radius:0;text-transform:uppercase;letter-spacing:.16em;font-size:11.5px;font-weight:400;padding:9px 16px}
+body[data-client="viriathus"] .btn:hover{border-color:var(--gold);color:var(--gold-l)}
+body[data-client="viriathus"] .btn.primary{background:var(--ink);color:#111;border-color:var(--ink)}
+body[data-client="viriathus"] .btn.primary:hover{background:var(--gold);border-color:var(--gold);color:#111}
+body[data-client="viriathus"] .btn.ghost{border-color:#3a342d;color:var(--ink)}
+body[data-client="viriathus"] .btn.danger{color:var(--warn)}
+body[data-client="viriathus"] .seg{border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] .seg button{background:transparent;color:var(--muted);font-family:inherit;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+body[data-client="viriathus"] .seg button.on{background:var(--gold);color:#111}
+body[data-client="viriathus"] table{background:var(--panel);border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] th{background:#181818}
+body[data-client="viriathus"] th,body[data-client="viriathus"] td{border-color:var(--line)}
+body[data-client="viriathus"] tbody tr:hover{background:rgba(236,231,224,.035)}
+body[data-client="viriathus"] .top{background:rgba(200,169,110,.07)}
+body[data-client="viriathus"] .st{background:rgba(236,231,224,.08);color:var(--cream);border-radius:0;letter-spacing:.06em}
+body[data-client="viriathus"] .st.Publicado,body[data-client="viriathus"] .st.Hecho,body[data-client="viriathus"] .st.Hecha{background:rgba(169,196,155,.14);color:var(--ok)}
+body[data-client="viriathus"] .st.Programado,body[data-client="viriathus"] .st.Aprobado,body[data-client="viriathus"] .st.Activo{background:rgba(200,169,110,.16);color:var(--gold-l)}
+body[data-client="viriathus"] .st.vencido{background:rgba(224,140,118,.14);color:var(--warn)}
+body[data-client="viriathus"] .tag.viriathus,body[data-client="viriathus"] .pz{background:var(--vir-soft);color:var(--gold-l);border-radius:0;letter-spacing:.08em}
+body[data-client="viriathus"] .net{border-radius:0;letter-spacing:.08em}
+body[data-client="viriathus"] .net.IG{background:var(--gold);color:#111}
+body[data-client="viriathus"] .net.FB{background:var(--ink);color:#111}
+body[data-client="viriathus"] .bar,body[data-client="viriathus"] .hb .tr{background:#2A2622}
+body[data-client="viriathus"] .empty{background:var(--panel);border-color:var(--line);color:var(--muted);font-style:italic;border-radius:0}
+body[data-client="viriathus"] .agenda li{border-color:var(--line)}
+body[data-client="viriathus"] .cal{background:var(--line);border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] .cal .h{background:#181818}
+body[data-client="viriathus"] .cal .c{background:var(--panel)}
+body[data-client="viriathus"] .cal .c:hover{background:#232120}
+body[data-client="viriathus"] .cal .c.out{background:#181818;color:#5D564F}
+body[data-client="viriathus"] .cal .c.today .num{background:var(--gold);color:#111}
+body[data-client="viriathus"] .ev{border-radius:0}
+body[data-client="viriathus"] .ev.viriathus{background:var(--vir-soft);border-color:var(--gold);color:var(--ink)}
+body[data-client="viriathus"] .ev.visit,body[data-client="viriathus"] .ev.task{background:transparent}
+body[data-client="viriathus"] .col{background:#191919;border:1px solid var(--line);border-radius:0}
+body[data-client="viriathus"] .tk{background:var(--panel);border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] .ov{background:rgba(0,0,0,.72)}
+body[data-client="viriathus"] .modal{background:#1B1B1B;border:1px solid rgba(200,169,110,.4);border-radius:0;color:var(--ink)}
+body[data-client="viriathus"] .f label{color:var(--gold-l);letter-spacing:.14em;text-transform:uppercase;font-size:10.5px}
+body[data-client="viriathus"] .f input,body[data-client="viriathus"] .f select,body[data-client="viriathus"] .f textarea{background:#141414;color:var(--ink);border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] .checks label{color:var(--ink)}
+body[data-client="viriathus"] .note{background:rgba(200,169,110,.07);border-color:rgba(200,169,110,.3);color:var(--cream);border-radius:0;font-style:italic}
+body[data-client="viriathus"] .toast{background:var(--gold);color:#111;border-radius:0}
+body[data-client="viriathus"] .adig iframe{border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] .adimg{border-radius:0}
+body[data-client="viriathus"] a{color:var(--gold-l)}
+.ev.fecha{background:#FFF7E6;border-color:#C99A2E;color:#7A5A12}
+.lg-fecha{color:#B0862A}
+.agenda .ft{font-weight:600}
+body[data-client="viriathus"] .ev.fecha{background:rgba(230,203,142,.12);border-color:var(--gold-l);color:var(--gold-l);font-style:italic}
+body[data-client="viriathus"] .lg-fecha{color:var(--gold-l)}
+body[data-client="viriathus"] .agenda .ft{font-weight:400;color:var(--cream);letter-spacing:.03em}
 </style>
 </head>
 <body>
 <header>
 <div>
-<div class="sub">Freelance · Mich · Cliente</div>
+<div class="sub">Almangélica Zúñiga · Marketing · Cliente</div>
 <h1 id="cName">Viriathus</h1>
 </div>
 <div class="switch" role="tablist" aria-label="Cliente">
@@ -291,7 +366,7 @@ D=norm(data);localStorage.setItem(LS_DATA,JSON.stringify(D));setDirty(false);ren
 function render(){
 document.querySelectorAll('nav [data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
 document.querySelectorAll('.switch [data-f]').forEach(b=>b.classList.toggle('on',b.dataset.f===filt));
-document.body.dataset.client=filt;$('#cName').textContent=CLIENTS[filt].name;document.title=CLIENTS[filt].name+' · Mich';
+document.body.dataset.client=filt;themeCols();$('#cName').textContent=CLIENTS[filt].name;document.title=CLIENTS[filt].name+' · Almangélica Zúñiga';
 if(location.hash.slice(1)!==filt)history.replaceState(null,'','#'+filt);try{localStorage.setItem(LS_CLIENT,filt)}catch(e){}
 $('#view').innerHTML=({resumen:vResumen,calendario:vCal,posts:vPosts,visitas:vVisits,pauta:vPauta,pendientes:vTasks,meta:vMeta})[tab]();
 }
@@ -334,27 +409,78 @@ ${['Idea','En producción','Aprobado','Programado','Publicado'].map(s=>`<span cl
 </div>
 </div>`;
 }
+/* ---------- Fechas importantes y sugerencias ---------- */
+const FECHAS=[
+{md:'01-01',t:'Año Nuevo',v:'Carrusel "Piezas para empezar el año": objetos que traen historia a un espacio nuevo.'},
+{md:'01-06',t:'Día de Reyes',v:'Juguetes, cajas y objetos de colección como regalo de Reyes con historia.'},
+{md:'02-02',t:'Día de la Candelaria',v:'Story: vajillas y platones antiguos para la reunión de tamales.'},
+{m:'02',t:'Semana del arte en CDMX (Zona MACO y ferias)',approx:1,v:'Reel del showroom como parada de la semana del arte; arte y gráfica antigua. Confirma fechas de 2027.'},
+{md:'02-14',t:'San Valentín',v:'"Regalos con historia": piezas pequeñas para regalar (bolsas, joyeros, binoculares de ópera).'},
+{md:'03-08',t:'Día Internacional de la Mujer',v:'Carrusel sobre piezas hechas o diseñadas por mujeres en la historia.'},
+{md:'03-20',t:'Inicio de primavera',v:'"Renueva tu espacio": antes y después de un rincón con una pieza antigua.'},
+{d:'2027-03-21',t:'Semana Santa (21–28 mar)',v:'Contenido tranquilo: arte sacro, libros antiguos; avisa horario del showroom.'},
+{md:'04-18',t:'Día Internacional de los Monumentos y Sitios',v:'Historia de Roma Norte y de la casona de Mérida 22.'},
+{md:'04-23',t:'Día Internacional del Libro',v:'Reel de la biblioteca (tus reels de biblioteca son los de más alcance) + libros destacados.'},
+{md:'04-30',t:'Día del Niño',v:'Juguetes y objetos antiguos de infancia; nostalgia.'},
+{md:'05-10',t:'Día de las Madres',v:'Guía de regalos: piezas para mamá (bolsas, porcelana, joyeros). Publícala 7–10 días antes.'},
+{md:'05-15',t:'Día del Maestro',v:'Instrumentos científicos y libros de estudio antiguos.'},
+{md:'05-18',t:'Día Internacional de los Museos',v:'"Un museo que puedes llevarte a casa": recorrido por el showroom.'},
+{m:'05',t:'Hot Sale',approx:1,v:'Si hay promoción en viriathus.com.mx, carrusel de piezas seleccionadas. Confirma fechas.'},
+{d:'2027-06-20',t:'Día del Padre',v:'Guía de regalos para papá: escritorios, instrumentos, relojes, libros. Publícala 7–10 días antes.'},
+{md:'08-19',t:'Día Mundial de la Fotografía',v:'Cámaras y fotografías antiguas; detrás de cámaras de las sesiones del showroom.'},
+{md:'09-15',t:'Fiestas Patrias',v:'Piezas mexicanas y su historia; contenido del 15 y 16 de septiembre.'},
+{md:'09-27',t:'Día Mundial del Turismo',v:'"Visita Viriathus": cómo llegar, horario y qué ver en el showroom.'},
+{md:'10-31',t:'Halloween',v:'Curiosidades y objetos misteriosos de la colección.'},
+{md:'11-01',t:'Día de Muertos (1–2 nov)',v:'Altar con piezas antiguas: fotografías, velas, candelabros, cristalería.'},
+{m:'11',t:'El Buen Fin',approx:1,v:'Si hay promoción, anúnciala una semana antes y pauta el post. Confirma fechas.'},
+{md:'11-20',t:'Día de la Revolución',v:'Objetos y fotografías de la época revolucionaria.'},
+{md:'12-01',t:'Temporada navideña',v:'Reel del Gran Salón decorado (tu reel navideño tuvo buen alcance); vajillas y candelabros.'},
+{md:'12-12',t:'Día de la Virgen de Guadalupe',v:'Arte sacro y piezas religiosas antiguas, con respeto y contexto histórico.'},
+{md:'12-15',t:'Últimos regalos de Navidad',v:'Carrusel "Regalos con historia" con precios o rangos; recuerda el horario de diciembre.'},
+{md:'12-24',t:'Nochebuena y Navidad',v:'Mesa navideña puesta con vajilla, cristalería y candelabros antiguos.'},
+{md:'12-31',t:'Fin de año',v:'Brindis con cristalería antigua; agradecimiento a clientes.'}
+];
+const IDEAS={viriathus:[
+['Pieza de la semana','Carrusel: foto de la pieza sola en fondo #272625 + detalle + su historia y época.'],
+['Recorrido en reel','Reel de un salón o de la biblioteca (tus reels de biblioteca son los de mayor alcance).'],
+['Cómo integrarla','Carrusel "Ideas para incorporar piezas antiguas" (tu "9 ideas…" pasó de 3 mil vistas).'],
+['Historia detrás del objeto','"¿Sabías que…?" sobre un instrumento científico, libro o mueble.'],
+['Antes y después','Un espacio antes y después de integrar piezas de Viriathus.'],
+['Detrás de cámaras','Llegada de piezas, montaje del showroom o restauración.'],
+['Visítanos','Story o post con dirección, horario y WhatsApp para el fin de semana.']
+],irene:[]};
+function fechasDe(y,m){const mm=String(m).padStart(2,'0');return FECHAS.map((f,i)=>({...f,i})).filter(f=>f.d?f.d.slice(0,7)===y+'-'+mm:f.md?f.md.slice(0,2)===mm:f.m===mm).map(f=>({...f,date:f.d||(f.md?y+'-'+f.md:null)}))}
 function vCal(){
 const [y,m]=calMonth.split('-').map(Number);
 const first=new Date(y,m-1,1);const start=new Date(first);start.setDate(1-((first.getDay()+6)%7));
-const t=today();let cells='';
+const t=today();let cells='';const FM=fechasDe(y,m);
 for(let i=0;i<42;i++){
 const d=new Date(start);d.setDate(start.getDate()+i);const k=ymd(d);
 if(i===35&&d.getMonth()!==m-1)break;
 const evs=[
+...FM.filter(f=>f.date===k).map(f=>`<div class="ev fecha" data-fecha="${f.i}" title="${esc(f.t)}">★ ${esc(f.t)}</div>`),
 ...D.posts.filter(p=>pass(p)&&p.date===k).sort((a,b)=>(a.time||'').localeCompare(b.time||'')).map(p=>`<div class="ev ${p.client}" data-edit="posts:${p.id}" title="${esc(p.title)}">${p.time?p.time+' ':''}${esc(p.title)}</div>`),
 ...D.visits.filter(v=>pass(v)&&v.date===k).map(v=>`<div class="ev visit ${v.client}" data-edit="visits:${v.id}">◇ ${esc(v.type)}</div>`),
 ...D.tasks.filter(x=>pass(x)&&x.due===k&&x.status!=='Hecho').map(x=>`<div class="ev task" data-edit="tasks:${x.id}">⚑ ${esc(x.title)}</div>`)
 ];
 cells+=`<div class="c ${d.getMonth()!==m-1?'out':''} ${k===t?'today':''}" data-day="${k}"><span class="num">${d.getDate()}</span>${evs.join('')}</div>`;
 }
+const ideas=IDEAS[filt]||[];
 return `
 <div class="row"><h2>${MES[m-1][0].toUpperCase()+MES[m-1].slice(1)} ${y}</h2>
 <button class="btn" data-cal="-1">←</button><button class="btn" data-cal="0">Hoy</button><button class="btn" data-cal="1">→</button>
 <button class="btn primary" data-new="posts">+ Post</button><button class="btn" data-new="visits">+ Visita</button></div>
-<div class="legend" style="margin-bottom:10px"><span>${tag(filt)} post</span><span>◇ visita / sesión</span><span style="color:var(--warn)">⚑ entrega</span><span>Toca un día para agregar.</span></div>
-<div class="cal">${['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].map(h=>`<div class="h">${h}</div>`).join('')}${cells}</div>`;
+<div class="legend" style="margin-bottom:10px"><span>${tag(filt)} post</span><span class="lg-fecha">★ fecha importante</span><span>◇ visita / sesión</span><span style="color:var(--warn)">⚑ entrega</span><span>Toca un día para agregar.</span></div>
+<div class="cal">${['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].map(h=>`<div class="h">${h}</div>`).join('')}${cells}</div>
+<div class="grid g2" style="margin-top:16px">
+<div class="card"><h3>Fechas importantes de ${MES[m-1]}</h3>${FM.length?`<ul class="agenda">${FM.map(f=>`<li data-fecha="${f.i}"><span class="d">${f.date?fmtD(f.date):'Todo el mes'}</span><span style="flex:1"><b class="ft">${esc(f.t)}</b>${f.approx?' <span class="small">(fechas por confirmar)</span>':''}${f.v&&filt==='viriathus'?`<br><span class="small">${esc(f.v)}</span>`:''}</span></li>`).join('')}</ul>`:'<p class="small">No hay fechas clave este mes; usa las sugerencias de la derecha.</p>'}</div>
+<div class="card"><h3>Sugerencias de posts</h3>${ideas.length?`<ul class="agenda">${ideas.map((x,i)=>`<li data-idea="${i}"><span style="flex:1"><b class="ft">${esc(x[0])}</b><br><span class="small">${esc(x[1])}</span></span><span class="small" style="white-space:nowrap">+ Agregar</span></li>`).join('')}</ul>`:'<p class="small">Pídele a Claude sugerencias para este cliente.</p>'}</div>
+</div>`;
 }
+function openFecha(i){const f=FECHAS[i];const [y,m]=calMonth.split('-').map(Number);const date=f.d||(f.md?y+'-'+f.md:y+'-'+f.m+'-01');
+$('#modal').innerHTML=`<h2>★ ${esc(f.t)}</h2><p class="small">${f.d||f.md?fmtD(date):'Durante '+MES[m-1]}${f.approx?' · fechas por confirmar':''}</p>${f.v&&filt==='viriathus'?`<div class="note">Sugerencia: ${esc(f.v)}</div>`:''}
+<div class="mfoot"><button class="btn" id="cancel">Cerrar</button><button class="btn primary" id="addf">Agregar como idea de post</button></div>`;
+$('#ov').classList.add('show');$('#cancel').onclick=closeM;$('#addf').onclick=()=>openForm('posts',null,{date,title:f.t,status:'Idea',notes:f.v||''})}
 function table(rows,cols,k,emptyMsg){
 if(!rows.length)return `<div class="empty">${emptyMsg}</div>`;
 return `<table><thead><tr>${cols.map(c=>`<th>${c[0]}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr data-edit="${k}:${r.id}">${cols.map(c=>`<td>${c[1](r)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
@@ -400,7 +526,8 @@ ${it.map(x=>`<div class="tk" data-edit="tasks:${x.id}"><span class="st">${esc(x.
 let META={viriathus:null,irene:null}, metaState='cargando';
 async function loadMeta(){try{const r=await fetch('meta.json?t='+Date.now());if(!r.ok)throw 0;META=await r.json();metaState='ok'}catch(e){metaState='error'}if(tab==='meta'||tab==='pauta'||tab==='resumen')render()}
 let mNet='all', mSort='views';
-const IGC='#B5456E',FBC='#3B66B0';
+let IGC='#B5456E',FBC='#3B66B0',ACC='#8A6A3B';
+function themeCols(){const st=getComputedStyle(document.body);IGC=st.getPropertyValue('--igc').trim()||'#B5456E';FBC=st.getPropertyValue('--fbc').trim()||'#3B66B0';ACC=st.getPropertyValue('--acc').trim()||'#8A6A3B'}
 function fmtN(n){if(n==null||n==='')return '—';if(typeof n!=='number')return esc(n);return n>=10000?(n/1000).toLocaleString('es-MX',{maximumFractionDigits:1})+' mil':n.toLocaleString('es-MX')}
 function mx$(n){return n==null?'—':'$'+Number(n).toLocaleString('es-MX',{minimumFractionDigits:2,maximumFractionDigits:2})}
 function delta(v,inv){if(v==null)return '';const good=inv?v<0:v>0;return `<span class="dl ${good?'up':'dn'}">${v>0?'↑':'↓'} ${Math.abs(v).toLocaleString('es-MX')}%</span>`}
@@ -424,14 +551,13 @@ return `<div class="card"><h3>Audiencia · ${nm}</h3><div class="small">Hombres 
 function adCard(a,M){const post=a.post?M.posts.find(p=>p.date===a.post&&p.net==='IG'):null;
 const st=a.status==='Activa'?'Activo':a.status;const g=a.gender||{};
 const m=[['Resultados',a.results?`${a.results}`:'0',a.objective],['Costo x resultado',mx$(a.cpr)],['Gastado',mx$(a.spend),'de '+money(a.budget)],['Vistas',fmtN(a.views)],['Espectadores',fmtN(a.viewers)],['Interacciones',fmtN(a.inter)],['Clics al enlace',fmtN(a.linkClicks),a.ctr!=null?'CTR '+a.ctr+'%':''],['Reproducciones 3 s',fmtN(a.plays3s),a.thruplays!=null?a.thruplays+' ThruPlays':''],['Tiempo prom.',a.avgWatch||'—']];
-return `<div class="card adc"><div class="adtop">${a.img?`<button type="button" class="adimg" data-adimg="${esc(a.name)}" title="Ver más grande"><img src="${esc(a.img)}" alt="Pauta: ${esc(a.name)}" loading="lazy"></button>`:''}<div style="flex:1;min-width:0"><div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:4px"><h3 style="margin:0;flex:1">${esc(a.name)}</h3>${stCell(st)}</div>
-<div class="small" style="margin-bottom:10px">${fmtD(a.start)} – ${fmtD(a.end)} · ${esc(a.platforms)} · Objetivo: ${esc(a.objective)}</div>
-<div class="adsum"><div><span class="small">Personas alcanzadas</span><b>${fmtN(a.viewers)}</b></div><div><span class="small">Costo por mil vistas</span><b>${a.spend&&a.views?mx$(a.spend/a.views*1000):'—'}</b></div></div></div></div>
+return `<div class="card adc">${a.ig?`<div class="adig"><div class="lbl">Publicación pautada</div><iframe src="${esc(a.ig)}" title="Publicación pautada: ${esc(a.name)}" loading="lazy" scrolling="no" allowtransparency="true"></iframe><a class="small" href="${esc(a.ig.replace(/embed\/$/,""))}" target="_blank" rel="noopener">Abrir en Instagram ↗</a></div>`:""}<div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:4px"><h3 style="margin:0;flex:1">${esc(a.name)}</h3>${stCell(st)}</div>
+<div class="small" style="margin-bottom:12px">${fmtD(a.start)} – ${fmtD(a.end)} · ${esc(a.platforms)} · Objetivo: ${esc(a.objective)}</div>
 <div class="mk">${m.map(x=>`<div><div class="lb">${x[0]}</div><div class="v">${x[1]}</div>${x[2]?`<div class="small">${esc(x[2])}</div>`:''}</div>`).join('')}</div>
 <div class="small" style="margin:14px 0 4px">Quién lo vio</div>
 <div class="gbar"><i style="width:${g.f}%;background:${IGC}"></i><i style="width:${g.m}%;background:${FBC}"></i><i style="width:${g.nb}%;background:#B9B6B0"></i></div>
 <div class="small">Mujeres ${g.f}% · Hombres ${g.m}%${g.nb?' · No binario '+g.nb+'%':''}</div>
-<div class="grid g2" style="gap:18px;margin-top:10px"><div><div class="small" style="margin-bottom:4px">UBICACIONES (vistas)</div>${bars(a.placements,'#8A6A3B')}</div><div><div class="small" style="margin-bottom:4px">ESTADOS (vistas)</div>${bars(a.regions,'#8A6A3B')}</div></div>
+<div class="grid g2" style="gap:18px;margin-top:10px"><div><div class="small" style="margin-bottom:4px">UBICACIONES (vistas)</div>${bars(a.placements,ACC)}</div><div><div class="small" style="margin-bottom:4px">ESTADOS (vistas)</div>${bars(a.regions,ACC)}</div></div>
 ${post?`<div class="note" style="margin:12px 0 0">Publicación orgánica (${fmtD(post.date.slice(0,10))}): ${post.views.toLocaleString('es-MX')} vistas · ${post.reach.toLocaleString('es-MX')} alcance · ${post.likes} me gusta · ${post.saves} guardados · ${post.follows} seguidores${post.adViews?` · ${post.adViews.toLocaleString('es-MX')} de esas vistas vinieron del anuncio`:''}</div>`:''}
 ${a.note?`<div class="small" style="margin-top:8px;color:var(--warn)">${esc(a.note)}</div>`:''}</div>`}
 function metaPauta(){const M=META[filt];
@@ -474,7 +600,7 @@ return `<div class="mhead"><h2>Estadísticas Meta</h2><span class="small">${esc(
 ${posts.map((p,i)=>`<tr class="${mSort!=='date'&&i<3?'top':''}"><td>${fmtD(p.date.slice(0,10))}<br><span class="small">${p.date.slice(11)}</span></td><td><span class="net ${p.net}">${p.net}</span></td><td>${esc(p.format)}</td><td><div class="ttl" title="${esc(p.title)}">${esc(p.title)}</div>${boosted.has(p.date)&&p.net==='IG'?'<span class="pz">Pautada</span> ':''}${p.adViews?`<span class="small">incluye ${p.adViews.toLocaleString('es-MX')} vistas de anuncio</span>`:''}</td>${['views','reach','inter','likes','comments','shares','saves','follows'].map(k=>`<td class="num">${(p[k]??0).toLocaleString('es-MX')}</td>`).join('')}</tr>`).join('')}
 </tbody></table></div></div>
 <div class="grid g2">${audCard('ig',M.ig.aud)}${audCard('fb',M.fb.aud)}</div>`}
-document.addEventListener('click',e=>{const im=e.target.closest('[data-adimg]');if(im){const ad=(META[filt]?.ads||[]).find(x=>x.name===im.dataset.adimg);if(ad){$('#modal').innerHTML=`<h2>${esc(ad.name)}</h2><img src="${esc(ad.img)}" alt="" style="display:block;max-width:100%;max-height:70vh;margin:0 auto;border-radius:8px"><div class="mfoot"><button class="btn" id="cancel">Cerrar</button></div>`;$('#ov').classList.add('show');$('#cancel').onclick=closeM}return}const a=e.target.closest('[data-mnet],[data-msort]');if(!a)return;if(a.dataset.mnet)mNet=a.dataset.mnet;else mSort=a.dataset.msort;render()});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-mnet],[data-msort]');if(!a)return;if(a.dataset.mnet)mNet=a.dataset.mnet;else mSort=a.dataset.msort;render()});
 
 /* ---------- Forms ---------- */
 function openForm(k,id,preset={}){
@@ -556,6 +682,7 @@ $('#imp').onclick=()=>$('#fileIn').click();
 $('#fileIn').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{D=norm(JSON.parse(await f.text()));save();closeM();toast('Datos importados')}catch(err){toast('Archivo no válido')}e.target.value=''};
 /* ---------- Events ---------- */
 document.addEventListener('click',e=>{
+const fz=e.target.closest('[data-fecha]');if(fz){e.stopPropagation();openFecha(Number(fz.dataset.fecha));return}const iz=e.target.closest('[data-idea]');if(iz){const x=(IDEAS[filt]||[])[Number(iz.dataset.idea)];if(x)openForm('posts',null,{date:today(),title:x[0],status:'Idea',notes:x[1]});return}
 const t=e.target.closest('[data-tab],[data-f],[data-edit],[data-new],[data-cal],[data-day],[data-weekly]');if(!t)return;
 if(t.dataset.tab){tab=t.dataset.tab;render()}
 else if(t.dataset.f){filt=t.dataset.f;render()}

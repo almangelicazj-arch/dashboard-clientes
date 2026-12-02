@@ -290,8 +290,9 @@ if(location.hash.slice(1)!==filt)history.replaceState(null,'','#'+filt);try{loca
 $('#view').innerHTML=({resumen:vResumen,calendario:vCal,posts:vPosts,visitas:vVisits,pauta:vPauta,pendientes:vTasks,meta:vMeta})[tab]();
 }
 function weekRange(){const n=new Date();const s=new Date(n);s.setDate(n.getDate()-((n.getDay()+6)%7));const e=new Date(s);e.setDate(s.getDate()+6);return [ymd(s),ymd(e)]}
-function spent(client,month){return D.boosts.filter(b=>b.client===client&&(b.start||'').slice(0,7)===month&&b.status!=='Planeado').reduce((a,b)=>a+Number(b.amount||0),0)}
-function planned(client,month){return D.boosts.filter(b=>b.client===client&&(b.start||'').slice(0,7)===month).reduce((a,b)=>a+Number(b.amount||0),0)}
+function metaSpent(client,month){const M=META&&META[client];return M&&M.ads?M.ads.filter(a=>(a.start||'').slice(0,7)===month).reduce((s,a)=>s+(a.spend||0),0):0}
+function spent(client,month){return Math.round(metaSpent(client,month)*100)/100+D.boosts.filter(b=>b.client===client&&(b.start||'').slice(0,7)===month&&b.status!=='Planeado').reduce((a,b)=>a+Number(b.amount||0),0)}
+function planned(client,month){return metaSpent(client,month)+D.boosts.filter(b=>b.client===client&&(b.start||'').slice(0,7)===month).reduce((a,b)=>a+Number(b.amount||0),0)}
 function budget(client,month){const b=D.budgets.find(x=>x.client===client&&x.month===month);return b?Number(b.amount||0):0}
 function vResumen(){
 const [ws,we]=weekRange(), t=today(), mk=monthKey(new Date());
@@ -370,11 +371,12 @@ const rows=D.boosts.filter(pass).sort((a,b)=>(b.start||'').localeCompare(a.start
 return `<div class="row"><h2>Pauta</h2>
 <button class="btn" data-cal="-1">←</button><span class="small" style="min-width:110px;text-align:center">${MES[m-1]} ${y}</span><button class="btn" data-cal="1">→</button>
 <button class="btn primary" data-new="boosts">+ Boost</button></div>
+${metaPauta()}
 <div class="grid g2" style="margin-bottom:16px">${cl.map(c=>{const b=budget(c,mk),s=spent(c,mk),p=planned(c,mk);const pct=b?Math.min(100,s/b*100):0;return `
 <div class="card">
 <div class="f"><label>Presupuesto de ${MES[m-1]} (MXN)</label><input type="number" min="0" step="50" value="${b||''}" data-budget="${c}" placeholder="0"></div>
 <div class="bar"><i style="width:${pct}%;background:${CLIENTS[c].color}"></i></div>
-<div class="small">${money(s)} ejercido · ${money(p)} total planeado · ${b?money(Math.max(0,b-p))+' libre':'sin presupuesto'}</div>
+<div class="small">${money(Math.round(s))} ejercido${metaSpent(c,mk)?' (incluye '+mx$(metaSpent(c,mk))+' de Meta)':''} · ${money(Math.round(p))} total planeado · ${b?money(Math.max(0,b-p))+' libre':'sin presupuesto'}</div>
 ${c==='irene'?'<div class="small" style="margin-top:6px">La inversión en pauta la paga el cliente aparte.</div>':''}
 </div>`}).join('')}</div>
 ${table(rows,[['Inicio',r=>fmtD(r.start)+(r.end?'<br><span class="small">al '+fmtD(r.end)+'</span>':'')],['Post',r=>esc(r.post)],['Red',r=>esc(r.network)],['Monto',r=>money(r.amount)],['Resultados',r=>`<span class="small">${r.reach?Number(r.reach).toLocaleString('es-MX')+' alcance':''}${r.clicks?' · '+r.clicks+' clics/msj':''}</span>`],['Estado',r=>stCell(r.status)]],'boosts','Sin boosts registrados.')}`;
@@ -390,7 +392,7 @@ ${it.map(x=>`<div class="tk" data-edit="tasks:${x.id}"><span class="st">${esc(x.
 }
 /* ---------- Estadísticas Meta (datos en meta.json, se actualiza a diario) ---------- */
 let META={viriathus:null,irene:null}, metaState='cargando';
-async function loadMeta(){try{const r=await fetch('meta.json?t='+Date.now());if(!r.ok)throw 0;META=await r.json();metaState='ok'}catch(e){metaState='error'}if(tab==='meta')render()}
+async function loadMeta(){try{const r=await fetch('meta.json?t='+Date.now());if(!r.ok)throw 0;META=await r.json();metaState='ok'}catch(e){metaState='error'}if(tab==='meta'||tab==='pauta'||tab==='resumen')render()}
 let mNet='all', mSort='views';
 const IGC='#B5456E',FBC='#3B66B0';
 function fmtN(n){if(n==null||n==='')return '—';if(typeof n!=='number')return esc(n);return n>=10000?(n/1000).toLocaleString('es-MX',{maximumFractionDigits:1})+' mil':n.toLocaleString('es-MX')}
@@ -425,6 +427,19 @@ return `<div class="card adc"><div style="display:flex;gap:8px;align-items:flex-
 <div class="grid g2" style="gap:18px;margin-top:10px"><div><div class="small" style="margin-bottom:4px">UBICACIONES (vistas)</div>${bars(a.placements,'#8A6A3B')}</div><div><div class="small" style="margin-bottom:4px">ESTADOS (vistas)</div>${bars(a.regions,'#8A6A3B')}</div></div>
 ${post?`<div class="note" style="margin:12px 0 0">Publicación orgánica (${fmtD(post.date.slice(0,10))}): ${post.views.toLocaleString('es-MX')} vistas · ${post.reach.toLocaleString('es-MX')} alcance · ${post.likes} me gusta · ${post.saves} guardados · ${post.follows} seguidores${post.adViews?` · ${post.adViews.toLocaleString('es-MX')} de esas vistas vinieron del anuncio`:''}</div>`:''}
 ${a.note?`<div class="small" style="margin-top:8px;color:var(--warn)">${esc(a.note)}</div>`:''}</div>`}
+function metaPauta(){const M=META[filt];
+if(metaState==='cargando')return '<div class="empty" style="margin-bottom:16px">Cargando pautas de Meta…</div>';
+if(!M||!M.ads)return `<div class="empty" style="margin-bottom:16px">Todavía no hay datos de pautas de Meta para ${CLIENTS[filt].name}.</div>`;
+const ads=M.ads;const spend=ads.reduce((s,a)=>s+(a.spend||0),0),adViews=ads.reduce((s,a)=>s+(a.views||0),0),clicks=ads.reduce((s,a)=>s+(a.linkClicks||0),0),res=ads.reduce((s,a)=>s+(a.results||0),0);const Y=M.adsYear||{total:ads.length};
+return `<div class="row" style="margin:0 0 12px"><h3 style="font-size:21px;margin-right:auto">Pautas en Meta</h3><span class="small">${esc(M.rangeLabel)} · actualizado ${fmtD(M.updated)} desde Meta Business Suite</span></div>
+<div class="grid g4" style="margin-bottom:16px">
+<div class="card kpi"><div class="n">${Y.total}</div><div class="l">Pautas hechas en ${esc(Y.label||'el año')}</div><div class="small">${Y.completed??0} terminada${(Y.completed??0)===1?'':'s'} · ${Y.active??0} activa${(Y.active??0)===1?'':'s'}</div></div>
+<div class="card kpi"><div class="n">${money(Math.round(spend))}</div><div class="l">Invertido</div><div class="small">${money(ads.reduce((s,a)=>s+(a.budget||0),0))} de presupuesto total</div></div>
+<div class="card kpi"><div class="n">${fmtN(adViews)}</div><div class="l">Vistas pagadas</div><div class="small">${spend?mx$(spend/adViews*1000)+' por cada mil vistas':''}</div></div>
+<div class="card kpi"><div class="n">${clicks}</div><div class="l">Clics al sitio web</div><div class="small">${res} resultados en total (${ads.filter(a=>a.results).map(a=>a.results+' '+a.objective).join(', ')||'ninguno'})</div></div>
+</div>
+<div class="grid g2" style="margin-bottom:24px">${ads.map(a=>adCard(a,M)).join('')}</div>
+<h3 style="font-size:21px;margin:8px 0 12px">Presupuesto y boosts registrados a mano</h3>`}
 function vMeta(){
 if(metaState==='cargando')return `<div class="mhead"><h2>Estadísticas Meta</h2></div><div class="empty">Cargando…</div>`;
 const M=META[filt];
@@ -438,15 +453,7 @@ const boosted=new Set(ads.map(a=>a.post).filter(Boolean));const Y=M.adsYear||{to
 const cols=[['Fecha','date'],['Red'],['Formato'],['Tema'],['Vistas','views'],[mNet==='FB'?'Espectadores':'Alcance','reach'],['Interacciones','inter'],['Me gusta','likes'],['Coment.','comments'],['Compart.','shares'],['Guardados','saves'],['Seguidores','follows']];
 return `<div class="mhead"><h2>Estadísticas Meta</h2><span class="small">${esc(M.rangeLabel)} · actualizado ${fmtD(M.updated)} desde Meta Business Suite</span></div>
 <div class="grid g2" style="margin-bottom:16px">${platCard('ig',M.ig,M)}${platCard('fb',M.fb,M)}</div>
-<div class="row" style="margin:8px 0 12px"><h2>Pauta</h2></div>
-<div class="grid g4" style="margin-bottom:16px">
-<div class="card kpi"><div class="n">${Y.total}</div><div class="l">Pautas hechas en ${esc(Y.label||'el año')}</div><div class="small">${Y.completed??0} terminada${(Y.completed??0)===1?'':'s'} · ${Y.active??0} activa${(Y.active??0)===1?'':'s'}</div></div>
-<div class="card kpi"><div class="n">${money(Math.round(spend))}</div><div class="l">Invertido</div><div class="small">${money(ads.reduce((s,a)=>s+(a.budget||0),0))} de presupuesto total</div></div>
-<div class="card kpi"><div class="n">${fmtN(adViews)}</div><div class="l">Vistas pagadas</div><div class="small">${spend?mx$(spend/adViews*1000)+' por cada mil vistas':''}</div></div>
-<div class="card kpi"><div class="n">${clicks}</div><div class="l">Clics al sitio web</div><div class="small">${res} resultados en total (${ads.filter(a=>a.results).map(a=>a.results+' '+a.objective).join(', ')||'ninguno'})</div></div>
-</div>
-<div class="grid g2" style="margin-bottom:24px">${ads.map(a=>adCard(a,M)).join('')}</div>
-<div class="row" style="margin:8px 0 12px"><h2>Contenido orgánico</h2></div>
+<div class="row" style="margin:8px 0 12px"><h2>Contenido orgánico</h2><span class="small">Las pautas están en la pestaña Pauta.</span></div>
 <div class="grid g4" style="margin-bottom:16px">
 <div class="card kpi"><div class="n">${M.posts.length}</div><div class="l">Publicaciones</div><div class="small">${ig.length} en IG · ${M.posts.length-ig.length} en FB (+ ${(M.ig.stories?.n||0)+(M.fb.stories?.n||0)} historias)</div></div>
 <div class="card kpi"><div class="n">${fmtN(avg(reels,'views'))}</div><div class="l">Vistas promedio · Reel IG</div><div class="small">${reels.length} reels · ${avg(reels,'reach').toLocaleString('es-MX')} de alcance promedio</div></div>

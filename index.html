@@ -155,6 +155,78 @@ tbody tr:hover{background:#FAFAF8}
 .pz{font-size:10px;font-weight:700;padding:1px 6px;border-radius:4px;background:var(--vir-soft);color:var(--vir)}
 .adc .mk .v{font-size:18px}
 @media(max-width:600px){.mk{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:16px 16px 60px}header,nav{padding-left:16px;padding-right:16px}nav{overflow-x:auto;flex-wrap:nowrap}nav button{white-space:nowrap}.mk .lb{word-break:break-word}}
+/* ===== Tema Viriathus (inspirado en viriathus.com.mx) ===== */
+body[data-client="viriathus"]{--bg:#161616;--panel:#1D1D1D;--ink:#ECE7E0;--muted:#A89E91;--line:#332E29;--charcoal:#0B0B0B;--vir:#C8A96E;--vir-soft:rgba(200,169,110,.14);--gold:#C8A96E;--gold-l:#E6CB8E;--cream:#E8DCC8;--warn:#E08C76;--ok:#A9C49B;--r:2px;--igc:#C8A96E;--fbc:#ECE7E0;--acc:#C8A96E;font-family:"Times New Roman",Times,serif;font-size:15.5px;color-scheme:dark}
+html:has(body[data-client="viriathus"]){background:#161616}
+body[data-client="viriathus"] h1,body[data-client="viriathus"] h2,body[data-client="viriathus"] h3{font-family:"Times New Roman",Times,serif;font-weight:400}
+body[data-client="viriathus"] header{background:#000;border-bottom:1px solid rgba(200,169,110,.45)}
+body[data-client="viriathus"] header .sub{color:var(--gold-l);letter-spacing:.3em;font-size:10.5px}
+body[data-client="viriathus"] #cName{font-size:27px;letter-spacing:.34em;text-transform:uppercase;line-height:1.1}
+body[data-client="viriathus"] #cName::after{content:"Antigüedades • Interiorismo";display:block;font-size:10px;letter-spacing:.3em;color:var(--cream);margin-top:5px}
+body[data-client="viriathus"] .switch{background:#111;border-color:#3a342d}
+body[data-client="viriathus"] .switch button{font-family:inherit;letter-spacing:.08em}
+body[data-client="viriathus"] .switch button.on[data-f="viriathus"]{background:var(--gold);color:#111}
+body[data-client="viriathus"] .sync{color:var(--cream)}
+body[data-client="viriathus"] nav{background:#101010;border-bottom:1px solid var(--line)}
+body[data-client="viriathus"] nav button{color:var(--muted);text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:400}
+body[data-client="viriathus"] nav button.on{color:var(--gold-l);border-color:var(--gold)}
+body[data-client="viriathus"] main h2,body[data-client="viriathus"] .row h2,body[data-client="viriathus"] .mhead h2{text-transform:uppercase;letter-spacing:.06em;font-size:27px;color:var(--ink)}
+body[data-client="viriathus"] .row h2::after,body[data-client="viriathus"] .mhead h2::after{content:"";display:block;width:44px;height:1px;background:var(--gold);margin-top:8px}
+body[data-client="viriathus"] .row .small,body[data-client="viriathus"] .mhead .small{font-style:italic;color:var(--cream);font-size:13.5px}
+body[data-client="viriathus"] h3{color:var(--cream);font-size:21px}
+body[data-client="viriathus"] .card{background:var(--panel);border:1px solid var(--line)}
+body[data-client="viriathus"] .kpi .n,body[data-client="viriathus"] .plat .fol .n,body[data-client="viriathus"] .adsum b{font-family:"Times New Roman",Times,serif;color:var(--ink);font-weight:400}
+body[data-client="viriathus"] .kpi .l,body[data-client="viriathus"] .mk .lb,body[data-client="viriathus"] th,body[data-client="viriathus"] .cal .h,body[data-client="viriathus"] .adig .lbl{color:var(--gold-l);letter-spacing:.2em;font-weight:400;font-size:10.5px}
+body[data-client="viriathus"] .mk div{border-color:var(--line)}
+body[data-client="viriathus"] .mk .v{font-weight:400;font-size:21px}
+body[data-client="viriathus"] .small{color:var(--muted)}
+body[data-client="viriathus"] .plat b{font-family:"Times New Roman",Times,serif;font-weight:400;letter-spacing:.04em}
+body[data-client="viriathus"] .btn{background:transparent;color:var(--ink);border:1px solid rgba(200,169,110,.6);border-radius:0;text-transform:uppercase;letter-spacing:.16em;font-size:11.5px;font-weight:400;padding:9px 16px}
+body[data-client="viriathus"] .btn:hover{border-color:var(--gold);color:var(--gold-l)}
+body[data-client="viriathus"] .btn.primary{background:var(--ink);color:#111;border-color:var(--ink)}
+body[data-client="viriathus"] .btn.primary:hover{background:var(--gold);border-color:var(--gold);color:#111}
+body[data-client="viriathus"] .btn.ghost{border-color:#3a342d;color:var(--ink)}
+body[data-client="viriathus"] .btn.danger{color:var(--warn)}
+body[data-client="viriathus"] .seg{border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] .seg button{background:transparent;color:var(--muted);font-family:inherit;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+body[data-client="viriathus"] .seg button.on{background:var(--gold);color:#111}
+body[data-client="viriathus"] table{background:var(--panel);border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] th{background:#181818}
+body[data-client="viriathus"] th,body[data-client="viriathus"] td{border-color:var(--line)}
+body[data-client="viriathus"] tbody tr:hover{background:rgba(236,231,224,.035)}
+body[data-client="viriathus"] .top{background:rgba(200,169,110,.07)}
+body[data-client="viriathus"] .st{background:rgba(236,231,224,.08);color:var(--cream);border-radius:0;letter-spacing:.06em}
+body[data-client="viriathus"] .st.Publicado,body[data-client="viriathus"] .st.Hecho,body[data-client="viriathus"] .st.Hecha{background:rgba(169,196,155,.14);color:var(--ok)}
+body[data-client="viriathus"] .st.Programado,body[data-client="viriathus"] .st.Aprobado,body[data-client="viriathus"] .st.Activo{background:rgba(200,169,110,.16);color:var(--gold-l)}
+body[data-client="viriathus"] .st.vencido{background:rgba(224,140,118,.14);color:var(--warn)}
+body[data-client="viriathus"] .tag.viriathus,body[data-client="viriathus"] .pz{background:var(--vir-soft);color:var(--gold-l);border-radius:0;letter-spacing:.08em}
+body[data-client="viriathus"] .net{border-radius:0;letter-spacing:.08em}
+body[data-client="viriathus"] .net.IG{background:var(--gold);color:#111}
+body[data-client="viriathus"] .net.FB{background:var(--ink);color:#111}
+body[data-client="viriathus"] .bar,body[data-client="viriathus"] .hb .tr{background:#2A2622}
+body[data-client="viriathus"] .empty{background:var(--panel);border-color:var(--line);color:var(--muted);font-style:italic;border-radius:0}
+body[data-client="viriathus"] .agenda li{border-color:var(--line)}
+body[data-client="viriathus"] .cal{background:var(--line);border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] .cal .h{background:#181818}
+body[data-client="viriathus"] .cal .c{background:var(--panel)}
+body[data-client="viriathus"] .cal .c:hover{background:#232120}
+body[data-client="viriathus"] .cal .c.out{background:#181818;color:#5D564F}
+body[data-client="viriathus"] .cal .c.today .num{background:var(--gold);color:#111}
+body[data-client="viriathus"] .ev{border-radius:0}
+body[data-client="viriathus"] .ev.viriathus{background:var(--vir-soft);border-color:var(--gold);color:var(--ink)}
+body[data-client="viriathus"] .ev.visit,body[data-client="viriathus"] .ev.task{background:transparent}
+body[data-client="viriathus"] .col{background:#191919;border:1px solid var(--line);border-radius:0}
+body[data-client="viriathus"] .tk{background:var(--panel);border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] .ov{background:rgba(0,0,0,.72)}
+body[data-client="viriathus"] .modal{background:#1B1B1B;border:1px solid rgba(200,169,110,.4);border-radius:0;color:var(--ink)}
+body[data-client="viriathus"] .f label{color:var(--gold-l);letter-spacing:.14em;text-transform:uppercase;font-size:10.5px}
+body[data-client="viriathus"] .f input,body[data-client="viriathus"] .f select,body[data-client="viriathus"] .f textarea{background:#141414;color:var(--ink);border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] .checks label{color:var(--ink)}
+body[data-client="viriathus"] .note{background:rgba(200,169,110,.07);border-color:rgba(200,169,110,.3);color:var(--cream);border-radius:0;font-style:italic}
+body[data-client="viriathus"] .toast{background:var(--gold);color:#111;border-radius:0}
+body[data-client="viriathus"] .adig iframe{border-color:var(--line);border-radius:0}
+body[data-client="viriathus"] .adimg{border-radius:0}
+body[data-client="viriathus"] a{color:var(--gold-l)}
 </style>
 </head>
 <body>
@@ -288,7 +360,7 @@ D=norm(data);localStorage.setItem(LS_DATA,JSON.stringify(D));setDirty(false);ren
 function render(){
 document.querySelectorAll('nav [data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
 document.querySelectorAll('.switch [data-f]').forEach(b=>b.classList.toggle('on',b.dataset.f===filt));
-document.body.dataset.client=filt;$('#cName').textContent=CLIENTS[filt].name;document.title=CLIENTS[filt].name+' · Almangélica Zúñiga';
+document.body.dataset.client=filt;themeCols();$('#cName').textContent=CLIENTS[filt].name;document.title=CLIENTS[filt].name+' · Almangélica Zúñiga';
 if(location.hash.slice(1)!==filt)history.replaceState(null,'','#'+filt);try{localStorage.setItem(LS_CLIENT,filt)}catch(e){}
 $('#view').innerHTML=({resumen:vResumen,calendario:vCal,posts:vPosts,visitas:vVisits,pauta:vPauta,pendientes:vTasks,meta:vMeta})[tab]();
 }
@@ -397,7 +469,8 @@ ${it.map(x=>`<div class="tk" data-edit="tasks:${x.id}"><span class="st">${esc(x.
 let META={viriathus:null,irene:null}, metaState='cargando';
 async function loadMeta(){try{const r=await fetch('meta.json?t='+Date.now());if(!r.ok)throw 0;META=await r.json();metaState='ok'}catch(e){metaState='error'}if(tab==='meta'||tab==='pauta'||tab==='resumen')render()}
 let mNet='all', mSort='views';
-const IGC='#B5456E',FBC='#3B66B0';
+let IGC='#B5456E',FBC='#3B66B0',ACC='#8A6A3B';
+function themeCols(){const st=getComputedStyle(document.body);IGC=st.getPropertyValue('--igc').trim()||'#B5456E';FBC=st.getPropertyValue('--fbc').trim()||'#3B66B0';ACC=st.getPropertyValue('--acc').trim()||'#8A6A3B'}
 function fmtN(n){if(n==null||n==='')return '—';if(typeof n!=='number')return esc(n);return n>=10000?(n/1000).toLocaleString('es-MX',{maximumFractionDigits:1})+' mil':n.toLocaleString('es-MX')}
 function mx$(n){return n==null?'—':'$'+Number(n).toLocaleString('es-MX',{minimumFractionDigits:2,maximumFractionDigits:2})}
 function delta(v,inv){if(v==null)return '';const good=inv?v<0:v>0;return `<span class="dl ${good?'up':'dn'}">${v>0?'↑':'↓'} ${Math.abs(v).toLocaleString('es-MX')}%</span>`}
@@ -427,7 +500,7 @@ return `<div class="card adc">${a.ig?`<div class="adig"><div class="lbl">Publica
 <div class="small" style="margin:14px 0 4px">Quién lo vio</div>
 <div class="gbar"><i style="width:${g.f}%;background:${IGC}"></i><i style="width:${g.m}%;background:${FBC}"></i><i style="width:${g.nb}%;background:#B9B6B0"></i></div>
 <div class="small">Mujeres ${g.f}% · Hombres ${g.m}%${g.nb?' · No binario '+g.nb+'%':''}</div>
-<div class="grid g2" style="gap:18px;margin-top:10px"><div><div class="small" style="margin-bottom:4px">UBICACIONES (vistas)</div>${bars(a.placements,'#8A6A3B')}</div><div><div class="small" style="margin-bottom:4px">ESTADOS (vistas)</div>${bars(a.regions,'#8A6A3B')}</div></div>
+<div class="grid g2" style="gap:18px;margin-top:10px"><div><div class="small" style="margin-bottom:4px">UBICACIONES (vistas)</div>${bars(a.placements,ACC)}</div><div><div class="small" style="margin-bottom:4px">ESTADOS (vistas)</div>${bars(a.regions,ACC)}</div></div>
 ${post?`<div class="note" style="margin:12px 0 0">Publicación orgánica (${fmtD(post.date.slice(0,10))}): ${post.views.toLocaleString('es-MX')} vistas · ${post.reach.toLocaleString('es-MX')} alcance · ${post.likes} me gusta · ${post.saves} guardados · ${post.follows} seguidores${post.adViews?` · ${post.adViews.toLocaleString('es-MX')} de esas vistas vinieron del anuncio`:''}</div>`:''}
 ${a.note?`<div class="small" style="margin-top:8px;color:var(--warn)">${esc(a.note)}</div>`:''}</div>`}
 function metaPauta(){const M=META[filt];

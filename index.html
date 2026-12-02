@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clientes · Mich</title>
+<title>Clientes · Almangélica Zúñiga</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -160,7 +160,7 @@ tbody tr:hover{background:#FAFAF8}
 <body>
 <header>
 <div>
-<div class="sub">Freelance · Mich · Cliente</div>
+<div class="sub">Almangélica Zúñiga · Marketing · Cliente</div>
 <h1 id="cName">Viriathus</h1>
 </div>
 <div class="switch" role="tablist" aria-label="Cliente">
@@ -288,7 +288,7 @@ D=norm(data);localStorage.setItem(LS_DATA,JSON.stringify(D));setDirty(false);ren
 function render(){
 document.querySelectorAll('nav [data-tab]').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
 document.querySelectorAll('.switch [data-f]').forEach(b=>b.classList.toggle('on',b.dataset.f===filt));
-document.body.dataset.client=filt;$('#cName').textContent=CLIENTS[filt].name;document.title=CLIENTS[filt].name+' · Mich';
+document.body.dataset.client=filt;$('#cName').textContent=CLIENTS[filt].name;document.title=CLIENTS[filt].name+' · Almangélica Zúñiga';
 if(location.hash.slice(1)!==filt)history.replaceState(null,'','#'+filt);try{localStorage.setItem(LS_CLIENT,filt)}catch(e){}
 $('#view').innerHTML=({resumen:vResumen,calendario:vCal,posts:vPosts,visitas:vVisits,pauta:vPauta,pendientes:vTasks,meta:vMeta})[tab]();
 }

@@ -1532,6 +1532,100 @@
     "orders": 0
    },
    "note": "El píxel funciona y registra visitas, productos vistos y carritos. Ventas por WhatsApp o en el showroom no aparecen aquí: pregunta \"¿cómo nos conociste?\" para atribuirlas."
+  },
+  "sales": {
+   "rangeLabel": "Últimos 30 días · 2 nov – 2 dic 2026",
+   "prevLabel": "vs. 2 oct – 1 nov",
+   "sessions": 1298,
+   "sessionsDelta": -22,
+   "carts": 12,
+   "checkouts": 1,
+   "onlineOrders": 0,
+   "manualOrders": 1,
+   "total": 3750,
+   "totalDelta": -78,
+   "sources": [
+    {
+     "k": "ig",
+     "l": "Instagram",
+     "v": 170,
+     "d": 29,
+     "t": "Visitas que llegaron desde Instagram: link de la bio, stories, posts y anuncios que se ven en IG."
+    },
+    {
+     "k": "fb",
+     "l": "Facebook",
+     "v": 21,
+     "d": null,
+     "t": "Visitas desde la página de Facebook y anuncios en FB (el mes anterior fueron 0)."
+    },
+    {
+     "k": "gg",
+     "l": "Google",
+     "v": 93,
+     "d": 15,
+     "t": "Gente que buscó en Google y entró al sitio."
+    },
+    {
+     "k": "dir",
+     "l": "Directo y otros",
+     "v": 1014,
+     "d": null,
+     "t": "Escribieron la dirección, entraron desde WhatsApp o un link sin origen identificado."
+    }
+   ],
+   "bySource": [
+    {
+     "k": "ig",
+     "l": "Instagram (orgánico)",
+     "orders": 0,
+     "total": 0
+    },
+    {
+     "k": "fb",
+     "l": "Facebook (orgánico)",
+     "orders": 0,
+     "total": 0
+    },
+    {
+     "k": "pauta",
+     "l": "Pauta en Meta",
+     "orders": 0,
+     "total": 0
+    },
+    {
+     "k": "gg",
+     "l": "Google",
+     "orders": 0,
+     "total": 0
+    },
+    {
+     "k": "dir",
+     "l": "Pedido manual / sin origen",
+     "orders": 1,
+     "total": 3750
+    }
+   ],
+   "orders": [
+    {
+     "n": "#1006",
+     "date": "2026-11-20",
+     "item": "Gráfico de pez por Jonathan Couch, año 1878",
+     "total": 3750,
+     "channel": "Pedido manual (borrador)",
+     "origin": "Sin origen digital: se capturó a mano, no fue compra en la web."
+    }
+   ],
+   "paid": {
+    "rangeLabel": "Desde que arrancaron las pautas · 30 nov – 2 dic",
+    "clicks": 31,
+    "sessions": 177,
+    "sessionsDelta": 90,
+    "carts": 2,
+    "checkouts": 0,
+    "orders": 0
+   },
+   "note": "En los últimos 30 días nadie compró directamente en la web: la única venta (#1006) se capturó a mano como pedido. Para saber si una venta vino de redes o pauta: (1) etiqueta cada pedido manual con su origen (Instagram, Facebook, pauta, showroom) y (2) pon UTM a los links de los anuncios para que Shopify los separe de Instagram orgánico."
   }
  },
  "irene": null

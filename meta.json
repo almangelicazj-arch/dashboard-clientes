@@ -1,79 +1,71 @@
 {
  "version": 2,
  "viriathus": {
-  "updated": "2026-12-02",
-  "range": [
-   "2026-11-04",
-   "2026-12-01"
-  ],
-  "rangeLabel": "Últimos 28 días · 4 nov – 1 dic 2026",
+  "updated": "2026-12-07",
+  "range": "Últimos 28 días · 9 nov – 6 dic 2026",
+  "rangeLabel": "Últimos 28 días · 9 nov – 6 dic 2026",
   "ig": {
-   "followers": 31740,
+   "followers": 31782,
    "k": [
     {
      "l": "Visualizaciones",
-     "v": 121400,
-     "d": -9.6,
+     "v": 120100,
+     "d": -1.9,
      "inv": false
     },
     {
      "l": "Alcance",
-     "v": 23700,
-     "d": 4.2,
+     "v": 22900,
+     "d": 3.9,
      "inv": false
     },
     {
      "l": "Interacciones",
-     "v": 7000,
-     "d": -16.1,
+     "v": 6000,
+     "d": -15,
      "inv": false
     },
     {
      "l": "Seguidores nuevos",
-     "v": 486,
-     "d": -29.9,
+     "v": 485,
+     "d": -16.1,
      "inv": false
     },
     {
      "l": "Dejaron de seguir",
-     "v": 283,
-     "d": 1.8,
+     "v": 264,
+     "d": -8.7,
      "inv": true
     },
     {
      "l": "Conversaciones",
-     "v": 36,
-     "d": -16.3,
+     "v": 34,
+     "d": -17.1,
      "inv": false
     },
     {
      "l": "Contactos nuevos",
      "v": 22,
-     "d": -33.3,
+     "d": -26.7,
      "inv": false
     },
     {
      "l": "Índice de respuesta",
-     "v": "41.7%",
-     "d": -28.6,
+     "v": "60%",
+     "d": 50,
      "inv": false
     },
     {
      "l": "Alcance de no seguidores",
-     "v": 17863,
-     "d": 8.4,
+     "v": 16492,
+     "d": 5,
      "inv": false
     }
    ],
-   "split": "67.1% de las vistas vienen de seguidores · 59% de las interacciones también",
+   "split": "69.9% de las vistas vienen de seguidores · 61% de las interacciones también",
    "series": {
     "label": "Alcance diario",
     "d": [
-     1376,
-     1897,
-     2693,
-     2980,
-     3117,
      1728,
      1641,
      1668,
@@ -96,7 +88,12 @@
      1286,
      710,
      983,
-     4724
+     4724,
+     3808,
+     2138,
+     1256,
+     1505,
+     936
     ]
    },
    "aud": {
@@ -104,7 +101,7 @@
     "f": 42.5,
     "age": [
      [
-      1.7,
+      1.6,
       1
      ],
      [
@@ -161,7 +158,7 @@
     "countries": [
      [
       "México",
-      74.1
+      74.2
      ],
      [
       "Estados Unidos",
@@ -169,7 +166,7 @@
      ],
      [
       "Brasil",
-      2.2
+      2.3
      ],
      [
       "España",
@@ -186,79 +183,74 @@
     ]
    },
    "stories": {
-    "n": 39,
-    "views": 8140,
-    "reach": 6657,
-    "inter": 147
+    "n": 66,
+    "views": 12644,
+    "reach": 10345,
+    "inter": 246
    }
   },
   "fb": {
-   "followers": 27291,
+   "followers": 27296,
    "k": [
     {
      "l": "Visualizaciones",
-     "v": 8600,
-     "d": 137.9,
+     "v": 17100,
+     "d": 484.6,
      "inv": false
     },
     {
      "l": "Espectadores",
-     "v": 4032,
-     "d": 184.3,
+     "v": 8257,
+     "d": 594.4,
      "inv": false
     },
     {
      "l": "Interacciones",
-     "v": 189,
-     "d": 48.8,
+     "v": 299,
+     "d": 167,
      "inv": false
     },
     {
      "l": "Visitas a la página",
-     "v": 270,
-     "d": -3.6,
+     "v": 371,
+     "d": 51.4,
      "inv": false
     },
     {
      "l": "Reproducciones 3 s",
-     "v": 552,
-     "d": 58.6,
+     "v": 1400,
+     "d": 395.3,
      "inv": false
     },
     {
      "l": "Tiempo de reproducción",
-     "v": "2 h 54 min",
-     "d": 91.3,
+     "v": "6 h 1 min",
+     "d": 331.9,
      "inv": false
     },
     {
      "l": "Seguidores nuevos",
-     "v": 8,
-     "d": -27.3,
+     "v": 19,
+     "d": 111.1,
      "inv": false
     },
     {
      "l": "Dejaron de seguir",
-     "v": 19,
-     "d": 171.4,
+     "v": 17,
+     "d": 88.9,
      "inv": true
     },
     {
      "l": "Conversaciones",
-     "v": 0,
-     "d": -100,
+     "v": 4,
+     "d": 100,
      "inv": false
     }
    ],
-   "split": "52% de las vistas vienen de no seguidores · seguimientos netos: −11",
+   "split": "59.8% de las vistas vienen de no seguidores · seguimientos netos: +2",
    "series": {
     "label": "Visualizaciones diarias",
     "d": [
-     31,
-     30,
-     19,
-     62,
-     33,
      21,
      15,
      21,
@@ -281,7 +273,12 @@
      486,
      237,
      349,
-     2233
+     2233,
+     2484,
+     3975,
+     925,
+     945,
+     368
     ]
    },
    "aud": {
@@ -342,7 +339,7 @@
     "countries": [
      [
       "México",
-      97.7
+      97.6
      ],
      [
       "Estados Unidos",
@@ -355,26 +352,191 @@
     ]
    },
    "stories": {
-    "n": 3,
-    "views": 136,
-    "reach": 0,
-    "inter": 3
+    "n": 15,
+    "views": 740,
+    "reach": 716,
+    "inter": 24
    }
   },
   "posts": [
+   {
+    "date": "2026-12-06 17:12",
+    "net": "FB",
+    "format": "Post",
+    "title": "Cuando hasta lo cotidiano era una obra de arte",
+    "views": 173,
+    "reach": 129,
+    "inter": 3,
+    "likes": 2,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-06 17:11",
+    "net": "IG",
+    "format": "Carrusel",
+    "title": "Cuando hasta lo cotidiano era una obra de arte",
+    "views": 1390,
+    "reach": 700,
+    "inter": 43,
+    "likes": 37,
+    "comments": 0,
+    "shares": 2,
+    "saves": 4,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-05 18:00",
+    "net": "FB",
+    "format": "Post",
+    "title": "Entre grabados, retratos y marcos dorados",
+    "views": 223,
+    "reach": 152,
+    "inter": 4,
+    "likes": 3,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-05 17:40",
+    "net": "IG",
+    "format": "Carrusel",
+    "title": "Entre grabados, retratos y marcos dorados",
+    "views": 1267,
+    "reach": 526,
+    "inter": 23,
+    "likes": 22,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-04 18:53",
+    "net": "FB",
+    "format": "Reel",
+    "title": "Cuando el ingenio se convertía en arte",
+    "views": 884,
+    "reach": 400,
+    "inter": 4,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-03 14:56",
+    "net": "FB",
+    "format": "Post",
+    "title": "El carácter de un espacio",
+    "views": 205,
+    "reach": 130,
+    "inter": 5,
+    "likes": 4,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-03 14:40",
+    "net": "IG",
+    "format": "Carrusel",
+    "title": "El carácter de un espacio",
+    "views": 1741,
+    "reach": 693,
+    "inter": 47,
+    "likes": 42,
+    "comments": 0,
+    "shares": 2,
+    "saves": 3,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-02 18:03",
+    "net": "FB",
+    "format": "Post",
+    "title": "La elegancia no entiende de épocas",
+    "views": 331,
+    "reach": 177,
+    "inter": 8,
+    "likes": 5,
+    "comments": 0,
+    "shares": 2,
+    "saves": 1,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-02 17:43",
+    "net": "IG",
+    "format": "Carrusel",
+    "title": "La elegancia no entiende de épocas",
+    "views": 4199,
+    "reach": 1718,
+    "inter": 123,
+    "likes": 109,
+    "comments": 1,
+    "shares": 3,
+    "saves": 10,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-02 11:23",
+    "net": "FB",
+    "format": "Post",
+    "title": "El carácter de lo antiguo, la elegancia de lo atemporal",
+    "views": 249,
+    "reach": 145,
+    "inter": 5,
+    "likes": 4,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-02 11:03",
+    "net": "FB",
+    "format": "Post",
+    "title": "Únete al equipo Viriathus (vacante)",
+    "views": 1852,
+    "reach": 1386,
+    "inter": 7,
+    "likes": 4,
+    "comments": 1,
+    "shares": 2,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 1487
+   },
    {
     "date": "2026-12-01 18:11",
     "net": "IG",
     "format": "Carrusel",
     "title": "Únete al equipo Viriathus (vacante)",
-    "views": 4739,
-    "reach": 2135,
-    "inter": 121,
-    "likes": 89,
-    "comments": 0,
-    "shares": 10,
-    "saves": 20,
-    "follows": 0,
+    "views": 7449,
+    "reach": 3543,
+    "inter": 193,
+    "likes": 147,
+    "comments": 1,
+    "shares": 16,
+    "saves": 26,
+    "follows": 3,
     "adViews": 0
    },
    {
@@ -382,13 +544,13 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "El carácter de lo antiguo, la elegancia de lo atemporal",
-    "views": 2226,
-    "reach": 890,
-    "inter": 68,
-    "likes": 54,
+    "views": 3338,
+    "reach": 1442,
+    "inter": 110,
+    "likes": 89,
     "comments": 0,
-    "shares": 2,
-    "saves": 11,
+    "shares": 3,
+    "saves": 17,
     "follows": 0,
     "adViews": 0
    },
@@ -397,10 +559,10 @@
     "net": "FB",
     "format": "Post",
     "title": "El encanto de lo antiguo",
-    "views": 310,
-    "reach": 201,
-    "inter": 4,
-    "likes": 3,
+    "views": 370,
+    "reach": 224,
+    "inter": 5,
+    "likes": 4,
     "comments": 0,
     "shares": 1,
     "saves": 0,
@@ -412,14 +574,14 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "El encanto de lo antiguo",
-    "views": 2461,
-    "reach": 881,
-    "inter": 50,
-    "likes": 43,
+    "views": 2876,
+    "reach": 1100,
+    "inter": 62,
+    "likes": 52,
     "comments": 0,
-    "shares": 1,
-    "saves": 4,
-    "follows": 0,
+    "shares": 2,
+    "saves": 6,
+    "follows": 1,
     "adViews": 0
    },
    {
@@ -427,11 +589,11 @@
     "net": "FB",
     "format": "Post",
     "title": "El tiempo deja su firma",
-    "views": 364,
-    "reach": 235,
-    "inter": 9,
-    "likes": 7,
-    "comments": 1,
+    "views": 428,
+    "reach": 257,
+    "inter": 11,
+    "likes": 8,
+    "comments": 2,
     "shares": 1,
     "saves": 0,
     "follows": 0,
@@ -442,10 +604,10 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "El tiempo deja su firma",
-    "views": 1328,
-    "reach": 555,
-    "inter": 48,
-    "likes": 32,
+    "views": 1507,
+    "reach": 639,
+    "inter": 54,
+    "likes": 38,
     "comments": 0,
     "shares": 13,
     "saves": 0,
@@ -457,8 +619,8 @@
     "net": "FB",
     "format": "Post",
     "title": "La Navidad en el Gran Salón",
-    "views": 498,
-    "reach": 294,
+    "views": 543,
+    "reach": 309,
     "inter": 8,
     "likes": 7,
     "comments": 0,
@@ -472,12 +634,12 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "La Navidad en el Gran Salón",
-    "views": 3983,
-    "reach": 1799,
-    "inter": 124,
-    "likes": 108,
+    "views": 4270,
+    "reach": 1977,
+    "inter": 129,
+    "likes": 112,
     "comments": 0,
-    "shares": 2,
+    "shares": 3,
     "saves": 13,
     "follows": 0,
     "adViews": 0
@@ -487,10 +649,10 @@
     "net": "FB",
     "format": "Reel",
     "title": "La Navidad ha llegado a Viriathus",
-    "views": 137,
-    "reach": 102,
-    "inter": 7,
-    "likes": 6,
+    "views": 168,
+    "reach": 123,
+    "inter": 8,
+    "likes": 7,
     "comments": 0,
     "shares": 1,
     "saves": 0,
@@ -502,14 +664,14 @@
     "net": "IG",
     "format": "Reel",
     "title": "La Navidad ha llegado a Viriathus",
-    "views": 2916,
-    "reach": 2210,
-    "inter": 200,
-    "likes": 156,
-    "comments": 8,
+    "views": 3028,
+    "reach": 2261,
+    "inter": 205,
+    "likes": 160,
+    "comments": 9,
     "shares": 13,
     "saves": 12,
-    "follows": 9,
+    "follows": 10,
     "adViews": 810
    },
    {
@@ -517,8 +679,8 @@
     "net": "FB",
     "format": "Post",
     "title": "El arte de lo atemporal",
-    "views": 165,
-    "reach": 105,
+    "views": 193,
+    "reach": 119,
     "inter": 5,
     "likes": 5,
     "comments": 0,
@@ -532,10 +694,10 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "El arte de lo atemporal",
-    "views": 1305,
-    "reach": 518,
-    "inter": 28,
-    "likes": 26,
+    "views": 1482,
+    "reach": 595,
+    "inter": 30,
+    "likes": 28,
     "comments": 0,
     "shares": 0,
     "saves": 2,
@@ -547,13 +709,13 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "El carácter de lo auténtico",
-    "views": 3446,
-    "reach": 1661,
-    "inter": 181,
-    "likes": 148,
+    "views": 3625,
+    "reach": 1787,
+    "inter": 188,
+    "likes": 152,
     "comments": 0,
-    "shares": 6,
-    "saves": 26,
+    "shares": 7,
+    "saves": 28,
     "follows": 8,
     "adViews": 0
    },
@@ -562,8 +724,8 @@
     "net": "FB",
     "format": "Post",
     "title": "9 ideas para incorporar piezas antiguas",
-    "views": 288,
-    "reach": 170,
+    "views": 318,
+    "reach": 181,
     "inter": 8,
     "likes": 6,
     "comments": 0,
@@ -577,10 +739,10 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "9 ideas para incorporar piezas antiguas",
-    "views": 3231,
-    "reach": 1295,
-    "inter": 99,
-    "likes": 73,
+    "views": 3398,
+    "reach": 1384,
+    "inter": 103,
+    "likes": 77,
     "comments": 0,
     "shares": 4,
     "saves": 21,
@@ -592,8 +754,8 @@
     "net": "FB",
     "format": "Post",
     "title": "El tiempo también es una obra",
-    "views": 160,
-    "reach": 119,
+    "views": 183,
+    "reach": 129,
     "inter": 3,
     "likes": 3,
     "comments": 0,
@@ -607,14 +769,14 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "El tiempo también es una obra",
-    "views": 1846,
-    "reach": 843,
-    "inter": 74,
-    "likes": 58,
+    "views": 2024,
+    "reach": 950,
+    "inter": 92,
+    "likes": 70,
     "comments": 0,
-    "shares": 4,
-    "saves": 9,
-    "follows": 2,
+    "shares": 9,
+    "saves": 10,
+    "follows": 3,
     "adViews": 0
    },
    {
@@ -622,8 +784,8 @@
     "net": "FB",
     "format": "Post",
     "title": "Objetos que trascienden el tiempo",
-    "views": 620,
-    "reach": 367,
+    "views": 638,
+    "reach": 378,
     "inter": 8,
     "likes": 8,
     "comments": 0,
@@ -637,8 +799,8 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Objetos que trascienden el tiempo",
-    "views": 2216,
-    "reach": 850,
+    "views": 2345,
+    "reach": 903,
     "inter": 54,
     "likes": 52,
     "comments": 0,
@@ -652,8 +814,8 @@
     "net": "IG",
     "format": "Reel",
     "title": "La Navidad comienza a sentirse",
-    "views": 1734,
-    "reach": 1091,
+    "views": 1773,
+    "reach": 1122,
     "inter": 120,
     "likes": 75,
     "comments": 1,
@@ -667,8 +829,8 @@
     "net": "FB",
     "format": "Post",
     "title": "Objetos que trascienden el tiempo",
-    "views": 446,
-    "reach": 286,
+    "views": 463,
+    "reach": 296,
     "inter": 6,
     "likes": 6,
     "comments": 0,
@@ -682,13 +844,13 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Objetos que trascienden el tiempo",
-    "views": 4317,
-    "reach": 2264,
-    "inter": 199,
-    "likes": 166,
+    "views": 4459,
+    "reach": 2366,
+    "inter": 201,
+    "likes": 167,
     "comments": 0,
     "shares": 4,
-    "saves": 27,
+    "saves": 28,
     "follows": 3,
     "adViews": 0
    },
@@ -697,8 +859,8 @@
     "net": "FB",
     "format": "Reel",
     "title": "La Biblioteca de Viriathus",
-    "views": 321,
-    "reach": 290,
+    "views": 337,
+    "reach": 299,
     "inter": 15,
     "likes": 15,
     "comments": 0,
@@ -712,13 +874,13 @@
     "net": "IG",
     "format": "Reel",
     "title": "La Biblioteca de Viriathus",
-    "views": 4664,
-    "reach": 3783,
-    "inter": 590,
+    "views": 4716,
+    "reach": 3840,
+    "inter": 593,
     "likes": 478,
     "comments": 0,
     "shares": 33,
-    "saves": 65,
+    "saves": 68,
     "follows": 22,
     "adViews": 0
    },
@@ -727,8 +889,8 @@
     "net": "FB",
     "format": "Post",
     "title": "La belleza de lo antiguo",
-    "views": 215,
-    "reach": 147,
+    "views": 233,
+    "reach": 158,
     "inter": 8,
     "likes": 8,
     "comments": 0,
@@ -742,10 +904,10 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "La belleza de lo antiguo",
-    "views": 2108,
-    "reach": 702,
-    "inter": 73,
-    "likes": 45,
+    "views": 2167,
+    "reach": 730,
+    "inter": 75,
+    "likes": 47,
     "comments": 0,
     "shares": 22,
     "saves": 6,
@@ -757,8 +919,8 @@
     "net": "FB",
     "format": "Post",
     "title": "Cada objeto tiene una historia",
-    "views": 366,
-    "reach": 227,
+    "views": 382,
+    "reach": 236,
     "inter": 7,
     "likes": 7,
     "comments": 0,
@@ -772,13 +934,13 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Cada objeto tiene una historia",
-    "views": 1658,
-    "reach": 690,
-    "inter": 42,
+    "views": 1694,
+    "reach": 709,
+    "inter": 43,
     "likes": 40,
     "comments": 0,
     "shares": 0,
-    "saves": 1,
+    "saves": 2,
     "follows": 1,
     "adViews": 0
    },
@@ -787,8 +949,8 @@
     "net": "FB",
     "format": "Reel",
     "title": "Visitar Viriathus es adentrarse…",
-    "views": 445,
-    "reach": 380,
+    "views": 454,
+    "reach": 385,
     "inter": 16,
     "likes": 16,
     "comments": 0,
@@ -802,10 +964,10 @@
     "net": "IG",
     "format": "Reel",
     "title": "Visitar Viriathus es adentrarse…",
-    "views": 3293,
-    "reach": 2556,
-    "inter": 273,
-    "likes": 223,
+    "views": 3335,
+    "reach": 2605,
+    "inter": 274,
+    "likes": 224,
     "comments": 0,
     "shares": 14,
     "saves": 33,
@@ -817,8 +979,8 @@
     "net": "FB",
     "format": "Reel",
     "title": "El Salón Inglés",
-    "views": 475,
-    "reach": 369,
+    "views": 483,
+    "reach": 377,
     "inter": 19,
     "likes": 19,
     "comments": 0,
@@ -832,28 +994,28 @@
     "net": "IG",
     "format": "Reel",
     "title": "El Salón Inglés",
-    "views": 3036,
-    "reach": 2301,
-    "inter": 250,
-    "likes": 213,
+    "views": 4066,
+    "reach": 3434,
+    "inter": 267,
+    "likes": 224,
     "comments": 3,
-    "shares": 5,
-    "saves": 28,
-    "follows": 8,
-    "adViews": 422
+    "shares": 9,
+    "saves": 30,
+    "follows": 19,
+    "adViews": 1429
    },
    {
     "date": "2026-11-12 16:36",
     "net": "IG",
     "format": "Carrusel",
     "title": "Cada rincón guarda una historia",
-    "views": 2917,
-    "reach": 2231,
-    "inter": 209,
-    "likes": 177,
+    "views": 2970,
+    "reach": 2328,
+    "inter": 222,
+    "likes": 188,
     "comments": 1,
     "shares": 6,
-    "saves": 24,
+    "saves": 25,
     "follows": 12,
     "adViews": 0
    },
@@ -862,8 +1024,8 @@
     "net": "FB",
     "format": "Post",
     "title": "Cada rincón guarda una historia",
-    "views": 639,
-    "reach": 446,
+    "views": 651,
+    "reach": 453,
     "inter": 14,
     "likes": 13,
     "comments": 0,
@@ -877,14 +1039,14 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Una mirada al pasado",
-    "views": 4981,
-    "reach": 2807,
-    "inter": 346,
-    "likes": 272,
+    "views": 5031,
+    "reach": 2831,
+    "inter": 349,
+    "likes": 275,
     "comments": 2,
     "shares": 10,
     "saves": 53,
-    "follows": 25,
+    "follows": 26,
     "adViews": 0
    },
    {
@@ -892,8 +1054,8 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Objetos que trascienden el tiempo",
-    "views": 3436,
-    "reach": 1539,
+    "views": 3459,
+    "reach": 1554,
     "inter": 108,
     "likes": 90,
     "comments": 1,
@@ -907,104 +1069,14 @@
     "net": "IG",
     "format": "Reel",
     "title": "Hay lugares que no solo se visitan",
-    "views": 1682,
-    "reach": 1258,
+    "views": 1703,
+    "reach": 1275,
     "inter": 126,
     "likes": 110,
     "comments": 0,
     "shares": 5,
     "saves": 10,
     "follows": 2,
-    "adViews": 0
-   },
-   {
-    "date": "2026-11-08 12:54",
-    "net": "IG",
-    "format": "Carrusel",
-    "title": "El deporte también tiene su historia",
-    "views": 2687,
-    "reach": 983,
-    "inter": 69,
-    "likes": 57,
-    "comments": 1,
-    "shares": 0,
-    "saves": 11,
-    "follows": 1,
-    "adViews": 0
-   },
-   {
-    "date": "2026-11-07 18:00",
-    "net": "IG",
-    "format": "Reel",
-    "title": "Entre páginas que han resistido",
-    "views": 7687,
-    "reach": 6343,
-    "inter": 678,
-    "likes": 559,
-    "comments": 2,
-    "shares": 24,
-    "saves": 84,
-    "follows": 20,
-    "adViews": 1279
-   },
-   {
-    "date": "2026-11-06 19:31",
-    "net": "IG",
-    "format": "Carrusel",
-    "title": "La elegancia de lo antiguo",
-    "views": 2233,
-    "reach": 1048,
-    "inter": 87,
-    "likes": 78,
-    "comments": 1,
-    "shares": 1,
-    "saves": 7,
-    "follows": 0,
-    "adViews": 0
-   },
-   {
-    "date": "2026-11-06 19:28",
-    "net": "IG",
-    "format": "Reel",
-    "title": "Hay espacios que no solo se habitan",
-    "views": 1735,
-    "reach": 1277,
-    "inter": 97,
-    "likes": 90,
-    "comments": 0,
-    "shares": 3,
-    "saves": 4,
-    "follows": 4,
-    "adViews": 0
-   },
-   {
-    "date": "2026-11-05 16:20",
-    "net": "IG",
-    "format": "Reel",
-    "title": "La biblioteca de Viriathus",
-    "views": 5984,
-    "reach": 4569,
-    "inter": 732,
-    "likes": 561,
-    "comments": 1,
-    "shares": 44,
-    "saves": 116,
-    "follows": 31,
-    "adViews": 0
-   },
-   {
-    "date": "2026-11-04 18:26",
-    "net": "IG",
-    "format": "Carrusel",
-    "title": "Cuando cada detalle contaba",
-    "views": 2770,
-    "reach": 1347,
-    "inter": 96,
-    "likes": 87,
-    "comments": 2,
-    "shares": 2,
-    "saves": 4,
-    "follows": 1,
     "adViews": 0
    }
   ],
@@ -1016,14 +1088,14 @@
     "platforms": "Facebook, Instagram, Messenger, WhatsApp",
     "start": "2026-12-02",
     "end": "2026-12-04",
-    "status": "Activa",
+    "status": "Completada",
     "objective": "Recibir más mensajes",
-    "results": 0,
-    "cpr": null,
-    "spend": 0,
+    "results": 13,
+    "cpr": 3.01,
+    "spend": 39.17,
     "budget": 39.5,
-    "views": 0,
-    "viewers": 0,
+    "views": 1494,
+    "viewers": 1223,
     "inter": null,
     "linkClicks": null,
     "ctr": null,
@@ -1032,13 +1104,43 @@
     "avgWatch": null,
     "plays3s": null,
     "gender": {
-     "f": 0,
-     "m": 0,
-     "nb": 0
+     "f": 41.6,
+     "m": 56.7,
+     "nb": 1.7
     },
-    "placements": [],
-    "regions": [],
-    "note": "Recién aprobada (2 dic): Meta todavía no muestra resultados. Se pautó la versión publicada en la página de Facebook; la de Instagram no era promocionable. Categoría Empleo · CDMX +17 km · $19.75 al día por 2 días."
+    "placements": [
+     [
+      "FB Feed",
+      1085
+     ],
+     [
+      "IG Feed",
+      79
+     ],
+     [
+      "FB Reels",
+      57
+     ],
+     [
+      "IG Stories",
+      34
+     ],
+     [
+      "IG Reels",
+      31
+     ]
+    ],
+    "regions": [
+     [
+      "CDMX",
+      943
+     ],
+     [
+      "Edo. Méx.",
+      287
+     ]
+    ],
+    "note": "13 conversaciones por mensaje a $3.01 cada una. Revisar los mensajes de interesados en la vacante."
    },
    {
     "name": "La Navidad ha llegado a Viriathus",
@@ -1111,71 +1213,71 @@
     "platforms": "Facebook, Instagram",
     "start": "2026-11-30",
     "end": "2026-12-03",
-    "status": "Activa",
+    "status": "Completada",
     "objective": "Compras en el sitio web",
     "results": 0,
     "cpr": null,
-    "spend": 33.18,
+    "spend": 73.68,
     "budget": 240,
-    "views": 983,
-    "viewers": 817,
-    "inter": 221,
-    "linkClicks": 20,
-    "ctr": 2.14,
-    "videoPlays": 888,
-    "thruplays": 29,
+    "views": 2135,
+    "viewers": 1541,
+    "inter": 547,
+    "linkClicks": 37,
+    "ctr": 1.86,
+    "videoPlays": 1800,
+    "thruplays": 71,
     "avgWatch": "3 s",
-    "plays3s": 175,
+    "plays3s": 464,
     "gender": {
-     "f": 42.2,
-     "m": 55.9,
+     "f": 36.5,
+     "m": 61.6,
      "nb": 1.9
     },
     "placements": [
      [
+      "FB Feed",
+      543
+     ],
+     [
       "IG Reels",
-      433
+      535
      ],
      [
       "IG Feed",
-      177
+      329
      ],
      [
       "IG Stories",
-      153
-     ],
-     [
-      "FB Feed",
-      99
+      275
      ],
      [
       "FB Reels",
-      16
+      49
      ]
     ],
     "regions": [
      [
       "CDMX",
-      295
+      580
      ],
      [
       "Edo. Méx.",
-      86
+      158
      ],
      [
       "Jalisco",
-      71
+      139
      ],
      [
-      "Puebla",
-      44
+      "Guanajuato",
+      78
      ],
      [
       "Nuevo León",
-      42
+      71
      ]
     ],
-    "note": ""
+    "note": "Terminó sin compras en el sitio."
    },
    {
     "name": "Entre páginas que han resistido",
@@ -1184,70 +1286,71 @@
     "platforms": "Facebook, Instagram",
     "start": "2026-11-30",
     "end": "2026-12-03",
-    "status": "Activa",
+    "status": "Completada",
     "objective": "Compras en el sitio web",
     "results": 0,
     "cpr": null,
-    "spend": 18.67,
+    "spend": 79.55,
     "budget": 240,
-    "views": 463,
-    "viewers": 422,
-    "inter": 65,
-    "linkClicks": 3,
-    "ctr": 0.64,
-    "videoPlays": null,
-    "thruplays": null,
-    "avgWatch": null,
-    "plays3s": null,
+    "views": 2405,
+    "viewers": 1916,
+    "inter": 561,
+    "linkClicks": 41,
+    "ctr": 1.75,
+    "videoPlays": 2100,
+    "thruplays": 61,
+    "avgWatch": "3 s",
+    "plays3s": 473,
     "gender": {
-     "f": 57.3,
-     "m": 40.6,
-     "nb": 2.1
+     "f": 46.3,
+     "m": 52.1,
+     "nb": 1.6
     },
     "placements": [
      [
+      "FB Feed",
+      664
+     ],
+     [
       "IG Reels",
-      227
+      604
      ],
      [
       "IG Feed",
-      107
+      485
      ],
      [
       "IG Stories",
-      76
-     ],
-     [
-      "FB Feed",
-      24
+      337
      ],
      [
       "FB Reels",
-      4
+      43
      ]
     ],
     "regions": [
      [
       "CDMX",
-      125
-     ],
-     [
-      "Nuevo León",
-      42
+      651
      ],
      [
       "Edo. Méx.",
-      40
-     ],
-     [
-      "Yucatán",
-      38
+      178
      ],
      [
       "Jalisco",
-      30
+      150
+     ],
+     [
+      "Nuevo León",
+      147
+     ],
+     [
+      "Yucatán",
+      113
      ]
-    ]
+    ],
+    "note": "Terminó sin compras en el sitio."
    },
    {
     "name": "El Salón Inglés",
@@ -1256,77 +1359,78 @@
     "platforms": "Facebook, Instagram",
     "start": "2026-11-30",
     "end": "2026-12-03",
-    "status": "Activa",
+    "status": "Completada",
     "objective": "Compras en el sitio web",
     "results": 0,
     "cpr": null,
-    "spend": 25.21,
+    "spend": 82.32,
     "budget": 240,
-    "views": 427,
-    "viewers": 371,
-    "inter": 89,
-    "linkClicks": 8,
-    "ctr": 1.89,
-    "videoPlays": 401,
-    "thruplays": 12,
-    "avgWatch": "2 s",
-    "plays3s": 78,
+    "views": 1791,
+    "viewers": 1434,
+    "inter": 453,
+    "linkClicks": 39,
+    "ctr": 2.28,
+    "videoPlays": 1600,
+    "thruplays": 68,
+    "avgWatch": "3 s",
+    "plays3s": 390,
     "gender": {
-     "f": 74.2,
-     "m": 22.7,
-     "nb": 3.1
+     "f": 64.9,
+     "m": 33,
+     "nb": 2.1
     },
     "placements": [
      [
       "IG Reels",
-      174
+      503
      ],
      [
       "IG Feed",
-      101
+      403
      ],
      [
       "IG Stories",
-      91
+      333
      ],
      [
       "FB Feed",
-      26
+      291
      ],
      [
       "FB Reels",
-      4
+      37
      ]
     ],
     "regions": [
      [
       "CDMX",
-      97
-     ],
-     [
-      "Nuevo León",
-      31
-     ],
-     [
-      "Jalisco",
-      31
+      368
      ],
      [
       "Edo. Méx.",
-      28
+      133
      ],
      [
-      "Guanajuato",
-      21
+      "Jalisco",
+      132
+     ],
+     [
+      "Nuevo León",
+      83
+     ],
+     [
+      "Puebla",
+      83
      ]
-    ]
+    ],
+    "note": "Terminó sin compras en el sitio."
    }
   ],
   "adsYear": {
    "label": "2026",
    "total": 5,
-   "completed": 1,
-   "active": 4
+   "completed": 5,
+   "active": 0
   },
   "tt": {
    "user": "viriathusantiguedades",
@@ -1495,27 +1599,27 @@
    "meta": 1000,
    "tiktok": 500,
    "tiktokSpent": 0,
-   "tiktokNote": "Sin pauta todavía: el video de la vacante sigue en revisión."
+   "tiktokNote": "Sin pauta en TikTok. No se pudo revisar TikTok Studio el 7 dic (la sesión está cerrada)."
   },
   "pixel": {
    "name": "Píxel Viriathus Anuncios",
-   "rangeLabel": "Últimos 28 días · 4 nov – 1 dic 2026",
+   "rangeLabel": "Últimos 28 días · 9 nov – 6 dic 2026",
    "funnel": [
     [
      "Vistas de página",
-     2000
+     4200
     ],
     [
      "Vieron un producto",
-     316
+     740
     ],
     [
      "Búsquedas",
-     65
+     101
     ],
     [
      "Agregaron al carrito",
-     13
+     36
     ],
     [
      "Compras",
@@ -1534,11 +1638,11 @@
    "note": "El píxel funciona y registra visitas, productos vistos y carritos. Ventas por WhatsApp o en el showroom no aparecen aquí: pregunta \"¿cómo nos conociste?\" para atribuirlas."
   },
   "sales": {
-   "rangeLabel": "Últimos 30 días · 2 nov – 2 dic 2026",
-   "prevLabel": "vs. 2 oct – 1 nov",
-   "sessions": 1298,
-   "sessionsDelta": -22,
-   "carts": 12,
+   "rangeLabel": "Últimos 30 días · 7 nov – 7 dic 2026",
+   "prevLabel": "vs. 7 oct – 6 nov",
+   "sessions": 1374,
+   "sessionsDelta": -16,
+   "carts": 19,
    "checkouts": 1,
    "onlineOrders": 0,
    "manualOrders": 1,
@@ -1548,28 +1652,28 @@
     {
      "k": "ig",
      "l": "Instagram",
-     "v": 170,
-     "d": 29,
+     "v": 224,
+     "d": 40,
      "t": "Visitas que llegaron desde Instagram: link de la bio, stories, posts y anuncios que se ven en IG."
     },
     {
      "k": "fb",
      "l": "Facebook",
-     "v": 21,
+     "v": 57,
      "d": null,
      "t": "Visitas desde la página de Facebook y anuncios en FB (el mes anterior fueron 0)."
     },
     {
      "k": "gg",
      "l": "Google",
-     "v": 93,
-     "d": 15,
+     "v": 133,
+     "d": -12,
      "t": "Gente que buscó en Google y entró al sitio."
     },
     {
      "k": "dir",
      "l": "Directo y otros",
-     "v": 1014,
+     "v": 960,
      "d": null,
      "t": "Escribieron la dirección, entraron desde WhatsApp o un link sin origen identificado."
     }
@@ -1601,7 +1705,7 @@
     },
     {
      "k": "dir",
-     "l": "Pedido manual / sin origen",
+     "l": "Pedido manual / WhatsApp",
      "orders": 1,
      "total": 3750
     }
@@ -1613,19 +1717,19 @@
      "item": "Gráfico de pez por Jonathan Couch, año 1878",
      "total": 3750,
      "channel": "Pedido manual (borrador)",
-     "origin": "Sin origen digital: se capturó a mano, no fue compra en la web."
+     "origin": "Pedido generado desde WhatsApp y recogido en el showroom (nota del pedido); no fue compra en la web."
     }
    ],
    "paid": {
-    "rangeLabel": "Desde que arrancaron las pautas · 30 nov – 2 dic",
-    "clicks": 31,
+    "rangeLabel": "Pautas de la tienda · 30 nov – 3 dic (visitas de Shopify al 2 dic)",
+    "clicks": 117,
     "sessions": 177,
     "sessionsDelta": 90,
     "carts": 2,
     "checkouts": 0,
     "orders": 0
    },
-   "note": "En los últimos 30 días nadie compró directamente en la web: la única venta (#1006) se capturó a mano como pedido. Para saber si una venta vino de redes o pauta: (1) etiqueta cada pedido manual con su origen (Instagram, Facebook, pauta, showroom) y (2) pon UTM a los links de los anuncios para que Shopify los separe de Instagram orgánico."
+   "note": "En los últimos 30 días nadie compró directamente en la web: la única venta (#1006) llegó por WhatsApp y se capturó a mano. Las 3 pautas a la tienda (30 nov – 3 dic) dieron 117 clics y $235.55 de gasto, pero ninguna compra. Para atribuir ventas: etiqueta cada pedido manual con su origen y pon UTM a los links de los anuncios."
   }
  },
  "irene": {

@@ -1743,57 +1743,87 @@
    "followers": 265,
    "k": [
     {
-     "l": "Visualizaciones",
-     "v": 10168,
-     "d": 918.8,
-     "inv": false
-    },
-    {
-     "l": "Alcance",
-     "v": 615,
-     "d": 376.7,
-     "inv": false
-    },
-    {
-     "l": "Interacciones",
-     "v": 839,
-     "d": 2800,
-     "inv": false
-    },
-    {
+     "g": "Comunidad",
      "l": "Seguidores nuevos",
      "v": 84,
      "d": 162.5,
      "inv": false
     },
     {
+     "g": "Comunidad",
      "l": "Dejaron de seguir",
      "v": 3,
      "d": null,
      "inv": true
     },
     {
+     "g": "Comunidad",
+     "l": "Crecimiento neto",
+     "v": "+81",
+     "d": null,
+     "inv": false
+    },
+    {
+     "g": "Alcance",
+     "l": "Visualizaciones",
+     "v": 10168,
+     "d": 918.8,
+     "inv": false
+    },
+    {
+     "g": "Alcance",
+     "l": "Cuentas alcanzadas",
+     "v": 615,
+     "d": 376.7,
+     "inv": false
+    },
+    {
+     "g": "Alcance",
+     "l": "No seguidores alcanzados",
+     "v": 448,
+     "d": 700,
+     "inv": false
+    },
+    {
+     "g": "Interacción",
+     "l": "Interacciones",
+     "v": 839,
+     "d": 2800,
+     "inv": false
+    },
+    {
+     "g": "Interacción",
+     "l": "Vistas de historias",
+     "v": 1107,
+     "d": null,
+     "inv": false
+    },
+    {
+     "g": "Interacción",
+     "l": "Interacciones en historias",
+     "v": 111,
+     "d": null,
+     "inv": false
+    },
+    {
+     "g": "Mensajes",
      "l": "Conversaciones",
      "v": 0,
      "d": null,
      "inv": false
     },
     {
+     "g": "Mensajes",
      "l": "Contactos nuevos",
      "v": 0,
      "d": null,
      "inv": false
     },
     {
+     "g": "Mensajes",
      "l": "Índice de respuesta",
      "v": "0%",
      "d": null,
-     "inv": false
-    },
-    {
-     "l": "Alcance de no seguidores",
-     "v": 448,
-     "d": 700,
      "inv": false
     }
    ],
@@ -1920,54 +1950,70 @@
    "followers": 4,
    "k": [
     {
-     "l": "Visualizaciones",
-     "v": 181,
-     "d": null,
-     "inv": false
-    },
-    {
-     "l": "Espectadores",
-     "v": 8,
-     "d": null,
-     "inv": false
-    },
-    {
-     "l": "Interacciones",
-     "v": 33,
-     "d": null,
-     "inv": false
-    },
-    {
-     "l": "Visitas a la página",
-     "v": 3,
-     "d": null,
-     "inv": false
-    },
-    {
-     "l": "Reproducciones 3 s",
-     "v": 0,
-     "d": null,
-     "inv": false
-    },
-    {
-     "l": "Tiempo de reproducción",
-     "v": "0 s",
-     "d": null,
-     "inv": false
-    },
-    {
+     "g": "Comunidad",
      "l": "Seguidores nuevos",
      "v": 1,
      "d": null,
      "inv": false
     },
     {
+     "g": "Comunidad",
      "l": "Dejaron de seguir",
      "v": 0,
      "d": null,
      "inv": true
     },
     {
+     "g": "Comunidad",
+     "l": "Crecimiento neto",
+     "v": "+1",
+     "d": null,
+     "inv": false
+    },
+    {
+     "g": "Alcance",
+     "l": "Visualizaciones",
+     "v": 181,
+     "d": null,
+     "inv": false
+    },
+    {
+     "g": "Alcance",
+     "l": "Espectadores",
+     "v": 8,
+     "d": null,
+     "inv": false
+    },
+    {
+     "g": "Alcance",
+     "l": "Visitas a la página",
+     "v": 3,
+     "d": null,
+     "inv": false
+    },
+    {
+     "g": "Interacción",
+     "l": "Interacciones",
+     "v": 33,
+     "d": null,
+     "inv": false
+    },
+    {
+     "g": "Interacción",
+     "l": "Reproducciones 3 s",
+     "v": 0,
+     "d": null,
+     "inv": false
+    },
+    {
+     "g": "Interacción",
+     "l": "Tiempo de reproducción",
+     "v": "0 s",
+     "d": null,
+     "inv": false
+    },
+    {
+     "g": "Mensajes",
      "l": "Conversaciones",
      "v": 0,
      "d": null,
@@ -3282,6 +3328,7 @@
     "Muertos, Navidad, primavera, verano."
    ]
   ],
-  "insight": "Lo que más gusta sigue siendo la galería por dentro (Bienvenidos, el reel de la visita, «Una sala, cuatro figuras») y las piezas con historia. Faltan «Aprende a coleccionar» (0 de 20%) y «Temporadas» (0 de 15%): ya es diciembre, toca el post de Navidad y el carrusel «¿Cuánto cuesta empezar a coleccionar?». Solo hay 1 reel y sigue entre los más gustados: vale la pena hacer más. Los 3 posts de Pedro Friedeberg del mismo día se repartieron los me gusta (4–6 cada uno): mejor espaciarlos."
+  "insight": "Lo que más gusta sigue siendo la galería por dentro (Bienvenidos, el reel de la visita, «Una sala, cuatro figuras») y las piezas con historia. Faltan «Aprende a coleccionar» (0 de 20%) y «Temporadas» (0 de 15%): ya es diciembre, toca el post de Navidad y el carrusel «¿Cuánto cuesta empezar a coleccionar?». Solo hay 1 reel y sigue entre los más gustados: vale la pena hacer más. Los 3 posts de Pedro Friedeberg del mismo día se repartieron los me gusta (4–6 cada uno): mejor espaciarlos.",
+  "crosspost": true
  }
 }

@@ -126,6 +126,7 @@ tbody tr:hover{background:#FAFAF8}
 .mk div{border-top:1px solid var(--line);padding-top:8px}
 .mk .v{font-size:20px;font-weight:600}
 .mk .lb{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.kgh{display:flex;align-items:center;gap:8px;margin:18px 0 6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);font-weight:600}.kgh:before{content:"";width:3px;height:12px;background:var(--kc,currentColor)}.kg:first-of-type .kgh{margin-top:6px}
 .dl{font-size:11px;font-weight:600;margin-left:4px}
 .dl.up{color:var(--ok)}.dl.dn{color:var(--warn)}
 .spark{width:100%;height:90px;display:block;margin-top:12px}
@@ -611,9 +612,10 @@ const x=i=>p+i*(w-2*p)/Math.max(1,n-1),y=v=>h-p-(v/mx)*(h-2*p-10);
 const pts=d.map((v,i)=>x(i).toFixed(1)+','+y(v).toFixed(1)).join(' ');const mi=d.indexOf(mx);
 return `<div class="small" style="margin-top:12px">${label} · máx. ${mx.toLocaleString('es-MX')}</div><svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="${label}"><polygon points="${p},${h-p} ${pts} ${w-p},${h-p}" fill="${color}" opacity=".12"/><polyline points="${pts}" fill="none" stroke="${color}" stroke-width="2" vector-effect="non-scaling-stroke"/><circle cx="${x(mi)}" cy="${y(mx)}" r="3" fill="${color}"/></svg><div class="small" style="display:flex;justify-content:space-between"><span>${fmtD(a)}</span><span>${fmtD(b)}</span></div>`}
 function bars(list,col,pct){const mx=Math.max(...list.map(c=>c[1]),1);return list.map(c=>`<div class="hb"><span>${esc(c[0])}</span><span class="tr"><i style="width:${c[1]/mx*100}%;background:${col}"></i></span><span class="small">${c[1].toLocaleString('es-MX')}${pct?'%':''}</span></div>`).join('')}
+function kGrid(K,col){const cell=k=>`<div><div class="lb">${esc(k.l)}</div><div class="v">${fmtN(k.v)}${delta(k.d,k.inv)}</div></div>`;if(!K.length||!K[0].g)return `<div class="mk">${K.map(cell).join('')}</div>`;return [...new Set(K.map(k=>k.g))].map(g=>`<div class="kg"><div class="kgh" style="--kc:${col}">${esc(g)}</div><div class="mk">${K.filter(k=>k.g===g).map(cell).join('')}</div></div>`).join('')}
 function platCard(key,P,M){const nm=key==='ig'?'Instagram':'Facebook';
 return `<div class="card"><div class="plat"><span class="net ${key.toUpperCase()}">${key.toUpperCase()}</span><b>${nm}</b><div class="fol"><div class="n">${P.followers.toLocaleString('es-MX')}</div><div class="small">seguidores</div></div></div>
-<div class="mk">${P.k.map(k=>`<div><div class="lb">${esc(k.l)}</div><div class="v">${fmtN(k.v)}${delta(k.d,k.inv)}</div></div>`).join('')}</div>
+${kGrid(P.k,key==='ig'?IGC:FBC)}
 <div class="small" style="margin-top:10px">${esc(P.split||'')}</div>
 ${P.series?sparkSvg(P.series.d,key==='ig'?IGC:FBC,P.series.label,M.range[0],M.range[1]):''}
 ${P.stories?`<div class="small" style="margin-top:10px">Historias: ${P.stories.n} · ${P.stories.views.toLocaleString('es-MX')} vistas${P.stories.reach?' · '+P.stories.reach.toLocaleString('es-MX')+' alcance':''} · ${P.stories.inter} interacciones</div>`:''}</div>`}
@@ -730,21 +732,21 @@ const reels=ig.filter(p=>p.format==='Reel'),car=ig.filter(p=>p.format==='Carruse
 const top3=ig.slice().sort((a,b)=>b.views-a.views).slice(0,3).map(p=>p.title);
 const ads=M.ads||[];const spend=ads.reduce((s,a)=>s+(a.spend||0),0),adViews=ads.reduce((s,a)=>s+(a.views||0),0),clicks=ads.reduce((s,a)=>s+(a.linkClicks||0),0),res=ads.reduce((s,a)=>s+(a.results||0),0);
 const boosted=new Set(ads.map(a=>a.post).filter(Boolean));const Y=M.adsYear||{total:ads.length};
-const cols=[['Fecha','date'],['Red'],['Formato'],['Tema'],['Vistas','views'],[mNet==='FB'?'Espectadores':'Alcance','reach'],['Interacciones','inter'],['Me gusta','likes'],['Coment.','comments'],['Compart.','shares'],['Guardados','saves'],['Seguidores','follows']];
+const cols=[['Fecha','date'],['Red'],['Formato'],['Tema'],['Vistas','views'],[mNet==='FB'?'Espectadores':'Alcance','reach'],['Interacciones','inter'],['Me gusta','likes'],['Coment.','comments'],['Compart.','shares'],['Guardados','saves'],['Seguidores','follows']];const show=k=>!k||k==='date'||M.posts.some(p=>p[k]);
 return `<div class="mhead"><h2>Estadísticas Meta</h2><span class="small">${esc(M.rangeLabel)} · actualizado ${fmtD(M.updated)} desde Meta Business Suite</span></div>
 <div class="grid g2" style="margin-bottom:16px">${platCard('ig',M.ig,M)}${platCard('fb',M.fb,M)}</div>
 <div class="row" style="margin:8px 0 12px"><h2>Contenido orgánico</h2><span class="small">Las pautas están en la pestaña Pauta.</span></div>
 <div class="grid g4" style="margin-bottom:16px">
-<div class="card kpi"><div class="n">${M.posts.length}</div><div class="l">Publicaciones</div><div class="small">${ig.length} en IG · ${M.posts.length-ig.length} en FB (+ ${(M.ig.stories?.n||0)+(M.fb.stories?.n||0)} historias)</div></div>
-<div class="card kpi"><div class="n">${fmtN(avg(reels,'views'))}</div><div class="l">Vistas promedio · Reel IG</div><div class="small">${reels.length} reels · ${avg(reels,'reach').toLocaleString('es-MX')} de alcance promedio</div></div>
-<div class="card kpi"><div class="n">${fmtN(avg(car,'views'))}</div><div class="l">Vistas promedio · Carrusel IG</div><div class="small">${car.length} carruseles · ${avg(car,'reach').toLocaleString('es-MX')} de alcance promedio</div></div>
-<div class="card kpi"><div class="n">${fmtN(avg(ig,'saves'))}</div><div class="l">Guardados promedio IG</div><div class="small">${avg(ig,'follows')} seguidores nuevos por publicación</div></div>
+<div class="card kpi"><div class="n">${M.posts.length}</div><div class="l">Publicaciones</div><div class="small">${M.crosspost?'Se publican en IG y FB a la vez':`${ig.length} en IG · ${M.posts.length-ig.length} en FB`} (+ ${(M.ig.stories?.n||0)+(M.fb.stories?.n||0)} historias)</div></div>
+<div class="card kpi"><div class="n">${fmtN(avg(reels,'views'))}</div><div class="l">Vistas promedio · Reel IG</div><div class="small">${reels.length} reels${avg(reels,'reach')?` · ${avg(reels,'reach').toLocaleString('es-MX')} de alcance promedio`:''}</div></div>
+<div class="card kpi"><div class="n">${fmtN(avg(car,'views'))}</div><div class="l">Vistas promedio · Carrusel IG</div><div class="small">${car.length} carruseles${avg(car,'reach')?` · ${avg(car,'reach').toLocaleString('es-MX')} de alcance promedio`:''}</div></div>
+${avg(ig,'saves')?`<div class="card kpi"><div class="n">${fmtN(avg(ig,'saves'))}</div><div class="l">Guardados promedio IG</div><div class="small">${avg(ig,'follows')} seguidores nuevos por publicación</div></div>`:`<div class="card kpi"><div class="n">${fmtN(avg(ig,'inter'))}</div><div class="l">Interacciones promedio</div><div class="small">${avg(ig,'likes')} me gusta por publicación · ${ig.reduce((s,p)=>s+(p.follows||0),0)} seguidores nuevos en total</div></div>`}
 </div>
 <div class="card" style="margin-bottom:16px"><div class="row" style="margin-bottom:10px"><h3 style="margin:0 auto 0 0">Publicaciones</h3>
-<div class="seg">${[['all','Todas'],['IG','Instagram'],['FB','Facebook']].map(([k,l])=>`<button data-mnet="${k}" class="${mNet===k?'on':''}">${l}</button>`).join('')}</div></div>
+${M.posts.some(p=>p.net==='FB')?'<div class="seg">'+[['all','Todas'],['IG','Instagram'],['FB','Facebook']].map(([k,l])=>`<button data-mnet="${k}" class="${mNet===k?'on':''}">${l}</button>`).join('')+'</div>':''}</div>
 <div class="small" style="margin-bottom:10px">Top 3 en IG por vistas: ${top3.map(esc).join(' · ')}. Toca un encabezado para ordenar. <span class="pz">Pautada</span> = tiene anuncio.</div>
-<div class="tw"><table><thead><tr>${cols.map(c=>`<th class="${c[1]&&c[1]!=='date'?'num':''}" ${c[1]?`data-msort="${c[1]}" style="cursor:pointer"`:''}>${c[0]}${mSort===c[1]?' ↓':''}</th>`).join('')}</tr></thead><tbody>
-${posts.map((p,i)=>`<tr class="${mSort!=='date'&&i<3?'top':''}"><td>${fmtD(p.date.slice(0,10))}<br><span class="small">${p.date.slice(11)}</span></td><td><span class="net ${p.net}">${p.net}</span></td><td>${esc(p.format)}</td><td><div class="ttl" title="${esc(p.title)}">${esc(p.title)}</div>${boosted.has(p.date)&&p.net==='IG'?'<span class="pz">Pautada</span> ':''}${p.adViews?`<span class="small">incluye ${p.adViews.toLocaleString('es-MX')} vistas de anuncio</span>`:''}</td>${['views','reach','inter','likes','comments','shares','saves','follows'].map(k=>`<td class="num">${(p[k]??0).toLocaleString('es-MX')}</td>`).join('')}</tr>`).join('')}
+<div class="tw"><table><thead><tr>${cols.filter(c=>show(c[1])).map(c=>`<th class="${c[1]&&c[1]!=='date'?'num':''}" ${c[1]?`data-msort="${c[1]}" style="cursor:pointer"`:''}>${c[0]}${mSort===c[1]?' ↓':''}</th>`).join('')}</tr></thead><tbody>
+${posts.map((p,i)=>`<tr class="${mSort!=='date'&&i<3?'top':''}"><td>${fmtD(p.date.slice(0,10))}<br><span class="small">${p.date.slice(11)}</span></td><td><span class="net ${p.net}">${p.net}</span></td><td>${esc(p.format)}</td><td><div class="ttl" title="${esc(p.title)}">${esc(p.title)}</div>${boosted.has(p.date)&&p.net==='IG'?'<span class="pz">Pautada</span> ':''}${p.adViews?`<span class="small">incluye ${p.adViews.toLocaleString('es-MX')} vistas de anuncio</span>`:''}</td>${['views','reach','inter','likes','comments','shares','saves','follows'].filter(show).map(k=>`<td class="num">${k==='reach'&&!p[k]?'—':(p[k]??0).toLocaleString('es-MX')}</td>`).join('')}</tr>`).join('')}
 </tbody></table></div></div>
 <div class="grid g2">${audCard('ig',M.ig.aud)}${M.fb.aud?audCard('fb',M.fb.aud):`<div class="card"><h3>Audiencia · Facebook</h3><div class="small">Meta muestra edad, ciudades y países cuando la página llega a 100 seguidores. Hoy tiene ${M.fb.followers}.</div></div>`}</div>`}
 document.addEventListener('click',e=>{const a=e.target.closest('[data-mnet],[data-msort]');if(!a)return;if(a.dataset.mnet)mNet=a.dataset.mnet;else mSort=a.dataset.msort;render()});

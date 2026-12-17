@@ -2,7 +2,10 @@
  "version": 2,
  "viriathus": {
   "updated": "2026-12-07",
-  "range": "Últimos 28 días · 9 nov – 6 dic 2026",
+  "range": [
+   "2026-11-09",
+   "2026-12-06"
+  ],
   "rangeLabel": "Últimos 28 días · 9 nov – 6 dic 2026",
   "ig": {
    "followers": 31782,

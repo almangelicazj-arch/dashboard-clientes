@@ -1,0 +1,107 @@
+{
+ "version": 1,
+ "updated": "2026-12-21T20:05:08.635Z",
+ "posts": [],
+ "visits": [],
+ "budgets": [
+  {
+   "client": "viriathus",
+   "month": "2026-11",
+   "amount": 2000
+  },
+  {
+   "client": "viriathus",
+   "month": "2026-12",
+   "amount": 2000
+  },
+  {
+   "client": "irene",
+   "month": "2026-12",
+   "amount": 0
+  }
+ ],
+ "boosts": [
+  {
+   "client": "irene",
+   "post": "Video «Visitar Galería Irene» (9 dic)",
+   "network": "TikTok",
+   "start": "2026-12-21",
+   "end": "2026-12-26",
+   "amount": 150,
+   "status": "Planeado",
+   "reach": "",
+   "clicks": "",
+   "notes": "En revisión de TikTok (lanzada lun 21 dic); fechas aproximadas, arranca al aprobarse. $30 diarios por 5 días ($150), del saldo de Promocionar. Objetivo: más mensajes de TikTok. Público «Irene CDMX»: CDMX, 25+, mejoras para el hogar. Orgánico al lanzar: 730 vistas · 25 me gusta.",
+   "id": "rnz6fs3g"
+  },
+  {
+   "client": "irene",
+   "post": "Video «Objetos que cuentan historias» (18 dic)",
+   "network": "TikTok",
+   "start": "2026-12-21",
+   "end": "2026-12-26",
+   "amount": 150,
+   "status": "Planeado",
+   "reach": "",
+   "clicks": "",
+   "notes": "En revisión de TikTok (lanzada lun 21 dic); fechas aproximadas, arranca al aprobarse. $30 diarios por 5 días ($150), del saldo de Promocionar. Objetivo: más mensajes de TikTok. Público «Irene CDMX»: CDMX, 25+, mejoras para el hogar. Orgánico al lanzar: 99 vistas · 6 me gusta.",
+   "id": "vcgyl9uw"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "t1",
+   "client": "irene",
+   "title": "Brand book Galería Irene",
+   "due": "",
+   "priority": "Alta",
+   "status": "En curso",
+   "notes": "Pagado. Firmado 18 nov 2026."
+  },
+  {
+   "id": "t2",
+   "client": "irene",
+   "title": "Parrilla de diciembre (IG + TikTok comparten posts, FB aparte)",
+   "due": "",
+   "priority": "Alta",
+   "status": "Pendiente",
+   "notes": "Publicar más o menos cada tercer día."
+  },
+  {
+   "id": "t3",
+   "client": "irene",
+   "title": "Propuesta add-ons: web (100 piezas), inventario QR, chatbot WhatsApp",
+   "due": "",
+   "priority": "Media",
+   "status": "Pendiente",
+   "notes": ""
+  },
+  {
+   "id": "t4",
+   "client": "viriathus",
+   "title": "Unificar fotos a fondo #272625",
+   "due": "",
+   "priority": "Media",
+   "status": "En curso",
+   "notes": "Solo cambia el fondo; close-ups y escenas sin tocar."
+  },
+  {
+   "id": "t5",
+   "client": "viriathus",
+   "title": "Chatbot WhatsApp (precios, stock, historia de piezas)",
+   "due": "",
+   "priority": "Media",
+   "status": "En curso",
+   "notes": ""
+  },
+  {
+   "id": "t6",
+   "client": "viriathus",
+   "title": "Prototipo inventario digital con QR",
+   "due": "",
+   "priority": "Baja",
+   "status": "Pendiente",
+   "notes": ""
+  }
+ ]
+}

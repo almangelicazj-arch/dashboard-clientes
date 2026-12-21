@@ -47,7 +47,7 @@
      "inv": false
     }
    ],
-   "split": "Comparado con los 28 días anteriores (26 oct – 22 nov), según Meta Business Suite.",
+   "split": "Comparado con los 28 días anteriores (26 oct – 22 nov), según Meta Business Suite. Historias: solo del 7 al 20 dic.",
    "series": {
     "label": "Alcance diario",
     "d": [
@@ -90,16 +90,16 @@
       1
      ],
      [
-      13.6,
-      9.6
+      13.5,
+      9.5
      ],
      [
-      19.4,
+      19.5,
       13.8
      ],
      [
-      13.5,
-      10.2
+      13.6,
+      10.3
      ],
      [
       6.6,
@@ -116,11 +116,11 @@
       29
      ],
      [
-      "Zapopan",
+      "Naucalpan",
       1.8
      ],
      [
-      "Naucalpan",
+      "Zapopan",
       1.8
      ],
      [
@@ -129,7 +129,7 @@
      ],
      [
       "Guadalajara",
-      1.2
+      1.3
      ],
      [
       "López Mateos",
@@ -143,7 +143,7 @@
     "countries": [
      [
       "México",
-      74.2
+      74.3
      ],
      [
       "Estados Unidos",
@@ -166,6 +166,12 @@
       1
      ]
     ]
+   },
+   "stories": {
+    "n": 32,
+    "views": 5719,
+    "reach": 4865,
+    "inter": 120
    }
   },
   "fb": {
@@ -208,7 +214,7 @@
      "inv": false
     }
    ],
-   "split": "Comparado con los 28 días anteriores (26 oct – 22 nov), según Meta Business Suite.",
+   "split": "Comparado con los 28 días anteriores (26 oct – 22 nov), según Meta Business Suite. Historias: solo del 7 al 20 dic.",
    "series": {
     "label": "Visualizaciones diarias",
     "d": [
@@ -243,23 +249,23 @@
     ]
    },
    "aud": {
-    "m": 51.3,
-    "f": 48.7,
+    "m": 51.2,
+    "f": 48.8,
     "age": [
      [
       0.1,
       0.1
      ],
      [
-      4.6,
-      4.7
+      4.5,
+      4.6
      ],
      [
       17.1,
-      15.3
+      15.4
      ],
      [
-      15.5,
+      15.4,
       14.1
      ],
      [
@@ -267,33 +273,33 @@
       9.3
      ],
      [
-      4.4,
-      5.2
+      4.5,
+      5.3
      ]
     ],
     "cities": [
      [
       "CDMX",
-      61.2
+      62.2
      ],
      [
       "Naucalpan",
-      3.8
+      3.6
      ],
      [
       "Ecatepec",
-      3.7
+      3.4
      ],
      [
       "Nezahualcóyotl",
-      3.1
+      3
      ],
      [
       "López Mateos",
       1.8
      ],
      [
-      "Cuautitlán Izcalli",
+      "Tecámac",
       0.9
      ]
     ],
@@ -311,6 +317,12 @@
       0.3
      ]
     ]
+   },
+   "stories": {
+    "n": 12,
+    "views": 504,
+    "reach": 474,
+    "inter": 26
    }
   },
   "posts": [
@@ -1141,23 +1153,64 @@
     "post": "2026-12-14 14:33",
     "platforms": "Instagram",
     "start": "2026-12-16",
-    "end": null,
+    "end": "2026-12-17",
     "status": "Completada",
-    "objective": "Clics en el enlace",
+    "objective": "Visitas al sitio web",
     "results": 44,
     "cpr": 0.63,
     "spend": 27.83,
     "budget": 30,
     "views": 853,
     "viewers": 733,
-    "inter": null,
+    "inter": 12,
     "linkClicks": 44,
     "ctr": null,
     "videoPlays": null,
     "thruplays": null,
     "avgWatch": null,
-    "plays3s": null,
-    "note": "Fecha de fin y desglose de público pendientes de revisar en Meta."
+    "plays3s": 333,
+    "note": "44 clics al sitio a $0.63 cada uno; 34 llegaron a la página. Aunque es un reel de IG, la mayoría lo vio en Facebook.",
+    "gender": {
+     "f": 45,
+     "m": 55,
+     "nb": 0
+    },
+    "placements": [
+     [
+      "FB Reels",
+      429
+     ],
+     [
+      "FB Feed",
+      214
+     ],
+     [
+      "IG Reels",
+      159
+     ],
+     [
+      "IG Feed",
+      15
+     ]
+    ],
+    "regions": [
+     [
+      "CDMX",
+      170
+     ],
+     [
+      "Edo. Méx.",
+      100
+     ],
+     [
+      "Jalisco",
+      76
+     ],
+     [
+      "Guanajuato",
+      41
+     ]
+    ]
    },
    {
     "name": "9 ideas para incorporar piezas de Viriathus en tu hogar",
@@ -1165,23 +1218,64 @@
     "post": "2026-12-08 18:11",
     "platforms": "Instagram",
     "start": "2026-12-08",
-    "end": null,
+    "end": "2026-12-11",
     "status": "Completada",
-    "objective": "Clics en el enlace",
+    "objective": "Visitas al sitio web",
     "results": 112,
     "cpr": 0.79,
     "spend": 88.56,
     "budget": 90,
     "views": 3174,
     "viewers": 2699,
-    "inter": null,
+    "inter": 117,
     "linkClicks": 112,
     "ctr": null,
     "videoPlays": null,
     "thruplays": null,
     "avgWatch": null,
     "plays3s": null,
-    "note": "Fecha de fin y desglose de público pendientes de revisar en Meta."
+    "note": "La pauta con más clics de diciembre: 112 al sitio a $0.79 cada uno; 108 llegaron a la página. Terminó sin compras en el sitio.",
+    "gender": {
+     "f": 57.1,
+     "m": 42.9,
+     "nb": 0
+    },
+    "placements": [
+     [
+      "FB Feed",
+      1777
+     ],
+     [
+      "FB Reels",
+      386
+     ],
+     [
+      "IG Reels",
+      335
+     ],
+     [
+      "IG Feed",
+      138
+     ]
+    ],
+    "regions": [
+     [
+      "CDMX",
+      383
+     ],
+     [
+      "Edo. Méx.",
+      277
+     ],
+     [
+      "Jalisco",
+      203
+     ],
+     [
+      "Guanajuato",
+      152
+     ]
+    ]
    },
    {
     "name": "El carácter de lo antiguo, la elegancia de lo atemporal",
@@ -1189,23 +1283,64 @@
     "post": null,
     "platforms": "Instagram",
     "start": "2026-12-08",
-    "end": null,
+    "end": "2026-12-09",
     "status": "Completada",
-    "objective": "Clics en el enlace",
+    "objective": "Visitas al sitio web",
     "results": 60,
     "cpr": 0.64,
     "spend": 38.56,
     "budget": 40,
     "views": 1230,
     "viewers": 1184,
-    "inter": null,
+    "inter": 66,
     "linkClicks": 60,
     "ctr": null,
     "videoPlays": null,
     "thruplays": null,
     "avgWatch": null,
     "plays3s": null,
-    "note": "Fecha de fin y desglose de público pendientes de revisar en Meta."
+    "note": "60 clics al sitio a $0.64 cada uno; 53 llegaron a la página. Terminó sin compras en el sitio.",
+    "gender": {
+     "f": 54.3,
+     "m": 45.7,
+     "nb": 0
+    },
+    "placements": [
+     [
+      "FB Reels",
+      678
+     ],
+     [
+      "FB Feed",
+      385
+     ],
+     [
+      "FB Stories",
+      70
+     ],
+     [
+      "IG Feed",
+      37
+     ]
+    ],
+    "regions": [
+     [
+      "CDMX",
+      180
+     ],
+     [
+      "Edo. Méx.",
+      103
+     ],
+     [
+      "Jalisco",
+      93
+     ],
+     [
+      "Veracruz",
+      72
+     ]
+    ]
    },
    {
     "name": "El tiempo deja su firma en todo lo que toca",
@@ -1213,7 +1348,7 @@
     "post": null,
     "platforms": "Instagram",
     "start": "2026-12-08",
-    "end": null,
+    "end": "2026-12-10",
     "status": "Completada",
     "objective": "Visitas al perfil de Instagram",
     "results": 47,
@@ -1222,14 +1357,43 @@
     "budget": 80,
     "views": 1885,
     "viewers": 1588,
-    "inter": null,
+    "inter": 88,
     "linkClicks": null,
     "ctr": null,
     "videoPlays": null,
     "thruplays": null,
     "avgWatch": null,
     "plays3s": null,
-    "note": "Sin foto: no encontré el link de esta publicación en Instagram. Fecha de fin y desglose pendientes."
+    "note": "47 visitas al perfil a $1.68 cada una, solo en el feed de Instagram. Sin foto: no encontré el link de esta publicación en Instagram.",
+    "gender": {
+     "f": 31,
+     "m": 69,
+     "nb": 0
+    },
+    "placements": [
+     [
+      "IG Feed",
+      1588
+     ]
+    ],
+    "regions": [
+     [
+      "CDMX",
+      372
+     ],
+     [
+      "Edo. Méx.",
+      230
+     ],
+     [
+      "Jalisco",
+      128
+     ],
+     [
+      "Puebla",
+      91
+     ]
+    ]
    },
    {
     "name": "Únete al equipo Viriathus (vacante)",
@@ -1584,46 +1748,28 @@
   },
   "tt": {
    "user": "viriathusantiguedades",
-   "followers": "3.2 mil",
+   "followers": "3.3 mil",
    "k": [
     {
-     "l": "Vistas de video",
-     "v": 17100,
-     "d": 219.7,
+     "l": "Seguidores",
+     "v": 3274,
+     "d": null,
      "inv": false
     },
     {
-     "l": "Vistas del perfil",
-     "v": 212,
-     "d": 36.8,
+     "l": "Me gusta totales",
+     "v": 22700,
+     "d": null,
      "inv": false
     },
     {
-     "l": "Me gusta",
-     "v": 1200,
-     "d": 250.3,
-     "inv": false
-    },
-    {
-     "l": "Comentarios",
-     "v": 7,
-     "d": 600,
-     "inv": false
-    },
-    {
-     "l": "Compartidos",
-     "v": 54,
-     "d": 74.2,
-     "inv": false
-    },
-    {
-     "l": "Seguidores netos",
-     "v": 97,
-     "d": 16.9,
+     "l": "Videos publicados",
+     "v": 121,
+     "d": null,
      "inv": false
     }
    ],
-   "split": "93.1% de las vistas llegan desde \"Para ti\": TikTok te está mostrando a gente que aún no te sigue.",
+   "split": "Datos públicos del perfil al 21 dic. Las vistas del periodo, el tráfico y la audiencia necesitan TikTok Studio (la sesión está cerrada); tráfico y audiencia son del 7 dic.",
    "traffic": [
     [
      "Para ti",
@@ -1680,67 +1826,60 @@
    },
    "posts": [
     {
+     "date": "2026-12-17 13:54",
+     "title": "Visitar Viriathus es viajar a través del tiempo",
+     "views": 641,
+     "likes": null,
+     "comments": null
+    },
+    {
+     "date": "2026-12-16 16:12",
+     "title": "Visitar Viriathus es adentrarse en un mundo…",
+     "views": 1180,
+     "likes": null,
+     "comments": null
+    },
+    {
+     "date": "2026-12-12 12:32",
+     "title": "El carácter de un espacio está en los detalles",
+     "views": 477,
+     "likes": null,
+     "comments": null
+    },
+    {
+     "date": "2026-12-09 17:30",
+     "title": "Una Navidad con acento francés",
+     "views": 5337,
+     "likes": null,
+     "comments": null
+    },
+    {
+     "date": "2026-12-04 18:53",
+     "title": "Cuando el ingenio se convertía en arte",
+     "views": 646,
+     "likes": null,
+     "comments": null
+    },
+    {
+     "date": "2026-12-01 18:11",
+     "title": "Únete al equipo Viriathus (vacante)",
+     "views": 497,
+     "likes": null,
+     "comments": null
+    },
+    {
      "date": "2026-11-26 19:22",
      "title": "La Navidad ha llegado a Viriathus",
-     "views": 6949,
-     "likes": 214,
-     "comments": 1
+     "views": 11800,
+     "likes": null,
+     "comments": null
     },
     {
      "date": "2026-11-23 19:00",
      "title": "9 ideas para incorporar piezas de Viriathus",
-     "views": 479,
-     "likes": 17,
-     "comments": 0
-    },
-    {
-     "date": "2026-11-18 17:05",
-     "title": "La Biblioteca de Viriathus",
-     "views": 603,
-     "likes": 72,
-     "comments": 0
-    },
-    {
-     "date": "2026-11-15 17:33",
-     "title": "Visitar Viriathus es adentrarse…",
-     "views": 770,
-     "likes": 67,
-     "comments": 2
-    },
-    {
-     "date": "2026-11-14 22:05",
-     "title": "El Salón Inglés",
-     "views": 1390,
-     "likes": 134,
-     "comments": 0
-    },
-    {
-     "date": "2026-11-09 18:41",
-     "title": "Hay lugares que no solo se visitan",
-     "views": 853,
-     "likes": 70,
-     "comments": 2
-    },
-    {
-     "date": "2026-11-07 18:01",
-     "title": "Entre páginas que han resistido",
-     "views": 962,
-     "likes": 96,
-     "comments": 2
-    },
-    {
-     "date": "2026-11-07 08:28",
-     "title": "La elegancia de lo antiguo permanece",
-     "views": 779,
-     "likes": 89,
-     "comments": 1
-    },
-    {
-     "date": "2026-11-05 16:33",
-     "title": "La biblioteca de Viriathus",
-     "views": 1989,
-     "likes": 217,
-     "comments": 0
+     "views": 530,
+     "likes": null,
+     "comments": null
     }
    ]
   },
@@ -1753,30 +1892,30 @@
   },
   "pixel": {
    "name": "Píxel Viriathus Anuncios",
-   "rangeLabel": "Últimos 28 días · 9 nov – 6 dic 2026",
+   "rangeLabel": "Últimos 28 días · 23 nov – 20 dic 2026",
    "funnel": [
     [
      "Vistas de página",
-     4200
+     8800
     ],
     [
      "Vieron un producto",
-     740
+     1700
     ],
     [
      "Búsquedas",
-     101
+     280
     ],
     [
      "Agregaron al carrito",
-     36
+     60
     ],
     [
      "Compras",
-     1
+     4
     ]
    ],
-   "lastPurchase": "2026-11-28",
+   "lastPurchase": "2026-12-19",
    "shop": {
     "rangeLabel": "Desde que arrancaron las pautas · 30 nov – 2 dic",
     "sessions": 177,
@@ -1785,47 +1924,40 @@
     "checkouts": 0,
     "orders": 0
    },
-   "note": "El píxel funciona y registra visitas, productos vistos y carritos. Ventas por WhatsApp o en el showroom no aparecen aquí: pregunta \"¿cómo nos conociste?\" para atribuirlas."
+   "note": "El píxel registra 4 eventos de compra en el periodo, pero Shopify no tiene ningún pedido entre el 21 nov y el 20 dic: esas \"compras\" no son ventas reales (pueden ser pruebas o recargas de la página de gracias). Vale la pena revisarlo en el Administrador de eventos. Ventas por WhatsApp o en el showroom no aparecen aquí."
   },
   "sales": {
-   "rangeLabel": "Últimos 30 días · 7 nov – 7 dic 2026",
-   "prevLabel": "vs. 7 oct – 6 nov",
-   "sessions": 1374,
-   "sessionsDelta": -16,
-   "carts": 19,
-   "checkouts": 1,
+   "rangeLabel": "Últimos 30 días · 21 nov – 20 dic 2026",
+   "prevLabel": "vs. 22 oct – 20 nov",
+   "sessions": 1529,
+   "sessionsDelta": 11,
+   "carts": 24,
+   "checkouts": 0,
    "onlineOrders": 0,
-   "manualOrders": 1,
-   "total": 3750,
-   "totalDelta": -78,
+   "manualOrders": 0,
+   "total": 0,
+   "totalDelta": -100,
    "sources": [
     {
      "k": "ig",
      "l": "Instagram",
-     "v": 224,
-     "d": 40,
+     "v": 257,
+     "d": 85,
      "t": "Visitas que llegaron desde Instagram: link de la bio, stories, posts y anuncios que se ven en IG."
     },
     {
      "k": "fb",
      "l": "Facebook",
-     "v": 57,
+     "v": 214,
      "d": null,
-     "t": "Visitas desde la página de Facebook y anuncios en FB (el mes anterior fueron 0)."
-    },
-    {
-     "k": "gg",
-     "l": "Google",
-     "v": 133,
-     "d": -12,
-     "t": "Gente que buscó en Google y entró al sitio."
+     "t": "Visitas desde Facebook, casi todas de las pautas de diciembre (el mes anterior fueron 2)."
     },
     {
      "k": "dir",
-     "l": "Directo y otros",
-     "v": 960,
+     "l": "Google, directo y otros",
+     "v": 1058,
      "d": null,
-     "t": "Escribieron la dirección, entraron desde WhatsApp o un link sin origen identificado."
+     "t": "Búsquedas en Google, gente que escribió la dirección, WhatsApp y links sin origen identificado."
     }
    ],
    "bySource": [
@@ -1856,20 +1988,11 @@
     {
      "k": "dir",
      "l": "Pedido manual / WhatsApp",
-     "orders": 1,
-     "total": 3750
+     "orders": 0,
+     "total": 0
     }
    ],
-   "orders": [
-    {
-     "n": "#1006",
-     "date": "2026-11-20",
-     "item": "Gráfico de pez por Jonathan Couch, año 1878",
-     "total": 3750,
-     "channel": "Pedido manual (borrador)",
-     "origin": "Pedido generado desde WhatsApp y recogido en el showroom (nota del pedido); no fue compra en la web."
-    }
-   ],
+   "orders": [],
    "paid": {
     "rangeLabel": "Pautas de la tienda · 30 nov – 3 dic (visitas de Shopify al 2 dic)",
     "clicks": 117,
@@ -1879,7 +2002,7 @@
     "checkouts": 0,
     "orders": 0
    },
-   "note": "En los últimos 30 días nadie compró directamente en la web: la única venta (#1006) llegó por WhatsApp y se capturó a mano. Las 3 pautas a la tienda (30 nov – 3 dic) dieron 117 clics y $235.55 de gasto, pero ninguna compra. Para atribuir ventas: etiqueta cada pedido manual con su origen y pon UTM a los links de los anuncios."
+   "note": "Del 21 nov al 20 dic no hubo ninguna venta en Shopify (ni en línea ni capturada a mano); el último pedido es el #1006 del 20 nov. Las visitas subieron 11% y 24 personas agregaron piezas al carrito, pero nadie llegó a pagar. Las pautas de diciembre al sitio (8, 9 y 16 dic) dieron 216 clics por $154.95 sin compras. Para atribuir ventas: etiqueta cada pedido manual con su origen y pon UTM a los links de los anuncios."
   }
  },
  "irene": {

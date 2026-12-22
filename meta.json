@@ -2006,110 +2006,111 @@
   }
  },
  "irene": {
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "range": [
-   "2026-11-18",
-   "2026-12-15"
+   "2026-11-24",
+   "2026-12-21"
   ],
-  "rangeLabel": "Últimos 28 días · 18 nov – 15 dic 2026",
+  "rangeLabel": "Últimos 28 días · 24 nov – 21 dic 2026",
   "ig": {
-   "followers": 265,
+   "followers": 351,
    "k": [
     {
      "g": "Comunidad",
      "l": "Seguidores nuevos",
-     "v": 84,
-     "d": 162.5,
+     "v": 170,
+     "d": 415.2,
      "inv": false
     },
     {
      "g": "Comunidad",
      "l": "Dejaron de seguir",
-     "v": 3,
-     "d": null,
+     "v": 2,
+     "d": -50,
      "inv": true
     },
     {
      "g": "Comunidad",
      "l": "Crecimiento neto",
-     "v": "+81",
+     "v": "+168",
      "d": null,
      "inv": false
     },
     {
      "g": "Alcance",
      "l": "Visualizaciones",
-     "v": 10168,
-     "d": 918.8,
+     "v": 19772,
+     "d": 2000,
      "inv": false
     },
     {
      "g": "Alcance",
      "l": "Cuentas alcanzadas",
-     "v": 615,
-     "d": 376.7,
+     "v": "2.8 mil",
+     "d": 2000,
      "inv": false
     },
     {
      "g": "Alcance",
      "l": "No seguidores alcanzados",
-     "v": 448,
-     "d": 700,
+     "v": 2630,
+     "d": 4400,
+     "inv": false
+    },
+    {
+     "g": "Alcance",
+     "l": "Visitas al perfil",
+     "v": 612,
+     "d": 512,
      "inv": false
     },
     {
      "g": "Interacción",
      "l": "Interacciones",
-     "v": 839,
-     "d": 2800,
+     "v": 1155,
+     "d": 3600,
      "inv": false
     },
     {
      "g": "Interacción",
-     "l": "Vistas de historias",
-     "v": 1107,
+     "l": "Clics en el enlace",
+     "v": 174,
      "d": null,
      "inv": false
     },
     {
      "g": "Interacción",
-     "l": "Interacciones en historias",
-     "v": 111,
+     "l": "Vistas de historias",
+     "v": 2262,
      "d": null,
      "inv": false
     },
     {
      "g": "Mensajes",
      "l": "Conversaciones",
-     "v": 0,
+     "v": 8,
      "d": null,
      "inv": false
     },
     {
      "g": "Mensajes",
      "l": "Contactos nuevos",
-     "v": 0,
+     "v": 6,
      "d": null,
      "inv": false
     },
     {
      "g": "Mensajes",
      "l": "Índice de respuesta",
-     "v": "0%",
+     "v": "100%",
      "d": null,
      "inv": false
     }
    ],
-   "split": "85.2% de las vistas y 85% de las interacciones vienen de seguidores: la cuenta todavía se mueve casi solo entre su comunidad. 448 de las 615 cuentas alcanzadas no la seguían.",
+   "split": "Durante la pauta (16–19 dic) llegaron los días más altos: el 17 de dic tuvo 2,936 vistas y 49 seguidores nuevos. 68.8% de las vistas y 77% de las interacciones siguen viniendo de seguidores.",
    "series": {
     "label": "Visualizaciones diarias",
     "d": [
-     16,
-     0,
-     0,
-     3,
-     12,
-     28,
      4,
      0,
      4,
@@ -2131,92 +2132,98 @@
      515,
      256,
      369,
-     740
+     740,
+     671,
+     2936,
+     2214,
+     2133,
+     723,
+     956
     ]
    },
    "aud": {
-    "m": 65.4,
-    "f": 34.6,
+    "m": 71,
+    "f": 29,
     "age": [
      [
       2.3,
-      0.5
+      0.3
      ],
      [
-      14.5,
-      8.6
+      14.1,
+      7
      ],
      [
-      19.4,
-      11.4
+      23.3,
+      9.7
      ],
      [
-      15.5,
-      9.5
+      18.5,
+      7.7
      ],
      [
-      10.5,
-      3.2
+      9.1,
+      3
      ],
      [
-      3.2,
-      1.4
+      3.7,
+      1.3
      ]
     ],
     "cities": [
      [
       "CDMX",
-      52.8
-     ],
-     [
-      "Ecatepec",
-      2.3
-     ],
-     [
-      "Naucalpan",
-      2.3
-     ],
-     [
-      "Madrid",
-      1.9
-     ],
-     [
-      "Buenos Aires",
-      1.9
-     ],
-     [
-      "Oaxaca",
-      1.5
+      49.9
      ],
      [
       "Puebla",
-      1.5
+      2.6
+     ],
+     [
+      "Naucalpan",
+      2
+     ],
+     [
+      "Querétaro",
+      1.7
+     ],
+     [
+      "Ecatepec",
+      1.4
+     ],
+     [
+      "Buenos Aires",
+      1.4
+     ],
+     [
+      "Oaxaca",
+      1.4
      ]
     ],
     "countries": [
      [
       "México",
-      85.7
+      89.5
      ],
      [
       "Estados Unidos",
-      4.2
+      3.4
      ],
      [
       "España",
-      3
+      2.3
      ],
      [
       "Argentina",
-      1.9
+      1.4
      ]
     ]
    },
    "stories": {
-    "n": 34,
-    "views": 1107,
+    "n": 65,
+    "views": 2262,
     "reach": 0,
-    "inter": 111
+    "inter": 190
    }
   },
   "fb": {
@@ -2246,28 +2253,28 @@
     {
      "g": "Alcance",
      "l": "Visualizaciones",
-     "v": 181,
+     "v": 2076,
      "d": null,
      "inv": false
     },
     {
      "g": "Alcance",
      "l": "Espectadores",
-     "v": 8,
+     "v": 1129,
      "d": null,
      "inv": false
     },
     {
      "g": "Alcance",
      "l": "Visitas a la página",
-     "v": 3,
+     "v": 6,
      "d": null,
      "inv": false
     },
     {
      "g": "Interacción",
      "l": "Interacciones",
-     "v": 33,
+     "v": 52,
      "d": null,
      "inv": false
     },
@@ -2293,16 +2300,10 @@
      "inv": false
     }
    ],
-   "split": "La página de Facebook apenas arranca (4 seguidores): 98.9% de sus vistas vienen de no seguidores y el pico fue el 28 nov (160).",
+   "split": "99.9% de las vistas vienen de gente que no sigue la página; el pico fue el 17 de dic (791). La página sigue en 4 seguidores.",
    "series": {
     "label": "Visualizaciones diarias",
     "d": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
      0,
      0,
      0,
@@ -2324,20 +2325,266 @@
      2,
      1,
      2,
-     0
+     0,
+     9,
+     791,
+     629,
+     316,
+     1,
+     149
     ]
    }
   },
   "posts": [
    {
+    "date": "2026-12-21 18:07",
+    "net": "IG",
+    "format": "Post",
+    "title": "Insectos en vuelo",
+    "views": 169,
+    "reach": 0,
+    "inter": 7,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-21 12:59",
+    "net": "IG",
+    "format": "Carrusel",
+    "title": "El Panteón en casa",
+    "views": 216,
+    "reach": 0,
+    "inter": 12,
+    "likes": 9,
+    "comments": 1,
+    "shares": 2,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-21 12:57",
+    "net": "IG",
+    "format": "Post",
+    "title": "Cabeza clásica",
+    "views": 96,
+    "reach": 0,
+    "inter": 5,
+    "likes": 4,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-21 12:56",
+    "net": "IG",
+    "format": "Post",
+    "title": "Mapas de 1929",
+    "views": 84,
+    "reach": 0,
+    "inter": 5,
+    "likes": 4,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-20 17:45",
+    "net": "IG",
+    "format": "Post",
+    "title": "Tintero",
+    "views": 111,
+    "reach": 0,
+    "inter": 6,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-19 14:54",
+    "net": "IG",
+    "format": "Post",
+    "title": "Virgen de Guadalupe",
+    "views": 181,
+    "reach": 0,
+    "inter": 12,
+    "likes": 9,
+    "comments": 2,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-19 14:52",
+    "net": "IG",
+    "format": "Carrusel",
+    "title": "Vendido",
+    "views": 166,
+    "reach": 0,
+    "inter": 6,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-19 10:56",
+    "net": "IG",
+    "format": "Post",
+    "title": "Escena de corte",
+    "views": 156,
+    "reach": 0,
+    "inter": 6,
+    "likes": 5,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-19 10:55",
+    "net": "IG",
+    "format": "Post",
+    "title": "Sonrisa de alabastro",
+    "views": 101,
+    "reach": 0,
+    "inter": 3,
+    "likes": 2,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-19 10:52",
+    "net": "IG",
+    "format": "Reel",
+    "title": "Visitar Irene: un espacio donde el arte… (reel)",
+    "views": 342,
+    "reach": 199,
+    "inter": 9,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-18 16:42",
+    "net": "IG",
+    "format": "Post",
+    "title": "Lana Vane",
+    "views": 345,
+    "reach": 0,
+    "inter": 28,
+    "likes": 14,
+    "comments": 4,
+    "shares": 7,
+    "saves": 1,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-18 16:41",
+    "net": "IG",
+    "format": "Carrusel",
+    "title": "Artistas mexicanos Nº 09 · Martha Chapa",
+    "views": 175,
+    "reach": 0,
+    "inter": 6,
+    "likes": 4,
+    "comments": 0,
+    "shares": 2,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-18 14:23",
+    "net": "IG",
+    "format": "Post",
+    "title": "Caballos en el campo",
+    "views": 138,
+    "reach": 0,
+    "inter": 6,
+    "likes": 4,
+    "comments": 0,
+    "shares": 2,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-17 13:20",
+    "net": "IG",
+    "format": "Post",
+    "title": "Bronce en reposo",
+    "views": 167,
+    "reach": 0,
+    "inter": 9,
+    "likes": 7,
+    "comments": 0,
+    "shares": 1,
+    "saves": 1,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-17 13:19",
+    "net": "IG",
+    "format": "Post",
+    "title": "Un rostro eléctrico",
+    "views": 185,
+    "reach": 0,
+    "inter": 8,
+    "likes": 7,
+    "comments": 0,
+    "shares": 1,
+    "saves": 0,
+    "follows": 0,
+    "adViews": 0
+   },
+   {
+    "date": "2026-12-17 13:18",
+    "net": "IG",
+    "format": "Post",
+    "title": "Retrato al óleo",
+    "views": 233,
+    "reach": 0,
+    "inter": 14,
+    "likes": 10,
+    "comments": 0,
+    "shares": 2,
+    "saves": 2,
+    "follows": 1,
+    "adViews": 0
+   },
+   {
     "date": "2026-12-16 11:01",
     "net": "IG",
     "format": "Carrusel",
     "title": "Criatura de mito",
-    "views": 106,
+    "views": 283,
     "reach": 0,
-    "inter": 10,
-    "likes": 9,
+    "inter": 13,
+    "likes": 12,
     "comments": 0,
     "shares": 1,
     "saves": 0,
@@ -2349,7 +2596,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Un sobre abierto · Vicente Rojo",
-    "views": 79,
+    "views": 199,
     "reach": 0,
     "inter": 7,
     "likes": 6,
@@ -2364,10 +2611,10 @@
     "net": "IG",
     "format": "Post",
     "title": "Encaje y margaritas · Martha Chapa",
-    "views": 43,
+    "views": 146,
     "reach": 0,
-    "inter": 6,
-    "likes": 5,
+    "inter": 7,
+    "likes": 6,
     "comments": 0,
     "shares": 1,
     "saves": 0,
@@ -2379,7 +2626,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Aves en tres tiempos",
-    "views": 62,
+    "views": 157,
     "reach": 0,
     "inter": 7,
     "likes": 7,
@@ -2394,43 +2641,45 @@
     "net": "IG",
     "format": "Reel",
     "title": "Descubre Irene Galería (reel)",
-    "views": 402,
-    "reach": 245,
-    "inter": 34,
-    "likes": 22,
-    "comments": 8,
-    "shares": 1,
-    "saves": 2,
-    "follows": 6,
-    "adViews": 0
+    "views": 1833,
+    "reach": 1245,
+    "inter": 75,
+    "likes": 60,
+    "comments": 3,
+    "shares": 2,
+    "saves": 6,
+    "follows": 50,
+    "adViews": 1269,
+    "mix": 1
    },
    {
     "date": "2026-12-14 17:48",
     "net": "IG",
     "format": "Post",
     "title": "Trazo en grafito",
-    "views": 113,
+    "views": 1053,
     "reach": 0,
-    "inter": 8,
-    "likes": 7,
+    "inter": 30,
+    "likes": 26,
     "comments": 0,
     "shares": 1,
-    "saves": 0,
-    "follows": 0,
-    "adViews": 0
+    "saves": 3,
+    "follows": 11,
+    "adViews": 0,
+    "mix": 1
    },
    {
     "date": "2026-12-14 17:46",
     "net": "IG",
     "format": "Carrusel",
     "title": "El tiempo en bronce",
-    "views": 116,
+    "views": 189,
     "reach": 0,
-    "inter": 7,
-    "likes": 5,
+    "inter": 10,
+    "likes": 7,
     "comments": 0,
     "shares": 1,
-    "saves": 1,
+    "saves": 2,
     "follows": 0,
     "adViews": 0
    },
@@ -2439,7 +2688,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Artistas mexicanos Nº 08 · Carlos Orozco Romero",
-    "views": 97,
+    "views": 181,
     "reach": 0,
     "inter": 5,
     "likes": 4,
@@ -2454,7 +2703,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Cómo empezar a coleccionar",
-    "views": 109,
+    "views": 180,
     "reach": 0,
     "inter": 8,
     "likes": 8,
@@ -2469,10 +2718,10 @@
     "net": "IG",
     "format": "Post",
     "title": "Luna y figura",
-    "views": 82,
+    "views": 186,
     "reach": 0,
-    "inter": 8,
-    "likes": 8,
+    "inter": 10,
+    "likes": 10,
     "comments": 0,
     "shares": 0,
     "saves": 0,
@@ -2484,10 +2733,10 @@
     "net": "IG",
     "format": "Post",
     "title": "Cámaras con historia (1)",
-    "views": 201,
+    "views": 272,
     "reach": 0,
-    "inter": 11,
-    "likes": 8,
+    "inter": 13,
+    "likes": 10,
     "comments": 0,
     "shares": 3,
     "saves": 0,
@@ -2499,7 +2748,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Cámaras con historia (2)",
-    "views": 154,
+    "views": 223,
     "reach": 0,
     "inter": 12,
     "likes": 8,
@@ -2514,7 +2763,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Bodegón en cobre",
-    "views": 97,
+    "views": 165,
     "reach": 0,
     "inter": 7,
     "likes": 6,
@@ -2529,13 +2778,13 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Par de relojes",
-    "views": 154,
+    "views": 216,
     "reach": 0,
-    "inter": 11,
-    "likes": 10,
+    "inter": 13,
+    "likes": 11,
     "comments": 0,
     "shares": 1,
-    "saves": 0,
+    "saves": 1,
     "follows": 0,
     "adViews": 0
    },
@@ -2544,11 +2793,11 @@
     "net": "IG",
     "format": "Post",
     "title": "Rodolfo Morales",
-    "views": 136,
+    "views": 210,
     "reach": 0,
-    "inter": 10,
+    "inter": 12,
     "likes": 9,
-    "comments": 0,
+    "comments": 2,
     "shares": 1,
     "saves": 0,
     "follows": 0,
@@ -2559,7 +2808,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Figura en azul",
-    "views": 138,
+    "views": 203,
     "reach": 0,
     "inter": 11,
     "likes": 9,
@@ -2574,7 +2823,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Un par perfecto",
-    "views": 92,
+    "views": 136,
     "reach": 0,
     "inter": 11,
     "likes": 10,
@@ -2589,10 +2838,10 @@
     "net": "IG",
     "format": "Post",
     "title": "Un mono con estilo",
-    "views": 98,
+    "views": 165,
     "reach": 0,
-    "inter": 9,
-    "likes": 8,
+    "inter": 11,
+    "likes": 10,
     "comments": 0,
     "shares": 1,
     "saves": 0,
@@ -2604,10 +2853,10 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Artistas mexicanos Nº 07 · Roberto Montenegro",
-    "views": 98,
+    "views": 151,
     "reach": 0,
-    "inter": 7,
-    "likes": 7,
+    "inter": 8,
+    "likes": 8,
     "comments": 0,
     "shares": 0,
     "saves": 0,
@@ -2619,7 +2868,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Un rincón de Irene",
-    "views": 178,
+    "views": 241,
     "reach": 0,
     "inter": 11,
     "likes": 10,
@@ -2634,10 +2883,10 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "9 ideas para llevar a Irene a casa",
-    "views": 160,
+    "views": 219,
     "reach": 0,
-    "inter": 10,
-    "likes": 9,
+    "inter": 11,
+    "likes": 10,
     "comments": 0,
     "shares": 1,
     "saves": 0,
@@ -2649,13 +2898,13 @@
     "net": "IG",
     "format": "Reel",
     "title": "Arte, objetos y detalles (reel)",
-    "views": 271,
-    "reach": 151,
-    "inter": 18,
-    "likes": 14,
+    "views": 339,
+    "reach": 188,
+    "inter": 21,
+    "likes": 16,
     "comments": 4,
     "shares": 0,
-    "saves": 0,
+    "saves": 1,
     "follows": 0,
     "adViews": 0
    },
@@ -2664,7 +2913,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Retrato de rizos dorados",
-    "views": 160,
+    "views": 200,
     "reach": 0,
     "inter": 14,
     "likes": 12,
@@ -2679,7 +2928,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Artistas mexicanos · 06 Juan Soriano",
-    "views": 141,
+    "views": 176,
     "reach": 0,
     "inter": 10,
     "likes": 9,
@@ -2694,7 +2943,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Juan Soriano, Gallo sobre flores",
-    "views": 162,
+    "views": 209,
     "reach": 0,
     "inter": 10,
     "likes": 8,
@@ -2709,10 +2958,10 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Artistas mexicanos · 05 Vicente Rojo",
-    "views": 141,
+    "views": 188,
     "reach": 0,
-    "inter": 9,
-    "likes": 9,
+    "inter": 10,
+    "likes": 10,
     "comments": 0,
     "shares": 0,
     "saves": 0,
@@ -2724,7 +2973,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Vicente Rojo, serie Estela",
-    "views": 136,
+    "views": 176,
     "reach": 0,
     "inter": 6,
     "likes": 5,
@@ -2739,7 +2988,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "El universo fantástico de Héctor Hernández",
-    "views": 153,
+    "views": 181,
     "reach": 0,
     "inter": 7,
     "likes": 6,
@@ -2754,10 +3003,10 @@
     "net": "IG",
     "format": "Post",
     "title": "Un rincón de San Miguel Chapultepec",
-    "views": 231,
+    "views": 273,
     "reach": 0,
-    "inter": 27,
-    "likes": 22,
+    "inter": 28,
+    "likes": 23,
     "comments": 0,
     "shares": 5,
     "saves": 0,
@@ -2769,7 +3018,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Dos figuras, una sola calma",
-    "views": 143,
+    "views": 170,
     "reach": 0,
     "inter": 10,
     "likes": 8,
@@ -2784,7 +3033,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Querubín con espejo",
-    "views": 128,
+    "views": 175,
     "reach": 0,
     "inter": 12,
     "likes": 8,
@@ -2799,7 +3048,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Así nos presentamos (tarjeta)",
-    "views": 114,
+    "views": 143,
     "reach": 0,
     "inter": 6,
     "likes": 6,
@@ -2814,13 +3063,13 @@
     "net": "IG",
     "format": "Post",
     "title": "Paisaje: la montaña entre nubes",
-    "views": 108,
+    "views": 161,
     "reach": 0,
-    "inter": 9,
-    "likes": 7,
+    "inter": 12,
+    "likes": 9,
     "comments": 2,
     "shares": 0,
-    "saves": 0,
+    "saves": 1,
     "follows": 0,
     "adViews": 0
    },
@@ -2829,7 +3078,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "La repisa de Irene",
-    "views": 139,
+    "views": 173,
     "reach": 0,
     "inter": 8,
     "likes": 8,
@@ -2844,7 +3093,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Pedro Friedeberg: reglas y ojos",
-    "views": 107,
+    "views": 132,
     "reach": 0,
     "inter": 7,
     "likes": 7,
@@ -2859,10 +3108,10 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Artistas mexicanos · 04 Pedro Friedeberg",
-    "views": 122,
+    "views": 147,
     "reach": 0,
-    "inter": 8,
-    "likes": 8,
+    "inter": 9,
+    "likes": 9,
     "comments": 0,
     "shares": 0,
     "saves": 0,
@@ -2874,7 +3123,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Pedro Friedeberg: avión con ángeles",
-    "views": 111,
+    "views": 135,
     "reach": 0,
     "inter": 9,
     "likes": 8,
@@ -2889,7 +3138,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Ponchera con servicio completo",
-    "views": 98,
+    "views": 137,
     "reach": 0,
     "inter": 8,
     "likes": 7,
@@ -2904,7 +3153,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Una sala, cuatro figuras",
-    "views": 225,
+    "views": 249,
     "reach": 0,
     "inter": 12,
     "likes": 12,
@@ -2919,7 +3168,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Rufino Tamayo: la figura en línea",
-    "views": 136,
+    "views": 160,
     "reach": 0,
     "inter": 10,
     "likes": 8,
@@ -2934,7 +3183,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Artistas mexicanos · 03 Rufino Tamayo",
-    "views": 135,
+    "views": 164,
     "reach": 0,
     "inter": 12,
     "likes": 11,
@@ -2949,7 +3198,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Geometría: negro y turquesa",
-    "views": 200,
+    "views": 225,
     "reach": 0,
     "inter": 33,
     "likes": 20,
@@ -2964,7 +3213,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Verde, metal y cadena",
-    "views": 173,
+    "views": 192,
     "reach": 0,
     "inter": 11,
     "likes": 9,
@@ -2979,10 +3228,10 @@
     "net": "IG",
     "format": "Post",
     "title": "Mono de cerámica que es mesa",
-    "views": 143,
+    "views": 161,
     "reach": 0,
-    "inter": 9,
-    "likes": 8,
+    "inter": 10,
+    "likes": 9,
     "comments": 0,
     "shares": 1,
     "saves": 0,
@@ -2994,7 +3243,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Artistas mexicanos · 02 Francisco Toledo",
-    "views": 175,
+    "views": 199,
     "reach": 0,
     "inter": 7,
     "likes": 6,
@@ -3009,7 +3258,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Palabras, de Francisco Toledo",
-    "views": 201,
+    "views": 220,
     "reach": 0,
     "inter": 8,
     "likes": 7,
@@ -3024,7 +3273,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Serpiente de esmalte",
-    "views": 226,
+    "views": 250,
     "reach": 0,
     "inter": 8,
     "likes": 6,
@@ -3039,7 +3288,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Tibor esmaltado",
-    "views": 165,
+    "views": 192,
     "reach": 0,
     "inter": 9,
     "likes": 7,
@@ -3054,7 +3303,7 @@
     "net": "IG",
     "format": "Post",
     "title": "Cada pieza trae una historia",
-    "views": 178,
+    "views": 204,
     "reach": 0,
     "inter": 14,
     "likes": 9,
@@ -3069,7 +3318,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Globo terráqueo iluminado",
-    "views": 168,
+    "views": 203,
     "reach": 0,
     "inter": 9,
     "likes": 8,
@@ -3084,7 +3333,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Bienvenidos a Irene",
-    "views": 395,
+    "views": 423,
     "reach": 0,
     "inter": 20,
     "likes": 19,
@@ -3099,10 +3348,10 @@
     "net": "IG",
     "format": "Post",
     "title": "Visítanos",
-    "views": 231,
+    "views": 264,
     "reach": 0,
-    "inter": 11,
-    "likes": 10,
+    "inter": 12,
+    "likes": 11,
     "comments": 0,
     "shares": 1,
     "saves": 0,
@@ -3114,25 +3363,26 @@
     "net": "IG",
     "format": "Reel",
     "title": "Visitar Irene (reel)",
-    "views": 408,
-    "reach": 255,
-    "inter": 27,
-    "likes": 24,
-    "comments": 1,
+    "views": 1073,
+    "reach": 788,
+    "inter": 40,
+    "likes": 35,
+    "comments": 2,
     "shares": 0,
-    "saves": 1,
-    "follows": 0,
-    "adViews": 0
+    "saves": 2,
+    "follows": 22,
+    "adViews": 628,
+    "mix": 1
    },
    {
     "date": "2026-11-28 17:49",
     "net": "IG",
     "format": "Carrusel",
     "title": "El tiempo, en dorado",
-    "views": 161,
+    "views": 194,
     "reach": 0,
-    "inter": 7,
-    "likes": 7,
+    "inter": 9,
+    "likes": 9,
     "comments": 0,
     "shares": 0,
     "saves": 0,
@@ -3144,7 +3394,7 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Artistas mexicanos · 01 Carlos Mérida",
-    "views": 195,
+    "views": 217,
     "reach": 0,
     "inter": 51,
     "likes": 16,
@@ -3159,13 +3409,13 @@
     "net": "IG",
     "format": "Carrusel",
     "title": "Carlos Mérida, 1969",
-    "views": 243,
+    "views": 283,
     "reach": 0,
-    "inter": 12,
-    "likes": 12,
-    "comments": 0,
+    "inter": 15,
+    "likes": 13,
+    "comments": 1,
     "shares": 0,
-    "saves": 0,
+    "saves": 1,
     "follows": 0,
     "adViews": 0
    }
@@ -3173,7 +3423,7 @@
   "ads": [
    {
     "platforms": "Instagram",
-    "status": "En preparación",
+    "status": "Activo",
     "objective": "Más visitas al perfil de Instagram",
     "results": 0,
     "cpr": null,
@@ -3196,11 +3446,18 @@
     "start": "2026-12-22",
     "end": "2026-12-24",
     "budget": 40,
-    "note": "$20 diarios por 2 días ($40). Público: México, 18–65+. Meta la está preparando; empieza a gastar al arrancar."
+    "note": "$20 diarios por 2 días ($40). Público: México, 18–65+. Activa en Meta; al corte (mar 22 dic, mediodía) todavía no reporta vistas ni gasto.",
+    "net": {
+     "IG": [
+      0,
+      0,
+      0
+     ]
+    }
    },
    {
     "platforms": "Facebook, Instagram",
-    "status": "En preparación",
+    "status": "Activo",
     "objective": "Recibir más mensajes",
     "results": 0,
     "cpr": null,
@@ -3219,15 +3476,27 @@
     "regions": [],
     "name": "Post «El Panteón en casa» (diván azul)",
     "ig": "https://www.instagram.com/p/DhOLU5_kVCp/embed/",
-    "post": "2026-12-21",
+    "post": "2026-12-21 12:59",
     "start": "2026-12-22",
     "end": "2026-12-23",
     "budget": 20,
-    "note": "$20 por 1 día. Los mensajes llegan al DM de Instagram. Público: México, 18–65+. Meta la está preparando; empieza a gastar al arrancar."
+    "note": "$20 por 1 día. Los mensajes llegan al DM de Instagram. Es la única que también puede salir en Facebook. Público: México, 18–65+. Activa en Meta; al corte (mar 22 dic, mediodía) todavía no reporta vistas ni gasto.",
+    "net": {
+     "IG": [
+      0,
+      0,
+      0
+     ],
+     "FB": [
+      0,
+      0,
+      0
+     ]
+    }
    },
    {
     "platforms": "Instagram",
-    "status": "En preparación",
+    "status": "Activo",
     "objective": "Más visitas al perfil de Instagram",
     "results": 0,
     "cpr": null,
@@ -3246,15 +3515,22 @@
     "regions": [],
     "name": "Post «Insectos en vuelo»",
     "ig": "https://www.instagram.com/p/DhOufwrAyud/embed/",
-    "post": "2026-12-21",
+    "post": "2026-12-21 18:07",
     "start": "2026-12-22",
     "end": "2026-12-23",
     "budget": 20,
-    "note": "$20 por 1 día. Busca visitas al perfil y seguidores nuevos. Público: México, 18–65+. Meta la está preparando; empieza a gastar al arrancar."
+    "note": "$20 por 1 día. Busca visitas al perfil y seguidores nuevos. Público: México, 18–65+. Activa en Meta; al corte (mar 22 dic, mediodía) todavía no reporta vistas ni gasto.",
+    "net": {
+     "IG": [
+      0,
+      0,
+      0
+     ]
+    }
    },
    {
     "platforms": "Instagram",
-    "status": "En preparación",
+    "status": "Activo",
     "objective": "Más visitas al perfil de Instagram",
     "results": 0,
     "cpr": null,
@@ -3273,65 +3549,158 @@
     "regions": [],
     "name": "Post «Cabeza clásica»",
     "ig": "https://www.instagram.com/p/DhOLD-JAMbF/embed/",
-    "post": "2026-12-21",
+    "post": "2026-12-21 12:57",
     "start": "2026-12-22",
     "end": "2026-12-23",
     "budget": 20,
-    "note": "$20 por 1 día. Busca visitas al perfil y seguidores nuevos. Público: México, 18–65+. Meta la está preparando; empieza a gastar al arrancar."
+    "note": "$20 por 1 día. Busca visitas al perfil y seguidores nuevos. Público: México, 18–65+. Activa en Meta; al corte (mar 22 dic, mediodía) todavía no reporta vistas ni gasto.",
+    "net": {
+     "IG": [
+      0,
+      0,
+      0
+     ]
+    }
    },
    {
     "platforms": "Instagram",
     "status": "Completada",
     "objective": "Más visitas al perfil de Instagram",
     "results": 88,
-    "cpr": 0.66,
+    "cpr": 0.67,
     "spend": 58.9,
     "views": 1255,
-    "viewers": null,
-    "inter": null,
-    "linkClicks": null,
+    "viewers": 907,
+    "inter": 45,
+    "linkClicks": 84,
     "ctr": null,
     "videoPlays": null,
     "thruplays": null,
     "avgWatch": null,
-    "plays3s": null,
-    "gender": null,
-    "placements": [],
-    "regions": [],
+    "plays3s": 393,
+    "gender": {
+     "f": 22.2,
+     "m": 77.8,
+     "nb": 0
+    },
+    "placements": [
+     [
+      "Reels",
+      555
+     ],
+     [
+      "Feed",
+      407
+     ],
+     [
+      "Historias",
+      80
+     ]
+    ],
+    "regions": [
+     [
+      "CDMX",
+      344
+     ],
+     [
+      "Estado de México",
+      111
+     ],
+     [
+      "Jalisco",
+      88
+     ],
+     [
+      "Nuevo León",
+      45
+     ]
+    ],
     "name": "Reel «Descubre Irene Galería» (la chica)",
     "ig": "https://www.instagram.com/reel/Dg-5WZPAIWG/embed/",
     "post": "2026-12-15 14:33",
     "start": "2026-12-16",
     "end": "2026-12-19",
     "budget": 60,
-    "note": "Terminada. La de mejor costo de diciembre; por eso se volvió a pautar el 22 dic. Datos de Meta al 22 dic."
+    "note": "Terminada. La de mejor costo y la que más seguidores trajo; por eso se volvió a pautar el 22 dic. Salió 100% en Instagram.",
+    "follows": 45,
+    "noUnit": 1,
+    "net": {
+     "IG": [
+      1255,
+      84,
+      58.9
+     ]
+    }
    },
    {
     "platforms": "Instagram",
     "status": "Completada",
     "objective": "Más visitas al perfil de Instagram",
     "results": 53,
-    "cpr": 0.73,
+    "cpr": 0.74,
     "spend": 39.06,
     "views": 620,
-    "viewers": null,
-    "inter": null,
-    "linkClicks": null,
+    "viewers": 513,
+    "inter": 10,
+    "linkClicks": 47,
     "ctr": null,
     "videoPlays": null,
     "thruplays": null,
     "avgWatch": null,
-    "plays3s": null,
-    "gender": null,
-    "placements": [],
-    "regions": [],
+    "plays3s": 165,
+    "gender": {
+     "f": 21.1,
+     "m": 78.9,
+     "nb": 0
+    },
+    "placements": [
+     [
+      "Feed",
+      276
+     ],
+     [
+      "Reels",
+      227
+     ],
+     [
+      "Historias",
+      52
+     ]
+    ],
+    "regions": [
+     [
+      "CDMX",
+      172
+     ],
+     [
+      "Jalisco",
+      57
+     ],
+     [
+      "Estado de México",
+      55
+     ],
+     [
+      "Nuevo León",
+      34
+     ]
+    ],
     "name": "Reel «Visitar Irene»",
     "ig": "https://www.instagram.com/reel/DgTfCfCtxJP/embed/",
     "post": "2026-11-28 17:56",
     "start": "2026-12-16",
     "end": "2026-12-18",
     "budget": 40,
-    "note": "Terminada. $20 diarios por 2 días. Datos de Meta al 22 dic."
+    "note": "Terminada. $20 diarios por 2 días. La de mejor clic por vista en Instagram. Salió 100% en Instagram.",
+    "follows": 25,
+    "noUnit": 1,
+    "net": {
+     "IG": [
+      620,
+      47,
+      39.06
+     ]
+    }
    },
    {
     "platforms": "Instagram",
@@ -3341,24 +3710,71 @@
     "cpr": 1.34,
     "spend": 59.12,
     "views": 1145,
-    "viewers": null,
-    "inter": null,
-    "linkClicks": null,
+    "viewers": 967,
+    "inter": 18,
+    "linkClicks": 45,
     "ctr": null,
     "videoPlays": null,
     "thruplays": null,
     "avgWatch": null,
     "plays3s": null,
-    "gender": null,
-    "placements": [],
-    "regions": [],
+    "gender": {
+     "f": 26.1,
+     "m": 73.8,
+     "nb": 0
+    },
+    "placements": [
+     [
+      "Reels",
+      521
+     ],
+     [
+      "Feed",
+      389
+     ],
+     [
+      "Historias",
+      91
+     ],
+     [
+      "Explorar",
+      7
+     ]
+    ],
+    "regions": [
+     [
+      "CDMX",
+      263
+     ],
+     [
+      "Jalisco",
+      106
+     ],
+     [
+      "Estado de México",
+      88
+     ],
+     [
+      "Guanajuato",
+      57
+     ]
+    ],
     "name": "Post «Trazo en grafito»",
     "ig": "https://www.instagram.com/p/Dg8qzIqAwGv/embed/",
     "post": "2026-12-14 17:48",
     "start": "2026-12-16",
     "end": "2026-12-19",
     "budget": 60,
-    "note": "Terminada. $20 diarios por 3 días. Público: México, 18–65+. Datos de Meta al 22 dic."
+    "note": "Terminada. $20 diarios por 3 días. Es foto, no video: cada visita costó el doble que en los reels. Salió 100% en Instagram.",
+    "follows": 11,
+    "noUnit": 1,
+    "net": {
+     "IG": [
+      1145,
+      45,
+      59.12
+     ]
+    }
    }
   ],
   "adsYear": {
@@ -3370,29 +3786,30 @@
   "budget": {
    "label": "Diciembre 2026",
    "meta": 1000,
-   "tiktok": 0,
-   "tiktokSpent": 0,
-   "tiktokNote": "Sin pauta en TikTok por ahora."
+   "tiktok": 300,
+   "tiktokSpent": 56.23,
+   "tiktokNote": "$300 es lo que se lanzó el 21 dic: dos videos de $150, $30 diarios cada uno por 5 días.",
+   "tiktokCom": 300
   },
   "tt": {
    "user": "irenegaleria",
-   "followers": "2",
+   "followers": "8",
    "k": [
     {
      "l": "Vistas de video",
-     "v": 901,
+     "v": "1.4 mil",
      "d": null,
      "inv": false
     },
     {
      "l": "Vistas del perfil",
-     "v": 3,
+     "v": 7,
      "d": null,
      "inv": false
     },
     {
      "l": "Me gusta",
-     "v": 27,
+     "v": 47,
      "d": null,
      "inv": false
     },
@@ -3410,24 +3827,24 @@
     },
     {
      "l": "Seguidores",
-     "v": 2,
+     "v": 8,
      "d": null,
      "inv": false
     }
    ],
-   "split": "98.8% de las vistas llegan desde «Para ti»: TikTok está mostrando los videos a gente que no sigue la cuenta. Búsquedas que trajeron gente: «galerías de arte objetos» y «San Miguel Chapultepec».",
+   "split": "Con la pauta, «Visitar Galería Irene» pasó de 730 a 1,703 vistas y «Objetos que cuentan historias» de 99 a 790. 96.7% de las vistas del periodo llegan desde «Para ti». La tabla de abajo trae las vistas de hoy; el total de arriba lo publica TikTok con un par de días de retraso.",
    "traffic": [
     [
      "Para ti",
-     98.8
+     96.7
     ],
     [
      "Perfil personal",
-     1
+     2.9
     ],
     [
      "Buscar",
-     0.2
+     0.3
     ],
     [
      "Siguiendo",
@@ -3442,18 +3859,192 @@
    },
    "posts": [
     {
-     "date": "2026-12-09 20:04",
-     "title": "Visitar Galería Irene",
-     "views": 727,
-     "likes": 25,
+     "date": "2026-12-19 10:53",
+     "title": "Visitar Irene: un espacio donde el arte…",
+     "views": 193,
+     "likes": 8,
+     "comments": 0
+    },
+    {
+     "date": "2026-12-18 07:39",
+     "title": "Objetos que cuentan historias",
+     "views": 790,
+     "likes": 10,
      "comments": 0
     },
     {
      "date": "2026-12-16 06:27",
      "title": "Descubre Irene Galería",
-     "views": 131,
+     "views": 141,
      "likes": 7,
      "comments": 0
+    },
+    {
+     "date": "2026-12-09 20:04",
+     "title": "Visitar Galería Irene",
+     "views": 1703,
+     "likes": 29,
+     "comments": 0
+    }
+   ],
+   "ads": [
+    {
+     "name": "Video «Visitar Galería Irene» (9 dic)",
+     "platforms": "TikTok",
+     "status": "Activo",
+     "objective": "Más mensajes de TikTok",
+     "start": "2026-12-21",
+     "end": "2026-12-26",
+     "budget": 150,
+     "spend": 28.53,
+     "views": 912,
+     "linkClicks": 8,
+     "net": {
+      "TT": [
+       912,
+       8,
+       28.53
+      ]
+     },
+     "ages": [
+      [
+       "25-34",
+       22
+      ],
+      [
+       "35-44",
+       20
+      ],
+      [
+       "45-54",
+       25
+      ],
+      [
+       "55+",
+       33
+      ]
+     ],
+     "note": "$30 diarios por 5 días. Lleva 21.6 horas al aire. Público: CDMX, 25+. La que mejor va: cada clic cuesta menos de la mitad que en la otra.",
+     "m": [
+      [
+       "Clics en «Enviar mensaje»",
+       "8",
+       "0.9% de las vistas"
+      ],
+      [
+       "Costo por clic",
+       "$3.57"
+      ],
+      [
+       "Gastado",
+       "$28.53",
+       "de $150"
+      ],
+      [
+       "Vistas",
+       "912"
+      ],
+      [
+       "Conversaciones",
+       "2"
+      ],
+      [
+       "Seguidores nuevos",
+       "2"
+      ],
+      [
+       "Me gusta",
+       "4"
+      ],
+      [
+       "Visitas al perfil",
+       "2"
+      ],
+      [
+       "Vieron 6 s o más",
+       "8.8%",
+       "bajo la media"
+      ]
+     ]
+    },
+    {
+     "name": "Video «Objetos que cuentan historias» (18 dic)",
+     "platforms": "TikTok",
+     "status": "Activo",
+     "objective": "Más mensajes de TikTok",
+     "start": "2026-12-21",
+     "end": "2026-12-26",
+     "budget": 150,
+     "spend": 27.7,
+     "views": 660,
+     "linkClicks": 3,
+     "net": {
+      "TT": [
+       660,
+       3,
+       27.7
+      ]
+     },
+     "ages": [
+      [
+       "25-34",
+       21
+      ],
+      [
+       "35-44",
+       20
+      ],
+      [
+       "45-54",
+       25
+      ],
+      [
+       "55+",
+       34
+      ]
+     ],
+     "note": "$30 diarios por 5 días. Lleva 21.6 horas al aire. Público: CDMX, 25+.",
+     "m": [
+      [
+       "Clics en «Enviar mensaje»",
+       "3",
+       "0.5% de las vistas"
+      ],
+      [
+       "Costo por clic",
+       "$9.23"
+      ],
+      [
+       "Gastado",
+       "$27.70",
+       "de $150"
+      ],
+      [
+       "Vistas",
+       "660"
+      ],
+      [
+       "Compartidos",
+       "1"
+      ],
+      [
+       "Seguidores nuevos",
+       "0"
+      ],
+      [
+       "Me gusta",
+       "4"
+      ],
+      [
+       "Visitas al perfil",
+       "1"
+      ],
+      [
+       "Vieron 6 s o más",
+       "9.1%",
+       "sobre la media"
+      ]
+     ]
     }
    ]
   },
@@ -3710,6 +4301,10 @@
    ]
   ],
   "insight": "Lo que más gusta sigue siendo la galería por dentro (Bienvenidos, el reel de la visita, «Una sala, cuatro figuras») y las piezas con historia. Faltan «Aprende a coleccionar» (0 de 20%) y «Temporadas» (0 de 15%): ya es diciembre, toca el post de Navidad y el carrusel «¿Cuánto cuesta empezar a coleccionar?». Solo hay 1 reel y sigue entre los más gustados: vale la pena hacer más. Los 3 posts de Pedro Friedeberg del mismo día se repartieron los me gusta (4–6 cada uno): mejor espaciarlos.",
-  "crosspost": true
+  "crosspost": true,
+  "clickLabel": "Clics al enlace",
+  "clicks": {
+   "FB": "Las 3 pautas terminadas salieron 100% en Instagram. «El Panteón en casa» (22 dic) es la primera que puede salir en Facebook; aún sin vistas."
+  }
  }
 }

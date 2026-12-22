@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21T20:05:08.635Z",
+ "updated": "2026-12-22T17:55:00.000Z",
  "posts": [],
  "visits": [],
  "budgets": [
@@ -28,11 +28,12 @@
    "start": "2026-12-21",
    "end": "2026-12-26",
    "amount": 150,
-   "status": "Planeado",
+   "status": "Activo",
    "reach": "",
-   "clicks": "",
-   "notes": "En revisión de TikTok (lanzada lun 21 dic); fechas aproximadas, arranca al aprobarse. $30 diarios por 5 días ($150), del saldo de Promocionar. Objetivo: más mensajes de TikTok. Público «Irene CDMX»: CDMX, 25+, mejoras para el hogar. Orgánico al lanzar: 730 vistas · 25 me gusta.",
-   "id": "rnz6fs3g"
+   "clicks": "8",
+   "notes": "Activa (corte mar 22 dic): 912 vistas · 8 clics en «Enviar mensaje» · 2 conversaciones · 2 seguidores · $28.53 gastados. $30 diarios por 5 días ($150), del saldo de Promocionar. Objetivo: más mensajes de TikTok. Público «Irene CDMX»: CDMX, 25+, mejoras para el hogar. Orgánico al lanzar: 730 vistas · 25 me gusta.",
+   "id": "rnz6fs3g",
+   "spent": 28.53
   },
   {
    "client": "irene",
@@ -41,11 +42,12 @@
    "start": "2026-12-21",
    "end": "2026-12-26",
    "amount": 150,
-   "status": "Planeado",
+   "status": "Activo",
    "reach": "",
-   "clicks": "",
-   "notes": "En revisión de TikTok (lanzada lun 21 dic); fechas aproximadas, arranca al aprobarse. $30 diarios por 5 días ($150), del saldo de Promocionar. Objetivo: más mensajes de TikTok. Público «Irene CDMX»: CDMX, 25+, mejoras para el hogar. Orgánico al lanzar: 99 vistas · 6 me gusta.",
-   "id": "vcgyl9uw"
+   "clicks": "3",
+   "notes": "Activa (corte mar 22 dic): 660 vistas · 3 clics en «Enviar mensaje» · $27.70 gastados. $30 diarios por 5 días ($150), del saldo de Promocionar. Objetivo: más mensajes de TikTok. Público «Irene CDMX»: CDMX, 25+, mejoras para el hogar. Orgánico al lanzar: 99 vistas · 6 me gusta.",
+   "id": "vcgyl9uw",
+   "spent": 27.7
   }
  ],
  "tasks": [
